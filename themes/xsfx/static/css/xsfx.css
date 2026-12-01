@@ -50,6 +50,9 @@ body {
 
 body img {
   border-style: solid;
+  /* sscaffold sets width: 100% but no height, so the height attribute the
+     render hook emits would be applied verbatim and distort every image */
+  height: auto;
 }
 
 pre, code {
