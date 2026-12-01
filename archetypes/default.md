@@ -1,9 +1,8 @@
 ---
 title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
-slug: {{ .File.BaseFileName }}
+slug: "{{ .Name }}"
 tags:
   - notag
 draft: true
 ---
-
