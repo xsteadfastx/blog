@@ -1,1 +1,10 @@
-data/mentions.json
+# direnv
+/.direnv/
+
+# nix build results
+/result
+/result-*
+
+# hugo output
+/public/
+/.hugo_build.lock
