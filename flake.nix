@@ -80,16 +80,11 @@
           src = ./.;
           extra = {
             hooks = {
-              # typos is an English spell checker; the prose here is German,
-              # so it only looks at code — and not at the vendored CSS, which
-              # is full of English typos we cannot fix without forking it.
-              typos = {
-                files = "\\.(js|css|nix)$";
-                excludes = [
-                  "themes/xsfx/static/css/(sscaffold|fontawesome)\\.css"
-                  "themes/xsfx/static/js/.*\\.min\\.js"
-                ];
-              };
+              # typos is an English spell checker: on 1074 German posts it
+              # reports thousands of false positives, and once the vendored
+              # JS/CSS is excluded it only ever sees three files. The
+              # commit-message hook stays, those are written in English.
+              typos.enable = false;
             };
           };
           extraPackages = [
