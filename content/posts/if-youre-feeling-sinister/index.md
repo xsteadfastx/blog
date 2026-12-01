@@ -10,7 +10,7 @@ date: "2013-02-18T16:16:00+01:00"
 author: marvin
 draft: false
 ---
-[![cc-by-sa aurélien.](5781830785_48cfcec5ca_b.jpg)](https://secure.flickr.com/photos/aguichard/5781830785/)
+[![cc-by-sa aurélien.](5781830785_48cfcec5ca_b.jpg)](https://www.flickr.com/photos/aguichard/5781830785/)
 
 Eigentlich sollte das Leben sich ja so anfühlen wie Belle & Sebastian
 klingen.

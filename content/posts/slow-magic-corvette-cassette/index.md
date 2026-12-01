@@ -8,7 +8,7 @@ date: "2013-05-21T10:45:00+02:00"
 author: marvin
 draft: false
 ---
-[![cc by Phillip Nguyen](8095861312_fe1672a4e6_c.jpg)](https://secure.flickr.com/photos/pnguyen83/8095861312/)
+[![cc by Phillip Nguyen](8095861312_fe1672a4e6_c.jpg)](https://www.flickr.com/photos/pnguyen83/8095861312/)
 
 Slow Magic war gerade auf Tour durch Europa und hat sogar zwei Shows in
 Deutschland gespielt. Beide sowas von aus der Reichweite das ich mich

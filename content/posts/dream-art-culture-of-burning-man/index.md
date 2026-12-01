@@ -9,7 +9,7 @@ date: "2013-05-23T17:49:00+02:00"
 author: marvin
 draft: false
 ---
-[![cc by Kyle Harmon](4968347602_b7508b8c47_b.jpg)](https://secure.flickr.com/photos/wkharmon/4968347602/in/photostream/)
+[![cc by Kyle Harmon](4968347602_b7508b8c47_b.jpg)](https://www.flickr.com/photos/wkharmon/4968347602/in/photostream/)
 
 Das Burning Man Festival ist etwas was meinen inneren Hippie völlig aus
 dem Häuschen sein lässt. Ein Festival in einem Teil der Wüste Nevadas

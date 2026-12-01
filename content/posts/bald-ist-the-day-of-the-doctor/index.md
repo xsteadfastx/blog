@@ -7,7 +7,7 @@ date: "2013-11-15T16:38:00+01:00"
 author: marvin
 draft: false
 ---
-[![cc-by-sa randy stewart](2513544827_7b72d29a5a_b.jpg)](https://secure.flickr.com/photos/stewtopia/2513544827/)
+[![cc-by-sa randy stewart](2513544827_7b72d29a5a_b.jpg)](https://www.flickr.com/photos/stewtopia/2513544827/)
 
 Die BBC weiß echt wie man uns Whovians ganz heißt macht. In 8 Tagen ist
 "The Day Of The Doctor", die Jubiläumsfolge wird aufgeführt. Ich habe

@@ -10,7 +10,7 @@ date: "2013-05-29T16:25:00+02:00"
 author: marvin
 draft: false
 ---
-[![cc-by-sa Brian Gurrola](2337641515_c41cd50614_b.jpg)](https://secure.flickr.com/photos/bredgur/2337641515/)
+[![cc-by-sa Brian Gurrola](2337641515_c41cd50614_b.jpg)](https://www.flickr.com/photos/bredgur/2337641515/)
 
 Auf der Suche nach passender Hintergrundmusik zum lernen, habe ich mich
 an die um 1000% gestretchte Version des von mir geliebten

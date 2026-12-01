@@ -11,7 +11,7 @@ date: "2013-09-16T15:38:00+02:00"
 author: marvin
 draft: false
 ---
-[![cc-by-sa Daniele Dalledonne](808255872_35d8566085_b.jpg)](https://secure.flickr.com/photos/ddalledo/808255872/)
+[![cc-by-sa Daniele Dalledonne](808255872_35d8566085_b.jpg)](https://www.flickr.com/photos/ddalledo/808255872/)
 
 Eigentlich kann ich mich nicht mehr zurück erinnern als meine
 Faszination für Kraftwerk anfing. Ich glaube es war der Song "Autobahn",

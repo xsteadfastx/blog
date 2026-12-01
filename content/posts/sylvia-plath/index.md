@@ -10,7 +10,7 @@ date: "2013-02-12T11:46:00+01:00"
 author: marvin
 draft: false
 ---
-[![cc by psd](5818852739_c4ceffca25_b.jpg)](https://secure.flickr.com/photos/psd/5818852739/)
+[![cc by psd](5818852739_c4ceffca25_b.jpg)](https://www.flickr.com/photos/psd/5818852739/)
 
 Nun ist es 50 Jahre her das [Sylvia
 Plat](https://de.wikipedia.org/wiki/Sylvia_Plath)h sich ihr Leben nahm.

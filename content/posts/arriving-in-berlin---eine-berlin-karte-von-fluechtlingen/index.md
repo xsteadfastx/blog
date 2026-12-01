@@ -8,6 +8,7 @@ tags:
 date: "2015-10-27T10:42:00+01:00"
 author: marvin
 draft: false
+url: "/2015/10/27/arriving-in-berlin-eine-berlin-karte-von-fluechtlingen/"
 ---
 [![Arriving in Berlin](arriving_in_berlin.jpg)](http://arriving-in-berlin.de/)
 

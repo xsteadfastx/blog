@@ -9,7 +9,7 @@ date: "2013-02-26T11:55:00+01:00"
 author: marvin
 draft: false
 ---
-[![cc-by Christian Kock](93993275_96e6959d17_b.jpg)](https://secure.flickr.com/photos/konzerte/93993275/)
+[![cc-by Christian Kock](93993275_96e6959d17_b.jpg)](https://www.flickr.com/photos/konzerte/93993275/)
 
 Fast mein ganzes Leben hatte ich diesen Traum in meinem Kopf. Weglaufen.
 Vor zehn Jahre war es am schlimmsten. Ich kam gerade aus Kalifornien

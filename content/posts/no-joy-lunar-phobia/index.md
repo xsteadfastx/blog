@@ -8,7 +8,7 @@ date: "2013-03-20T16:05:00+01:00"
 author: marvin
 draft: false
 ---
-[![cc-sa Jason Persse](5116716118_87459a896a_b.jpg)](https://secure.flickr.com/photos/jasonpersse/5116716118/in/photostream/)
+[![cc-sa Jason Persse](5116716118_87459a896a_b.jpg)](https://www.flickr.com/photos/jasonpersse/5116716118/in/photostream/)
 
 Nachdem das Jahr von dem neuen My Bloody Valentine Album eingeleitet
 wurde, kann es nur ein großartiges Shoegaze/Dreampop Fest werden. Dabei

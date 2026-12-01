@@ -11,7 +11,7 @@ draft: false
 ![Paris](15081279006_0b996576e9_b.jpg)
 
 I'm throwing my arms around paris... alle Fotos gibt es
-[hier](https://secure.flickr.com/photos/marvinxsteadfast/sets/72157647088954031).
+[hier](https://www.flickr.com/photos/marvinxsteadfast/sets/72157647088954031).
 
 ![Paris](15081584296_461341d296_b.jpg)
 

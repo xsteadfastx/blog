@@ -7,6 +7,7 @@ tags:
 date: "2015-11-05T14:44:00+01:00"
 author: marvin
 draft: false
+url: "/2015/11/05/heute-vor-25-jahren-slowdive-avalyn/"
 ---
 Slowdive sind hier immer Ontopic. Schon ein paar mal habe ich über Slowdive und ihr Meisterwerk "Avalyn" geschrieben. Zum Jubiläum haben sie nun eine Liveversion bei Soundcloud hochgeladen und angeblich ist ein ganzes Livealbum in der Mache.
 

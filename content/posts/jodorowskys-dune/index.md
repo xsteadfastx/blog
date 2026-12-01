@@ -10,7 +10,7 @@ date: "2014-03-14T11:43:00+01:00"
 author: marvin
 draft: false
 ---
-[![cc-by Sam Howzit](3456998345_503c0130ea_b.jpg)](https://secure.flickr.com/photos/aloha75/3456998345/)
+[![cc-by Sam Howzit](3456998345_503c0130ea_b.jpg)](https://www.flickr.com/photos/aloha75/3456998345/)
 
 An der DUNE-Verfilmung von David Lynch scheiden sich ja die Geister.
 Inklusive David Lynch selber der teilweise noch nicht mal in den Credits

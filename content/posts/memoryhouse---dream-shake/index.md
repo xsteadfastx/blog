@@ -7,6 +7,7 @@ tags:
 date: "2015-10-29T10:58:00+01:00"
 author: marvin
 draft: false
+url: "/2015/10/29/memoryhouse-dream-shake/"
 ---
 ![Cover](memoryhouse_dream_shake.jpg)
 
