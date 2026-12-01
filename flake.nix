@@ -8,6 +8,7 @@
 
   outputs =
     {
+      self,
       nixpkgs,
       flake-utils,
       pre-commit,
@@ -55,7 +56,8 @@
 
         site = pkgs.stdenv.mkDerivation {
           pname = "xsteadfastx.org";
-          version = "0.1.0";
+          # nixpkgs convention: 0-unstable-<date of the source>
+          version = "0-unstable-${self.lastModifiedDate or "unknown"}";
           src = ./.;
           nativeBuildInputs = [ pkgs.hugo ];
           buildPhase = ''
