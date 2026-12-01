@@ -1,6 +1,5 @@
----
 baseURL: "https://xsteadfastx.org/"
-languageCode: "de-de"
+locale: "de-de"
 title: "xsteadfastx"
 author:
   name: "Marvin Preuss"
@@ -9,13 +8,9 @@ params:
   locallinks:
     - search
     - impressum
-    - notes
     - all
   sociallinks:
     github: https://github.com/xsteadfastx/
-    twitter: https://twitter.com/xsteadfastx
-    mastodon: https://chaos.social/@xsteadfastx
-    flickr: https://www.flickr.com/photos/marvinxsteadfast/
     rss: https://xsteadfastx.org/index.xml
   description: they made me do it
   images:
@@ -23,7 +18,6 @@ params:
 theme: "xsfx"
 permalinks:
   posts: "/:year/:month/:day/:slug/"
-  notes: "/notes/:slug"
 markup:
   goldmark:
     renderer:

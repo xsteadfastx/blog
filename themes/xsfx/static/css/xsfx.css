@@ -190,15 +190,6 @@ article .p-author.h-card {
   display: none;
 }
 
-article #mentions {
-  padding-top: 5rem;
-  padding-left: 0px;
-}
-
-article.h-entry section#mentions form fieldset div.row div.column {
-  padding-left: 0px;
-}
-
 .button.default,
 button.default,
 [type="button"][default],
@@ -216,24 +207,8 @@ button,
   border: 0.1rem solid #000000;
 }
 
-section#mentions table tbody tr.u-comment.h-cite td {
-  font-size: 70%;
-}
-
 section.p-summary {
   display: none;
-}
-
-article.h-entry section#mentions table {
-  margin-left: 0px;
-}
-
-.u-comment > td {
-  border: 0px;
-}
-
-article.h-entry p.notemeta {
-  font-size: 75%;
 }
 
 article.h-entry section.e-content,
