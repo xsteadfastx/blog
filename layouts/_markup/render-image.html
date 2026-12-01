@@ -1,0 +1,39 @@
+{{- /*
+  Markdown images as page resources, the way the community does it: one srcset
+  with a handful of widths in webp, an honest `sizes` for the 800px column, and
+  width/height so nothing jumps while loading.
+
+  JPEG and PNG get processed; GIF (animation) and SVG are passed through with
+  their resource permalink, so they also survive being rendered on a list page
+  (where a relative src would point at the wrong directory). Anything that is
+  not a page resource — remote URLs in particular — is emitted as written.
+*/ -}}
+{{- $dest := .Destination -}}
+{{- $img := .Page.Resources.GetMatch $dest -}}
+{{- if and $img (in (slice "jpeg" "png") $img.MediaType.SubType) -}}
+  {{- $widths := slice 480 800 1200 -}}
+  {{- $srcset := slice -}}
+  {{- range $w := $widths -}}
+    {{- if lt $w $img.Width -}}
+      {{- $r := $img.Resize (printf "%dx webp q82" $w) -}}
+      {{- $srcset = $srcset | append (printf "%s %dw" $r.RelPermalink $w) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $large := $img.Process "webp q82" -}}
+  {{- if gt $img.Width 1200 }}{{ $large = $img.Resize "1200x webp q82" }}{{ end -}}
+  {{- $srcset = $srcset | append (printf "%s %dw" $large.RelPermalink $large.Width) -}}
+  <img src="{{ $large.RelPermalink }}"
+       srcset="{{ delimit $srcset ", " }}"
+       sizes="(max-width: 820px) 100vw, 800px"
+       width="{{ $large.Width }}" height="{{ $large.Height }}"
+       {{- if eq .Ordinal 0 }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}
+       alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- else if $img -}}
+  <img src="{{ $img.RelPermalink }}"
+       width="{{ $img.Width }}" height="{{ $img.Height }}"
+       loading="lazy" decoding="async"
+       alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- else -}}
+  <img src="{{ $dest | safeURL }}" loading="lazy" decoding="async"
+       alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- end -}}
