@@ -1,57 +1,51 @@
 /* using this "colors": https://www.color-hex.com/color/333333 */
 
 @font-face {
-  font-family: 'Go Mono';
-  src: url('/fonts/GoMono.eot');
-  src: url('/fonts/GoMono.eot?#iefix') format('embedded-opentype'),
-      url('/fonts/GoMono.woff2') format('woff2'),
-      url('/fonts/GoMono.woff') format('woff'),
-      url('/fonts/GoMono.ttf') format('truetype'),
-      url('/fonts/GoMono.svg#GoMono') format('svg');
-  font-weight: normal;
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/IBMPlexMono-Medium.woff2') format('woff2');
+  font-weight: 500;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-  font-family: 'Go Mono';
-  src: url('/fonts/GoMono-Bold.eot');
-  src: url('/fonts/GoMono-Bold.eot?#iefix') format('embedded-opentype'),
-      url('/fonts/GoMono-Bold.woff2') format('woff2'),
-      url('/fonts/GoMono-Bold.woff') format('woff'),
-      url('/fonts/GoMono-Bold.ttf') format('truetype'),
-      url('/fonts/GoMono-Bold.svg#GoMono-Bold') format('svg');
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/IBMPlexMono-Bold.woff2') format('woff2');
   font-weight: bold;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-  font-family: 'Go Mono';
-  src: url('/fonts/GoMono-BoldItalic.eot');
-  src: url('/fonts/GoMono-BoldItalic.eot?#iefix') format('embedded-opentype'),
-      url('/fonts/GoMono-BoldItalic.woff2') format('woff2'),
-      url('/fonts/GoMono-BoldItalic.woff') format('woff'),
-      url('/fonts/GoMono-BoldItalic.ttf') format('truetype'),
-      url('/fonts/GoMono-BoldItalic.svg#GoMono-BoldItalic') format('svg');
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/IBMPlexMono-MediumItalic.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/IBMPlexMono-SemiBoldItalic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/IBMPlexMono-BoldItalic.woff2') format('woff2');
   font-weight: bold;
   font-style: italic;
-}
-
-@font-face {
-  font-family: 'Go Mono';
-  src: url('/fonts/GoMono-Italic.eot');
-  src: url('/fonts/GoMono-Italic.eot?#iefix') format('embedded-opentype'),
-      url('/fonts/GoMono-Italic.woff2') format('woff2'),
-      url('/fonts/GoMono-Italic.woff') format('woff'),
-      url('/fonts/GoMono-Italic.ttf') format('truetype'),
-      url('/fonts/GoMono-Italic.svg#GoMono-Italic') format('svg');
-  font-weight: normal;
-  font-style: italic;
+  font-display: swap;
 }
 
 body {
   background-color: #ffffff;
   color: #000000;
-  font-family: "Go Mono";
+  font-family: "IBM Plex Mono", monospace;
+  /* sscaffold asks for 300; the Medium cut is the lightest face we ship */
+  font-weight: 500;
 }
 
 body img {
@@ -69,7 +63,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Go Mono";
+  font-family: "IBM Plex Mono", monospace;
   margin-bottom: 0px;
 }
 
@@ -217,10 +211,39 @@ article.h-entry section.e-content p {
   margin-bottom: 0px;
 }
 
-article.h-entry h1.p-name {
+body main div h1 {
   margin-top: 1rem;
 }
 
-body main div h1 {
+/* statement type: heavy, tight mono headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+/* statement type: the logo and article titles go heavy italic */
+h1#logo,
+h1#logo a:link,
+article.h-entry h1.p-name {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* the logo is the quiet one of the two — SemiBold italic */
+h1#logo,
+h1#logo a:link {
+  font-weight: 600;
+}
+
+article.h-entry h1.p-name {
   margin-top: 1rem;
+  font-size: 3.2rem;
+  letter-spacing: -0.05em;
 }
