@@ -2,12 +2,15 @@
   inputs = {
     flake-utils.url = "github:numtide/flake-utils";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    pre-commit.url = "git+https://git.xsfx.dev/xsteadfastx/pre-commit-nix.git";
+    pre-commit.inputs.pre-commit-hooks.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs =
     {
       nixpkgs,
       flake-utils,
+      pre-commit,
       ...
     }:
     flake-utils.lib.eachDefaultSystem (
@@ -72,14 +75,40 @@
           '';
         };
 
+        preCommitGen = pre-commit.lib.generate {
+          inherit pkgs system;
+          src = ./.;
+          extra = {
+            hooks = {
+              # typos is an English spell checker; the prose here is German,
+              # so it only looks at code — and not at the vendored CSS, which
+              # is full of English typos we cannot fix without forking it.
+              typos = {
+                files = "\\.(js|css|nix)$";
+                excludes = [
+                  "themes/xsfx/static/css/(sscaffold|fontawesome)\\.css"
+                  "themes/xsfx/static/js/.*\\.min\\.js"
+                ];
+              };
+            };
+          };
+          extraPackages = [
+            pkgs.git
+            pkgs.hugo
+          ];
+          extraShellHook = ''
+            echo "xsteadfastx.org devshell"
+            # hugo.toml is generated from Nix — link it into the workspace
+            ln -sfn '${siteConfig}' hugo.toml
+          '';
+        };
       in
       {
         packages.default = site;
         checks.default = site;
-        formatter = pkgs.nixfmt-rfc-style;
-        devShells.default = pkgs.mkShell {
-          packages = [ pkgs.hugo ];
-        };
+        checks.pre-commit-check = preCommitGen.pre-commit-check;
+        inherit (preCommitGen) formatter;
+        devShells.default = preCommitGen.devShell;
       }
     );
 }
