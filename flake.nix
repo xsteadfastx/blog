@@ -66,7 +66,9 @@
             # no .git in the store path
             export HUGO_ENABLEGITINFO=false
             hugo --minify --gc --destination build
-            # /feed/ is the RSS mirror
+            # /feed/ is a mirror for subscribers from the WordPress/Pelican
+            # days. Proper fix is a 301 in the webserver, not a copied file —
+            # until the deploy path is settled this keeps the old URL alive.
             mkdir -p build/feed
             cp build/index.xml build/feed/index.html
             runHook postBuild
@@ -76,6 +78,17 @@
             cp -r build/* "$out/"
           '';
         };
+
+        # a broken build can silently produce empty output; assert the shape
+        smoke = pkgs.runCommand "site-smoke-test" { } ''
+          test -s ${site}/index.html
+          grep -q 'XSTE' ${site}/index.html
+          test -s ${site}/index.json
+          test -s ${site}/feed/index.html
+          test -s ${site}/fonts/IBMPlexMono-Medium.woff2
+          test -n "$(find ${site} -name index.html -print -quit)"
+          touch $out
+        '';
 
         preCommitGen = pre-commit.lib.generate {
           inherit pkgs system;
@@ -102,8 +115,11 @@
       in
       {
         packages.default = site;
-        checks.default = site;
-        checks.pre-commit-check = preCommitGen.pre-commit-check;
+        checks = {
+          default = site;
+          inherit smoke;
+          inherit (preCommitGen) pre-commit-check;
+        };
         inherit (preCommitGen) formatter;
         devShells.default = preCommitGen.devShell;
       }
