@@ -10,7 +10,7 @@ draft: false
 
 Danke Bodo und danke Mario Sixtus!
 
-{{< tweet 1235306580314292229 >}}
+https://twitter.com/i/status/1235306580314292229
 
 Zum Kontext:
 
