@@ -21,9 +21,23 @@ document.querySelectorAll("iframe[data-src]").forEach(function (frame) {
     "<span></span><small>klicken zum laden</small></span>";
   plate.querySelector(".embed-plate__box > span").textContent = label;
 
-  // a video shortcode fills the column, a bandcamp player keeps its own 300px
+  // a video fills the column, a bandcamp player keeps its own 300px. Anything
+  // wide enough to be a video does — the old posts carry <iframe width="480"
+  // height="360"> by hand, and the ratio comes from those same attributes, so a
+  // 4:3 archive frame stays 4:3 instead of being forced into 16:9
+  var w = parseInt(frame.getAttribute("width"), 10);
+  var h = parseInt(frame.getAttribute("height"), 10);
   var fluid =
-    frame.hasAttribute("data-fluid") || /%$/.test(frame.getAttribute("width") || "");
+    frame.hasAttribute("data-fluid") ||
+    /%$/.test(frame.getAttribute("width") || "") ||
+    (w >= 400 && h > 0);
+  if (fluid && w >= 400 && h > 0) {
+    // the width/height attributes would otherwise win over aspect-ratio and
+    // stretch the frame to a 640x480 box at full width
+    frame.style.width = "100%";
+    frame.style.height = "auto";
+    frame.style.aspectRatio = w + " / " + h;
+  }
 
   // a span, not a div: these frames sit inside paragraphs
   var wrap = document.createElement("span");

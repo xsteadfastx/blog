@@ -84,10 +84,10 @@ poster() {
 			# a nightly VHS rip and a studio clip should not give a black plate
 			# and a white one. Then a fifth of the width, back up with nearest,
 			# six gray levels. Block edges survive a lossy encode, halftone noise
-			# does not — 35 KB this way against 373 KB dithered
+			# does not — 15 KB this way against 373 KB dithered
 			y0=$(luma "$seg")
 			adj=$(awk -v y="${y0:-120}" 'BEGIN { d = (120 - y) / 255; if (d < -0.3) d = -0.3; if (d > 0.5) d = 0.5; printf "%.3f", d }')
-			"${FF[@]}" -v error -y -i "$seg" -frames:v 20 \
+			"${FF[@]}" -v error -y -i "$seg" -frames:v 10 \
 				-vf "fps=10,scale=96:-2:flags=area,scale=480:-2:flags=neighbor,format=gray,eq=brightness=$adj:contrast=1.1,lutyuv=y=floor(val/43)*43" \
 				-loop 0 -q:v 60 "$webp"
 			n=$(frames "$webp")
