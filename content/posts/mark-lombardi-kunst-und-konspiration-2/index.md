@@ -32,6 +32,3 @@ bevor die Contentmafia das Gatter zunagelt.
 >
 > <cite>[ARTE](http://www.arte.tv/guide/de/043707-000/mark-lombardi-kunst-und-konspiration)</cite>
 
-<p>
-<script type="text/javascript" src="https://www-secure.arte.tv/arte_vp/embed.php?json_url=http://arte.tv/papi/tvguide/videos/stream/player/D/043707-000_PLUS7-D/ALL/ALL.json⟨=de_DE&amp;config=arte_tvguide"></script>
-</p>

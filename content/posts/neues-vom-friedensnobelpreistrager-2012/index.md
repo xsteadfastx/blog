@@ -42,6 +42,3 @@ https://twitter.com/pantoffelpunk/status/387477854004719616
 Arte sendete gestern die Dokumention "Festung Europa". Ich schäme mich
 in Grund und Boden...
 
-<p>
-<script type="text/javascript" src="http://www.arte.tv/playerv2/embed.php?json_url=http://arte.tv/papi/tvguide/videos/stream/player/D/047330-000_PLUS7-D/ALL/ALL.json⟨=de_DE&amp;config=arte_tvguide"></script>
-</p>

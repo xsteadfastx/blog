@@ -22,7 +22,4 @@ Also gibt es keine Ausreden mehr wieso man es nicht gehört hat...
 > — vinzv (@vinzv) [September 9,
 > 2012](https://twitter.com/vinzv/status/244764646907731969)
 
-<p>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-</p>
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=http%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F2368192&amp;show_artwork=true"></iframe>

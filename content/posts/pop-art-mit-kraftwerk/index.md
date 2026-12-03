@@ -64,6 +64,3 @@ München gezeigt.
 Und nun kommen wir zu der Dokumentation "Pop-Art" auf dem Sender ARTE.
 Schaut sie euch an bevor die Contentmafia sie offline gehen lässt:
 
-<p>
-<script type="text/javascript" src="http://www.arte.tv/playerv2/embed.php?json_url=http://arte.tv/papi/tvguide/videos/stream/player/D/048927-000_PLUS7-D/ALL/ALL.json⟨=de_DE&amp;config=arte_tvguide"></script>
-</p>

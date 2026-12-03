@@ -24,7 +24,4 @@ schlecht. Siehe zum Beispiel
 Über das DIY-Internet der Occupy Bewegung in New York wurde ein kleiner
 Dokumentarfilm gedreht. Es lohnt sich diesen auch anzuschauen...
 
-<p>
-<script src="http://player.ooyala.com/player.js?embedCode=Mwd3ZiNDqrBZQbPHQ22AFVD_LdKTUF1Y&amp;width=584&amp;deepLinkEmbedCode=Mwd3ZiNDqrBZQbPHQ22AFVD_LdKTUF1Y&amp;height=328"></script>
-</p>
 ([via](http://www.crackajack.de/2012/04/06/free-the-network-documentary-about-diy-internet/))

@@ -19,7 +19,7 @@ Vollgepackt mit Anekdoten, Gedichten und wunderschönen Liedern. Zwei
 großartige Künstler auf einer Bühne. Und dann releasen sie das ganze
 auch noch unter der Creative Commons Lizenz. Amanda Palmer hat die Sache
 mit der Musikindustrie eh
-[begriffen](http://xsteadfastx.org/2012/05/02/ach-ich-stehe-auf-diese-umbruchstimmung-die-gerade/).
+[begriffen](https://xsteadfastx.org/2012/05/02/ach-ich-stehe-auf-diese-umbruchstimmung-die-gerade/).
 Und ich bin dankbar dafür.
 
 > DEAR DOWNLOADER of MUSIC,

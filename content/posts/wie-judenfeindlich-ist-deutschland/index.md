@@ -10,7 +10,7 @@ date: "2013-10-30T10:34:00+01:00"
 author: marvin
 draft: false
 ---
-![DSC\_0058](3132266905_5e035cb1c8_b.jpg)
+![DSC_0058](3132266905_5e035cb1c8_b.jpg)
 
 Die Antwort ist "erschreckend sehr". Und hier geht es nicht um die
 offensichtlichen Anschuldigungen und Brunnenvergifter-Mythen. Wie oft

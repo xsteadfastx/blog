@@ -10,7 +10,7 @@ date: "2014-02-26T14:32:00+01:00"
 author: marvin
 draft: false
 ---
-![dsc\_0137.jpg](4166708116_104c9c0473_b.jpg)
+![dsc_0137.jpg](4166708116_104c9c0473_b.jpg)
 
 Mir fällt es oft sehr schwer über Jerusalem zu schreiben. Zu viel denke
 ich über diese Stadt nach, zu sehr sehne ich mich danach wieder dort hin

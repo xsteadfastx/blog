@@ -12,7 +12,7 @@ author: marvin
 draft: false
 ---
 Ich hatte ja schon mal über das Pirate Cinema
-[gebloggt](http://xsteadfastx.org/2013/06/06/the-pirate-cinema-bittorrent-kunst/).
+[gebloggt](https://xsteadfastx.org/2013/06/06/the-pirate-cinema-bittorrent-kunst/).
 Zwei Künstler die sich die Top 100 der gefragten Torrents auf Pirate Bay
 seeden. Die einzelnen zerstückelten Teile des Transfers werden dann per
 Beamer projiziert. Das ganze ist dann sehr glitchig und irgendwie auch

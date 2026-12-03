@@ -1,0 +1,13 @@
+{{/* Inline instead of Hugo's div-plus-absolute-frame: a shortcode used inside a
+     paragraph produced <p><div>, which the parser splits apart. */}}
+<iframe
+  class="video"
+  data-fluid
+  src="https://www.youtube.com/embed/{{ .Get 0 }}"
+  title="YouTube video"
+  width="560"
+  height="315"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen
+></iframe>

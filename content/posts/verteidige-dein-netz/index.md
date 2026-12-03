@@ -40,7 +40,7 @@ Neben der Problematik für den Endnutzer (weniger und unpräzise
 Suchergebnisse) steigt auch die Unsicherheit bei Inhaltserzeugern.
 Schließlich gibt gerade dazu keine vernünftigen Gesetze. Das ganze kann
 man in der aktuellen
-[Abmahnhölle](http://xsteadfastx.org/2012/10/09/abmahnholle/) sehen.
+[Abmahnhölle](https://xsteadfastx.org/2012/10/09/abmahnholle/) sehen.
 Auch wie das Gesetz zustande kam, sollte man mal kritisch beleuchten.
 Sascha Lobo hat dazu einen sehr lesenwerten
 [Blogeintrag](http://saschalobo.com/2012/08/31/funf-entscheidende-fragen-zum-leistungsschutzrecht/)

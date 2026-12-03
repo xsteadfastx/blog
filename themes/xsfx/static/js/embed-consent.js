@@ -21,29 +21,24 @@ document.querySelectorAll("iframe[data-src]").forEach(function (frame) {
     "<span></span><small>klicken zum laden</small></span>";
   plate.querySelector(".embed-plate__box > span").textContent = label;
 
-  // Hugo's youtube shortcode sizes the frame from a padded parent and fills it
-  // absolutely; wrapping that frame would give the plate a zero-height box, so
-  // the parent itself becomes the plate's box.
-  var wrap;
-  if (getComputedStyle(frame).position === "absolute") {
-    wrap = frame.parentElement;
-    wrap.classList.add("embed-in");
-  } else {
-    wrap = document.createElement("div");
-    wrap.className = "embed";
-    // a player asking for width="100%" has no intrinsic width, so give the
-    // wrapper the percentage instead of letting inline-block shrink to nothing
-    if (/%$/.test(frame.getAttribute("width") || "")) wrap.style.width = "100%";
-    frame.before(wrap);
-    wrap.append(frame);
-  }
-  wrap.append(plate);
+  // a video shortcode fills the column, a bandcamp player keeps its own 300px
+  var fluid =
+    frame.hasAttribute("data-fluid") || /%$/.test(frame.getAttribute("width") || "");
+
+  // a span, not a div: these frames sit inside paragraphs
+  var wrap = document.createElement("span");
+  wrap.className = "embed";
+  if (fluid) wrap.style.width = "100%";
+  frame.before(wrap);
+  wrap.append(frame, plate);
 
   // fit the wordmark to the plate: mono advances ~0.62em, so a 300px bandcamp
   // player gets a smaller one than a full-width video
-  var width = frame.getBoundingClientRect().width;
-  if (width) {
-    var size = (width * 0.7) / (label.length * 0.62);
+  var box = wrap.getBoundingClientRect();
+  if (box.width) {
+    // the label has to fit both ways: a 720x120 arte frame cannot carry the
+    // same type as a 16:9 video
+    var size = Math.min((box.width * 0.7) / (label.length * 0.62), box.height * 0.22);
     plate.style.fontSize = Math.round(Math.min(38, Math.max(10, size))) + "px";
   }
 

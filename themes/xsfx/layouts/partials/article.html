@@ -1,20 +1,22 @@
-<h1 class="p-name"><a class="u-url" href="{{ .Permalink }}">{{ .Title }}</a></h1>
-{{ if (isset .Params "date") }}
+{{- $p := .p -}}
+{{- $level := .level -}}
+<h{{ $level }} class="p-name"><a class="u-url" href="{{ $p.Permalink }}">{{ $p.Title }}</a></h{{ $level }}>
+{{ if (isset $p.Params "date") }}
 <p>
   <small>
-    <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "02.01.2006 15:04" }}</time>
-    <a rel="author" class="p-author h-card" href="{{ .Site.BaseURL }}">{{ .Site.Params.AuthorName }}</a>
-    {{ if .GitInfo }}/// <a href="https://github.com/xsteadfastx/blog/commit/{{ .GitInfo.Hash }}">{{ .GitInfo.AbbreviatedHash }}</a>{{ end }}
-    {{ if .Params.tags }}///{{ end }}
-    {{ range .Params.tags }}
+    <time class="dt-published" datetime="{{ $p.Date.Format "2006-01-02T15:04:05-07:00" }}">{{ $p.Date.Format "02.01.2006 15:04" }}</time>
+    <a rel="author" class="p-author h-card" href="{{ site.BaseURL }}">{{ site.Params.AuthorName }}</a>
+    {{ if $p.GitInfo }}/// <a href="https://github.com/xsteadfastx/blog/commit/{{ $p.GitInfo.Hash }}">{{ $p.GitInfo.AbbreviatedHash }}</a>{{ end }}
+    {{ if $p.Params.tags }}///{{ end }}
+    {{ range $p.Params.tags }}
     <a class="p-category" href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">{{ . }}</a>
     {{ end }}
   </small>
 </p>
 {{ end }}
-<section class="p-summary">{{ .Summary | plainify }}</section>
+<section class="p-summary">{{ $p.Summary | plainify }}</section>
 <section class="e-content">
 {{/* External frames keep their URL in data-src: nothing is requested from the
      provider until the reader clicks (see static/js/embed-consent.js). */}}
-{{ .Content | replaceRE `(?s)(<iframe[^>]*?)\ssrc="((?:https?:)?//[^"]+)"` `${1} data-src="${2}" src="about:blank"` | safeHTML }}
+{{ $p.Content | replaceRE `(?s)(<iframe[^>]*?)\ssrc="((?:https?:)?//[^"]+)"` `${1} data-src="${2}" src="about:blank"` | safeHTML }}
 </section>

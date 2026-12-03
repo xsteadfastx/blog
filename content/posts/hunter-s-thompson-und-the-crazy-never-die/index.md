@@ -37,9 +37,6 @@ unbeantwortet.
 > — xsteadfastx (@xsteadfastx) [September 10,
 > 2012](https://twitter.com/xsteadfastx/status/245075757297201152)
 
-<p>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-</p>
 Um wenigstens etwas in dieses Posting zu packen, verlinke ich auf eine
 sehr nette Dokumentation mit dem Namen "Buy The Ticket, Take The Ride"
 und hoffe auf ein Einlenken des, von mir, heißgeliebten

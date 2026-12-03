@@ -1,7 +1,7 @@
 {{ define "main" }}
   <main>
     <article class="h-entry single-page">
-      {{ partial "article.html" . }}
+      {{ partial "article.html" (dict "p" . "level" 1) }}
     </article>
   </main>
 {{ end }}

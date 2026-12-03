@@ -19,6 +19,3 @@ Tweets lesen...wieder mal eine Perle des geistigen Zerfalls...
 > — Erika Steinbach (@SteinbachErika) [February 15,
 > 2012](https://twitter.com/SteinbachErika/status/169881266274054144)
 
-<p>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-</p>

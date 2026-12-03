@@ -81,8 +81,8 @@ a:hover {
   color: #848484;
 }
 
-h1#logo,
-h1#logo a:link {
+#logo,
+#logo a:link {
   /* one family for the whole site: Plex Light italic in caps. The caps carry
      the height that lowercase lacked, so the lightest face still holds at this
      size. Fluid, because ten caps are ~6em wide: 11vw keeps the word inside a
@@ -101,18 +101,20 @@ h1#logo a:link {
   text-decoration: line-through;
 }
 
-h1#logo {
+#logo {
   margin: 0;
+  /* the wordmark is an h1 on the home page and a p everywhere else, so the
+     white plate and the centring must not hang off the tag name */
+  text-align: center;
 }
 
-h1#logo a:link,
-h1#logo a:visited {
+#logo a:link,
+#logo a:visited {
   background-color: #ffffff;
   color: #000000;
 }
 
-main h1,
-h1#logo {
+main h1 {
   text-align: center;
 }
 
@@ -150,7 +152,7 @@ header {
   border-bottom-style: solid;
   border-bottom-width: 10px;
   /* equal breathing room above and below the plate; the h1 margin that used
-     to provide the top half is gone (see h1#logo) */
+     to provide the top half is gone (see #logo) */
   padding-top: 2rem;
   padding-bottom: 2rem;
 }
@@ -252,8 +254,10 @@ h6 {
 }
 
 /* article titles: Light italic, the quiet counterpart to the caps wordmark
-   (the wordmark itself is set in its own block at the top of this file) */
-article.h-entry h1.p-name {
+   (the wordmark itself is set in its own block at the top of this file). Hung
+   on the class, not the tag: a post title is an h1, a teaser on a list is an
+   h2, and both are the same title. */
+article.h-entry .p-name {
   margin-top: 1rem;
   font-size: 5rem;
   font-weight: 300;
@@ -271,26 +275,29 @@ article.h-entry h1.p-name {
    embed-consent.js, so a 300px bandcamp player and a full-width video both fit. */
 .embed {
   position: relative;
-  display: inline-block;
+  /* block, so two embeds never sit side by side in one paragraph; fit-content,
+     so a 300px player stays 300px and a video takes the column */
+  display: block;
+  width: fit-content;
   max-width: 100%;
   /* two embeds in a row, and the text around them, need air */
   margin: 1.2rem 0;
 }
 
-/* the frame is absolutely positioned inside its own aspect-ratio box (Hugo's
-   youtube shortcode), so that box is the plate's frame instead of a new div */
-.embed-in {
-  position: relative;
-  margin: 1.2rem 0;
+/* video shortcodes emit a plain inline frame; the box comes from here */
+.video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
 }
 
-.embed iframe,
-.embed-in iframe {
+.embed iframe {
   visibility: hidden;
+  /* old players carry a fixed width="480" and blew the column open on a phone */
+  max-width: 100%;
 }
 
-.embed.is-loaded iframe,
-.embed-in.is-loaded iframe {
+.embed.is-loaded iframe {
   visibility: visible;
 }
 
@@ -299,6 +306,7 @@ article.h-entry h1.p-name {
   inset: 0;
   width: 100%;
   height: 100%;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -369,4 +377,32 @@ article.h-entry h1.p-name {
   --play-fg: #000000;
   background-color: #000000;
   color: #ffffff;
+}
+
+/* quotes: the site's language is a thick black rule, not a serif italic blob.
+   The last line of a quote is its source, so it steps back. */
+article .e-content blockquote {
+  margin: 1.2rem 0;
+  padding: 0.2rem 0 0.2rem 1rem;
+  border-left: 10px solid #000000;
+}
+
+article .e-content blockquote p {
+  margin: 0 0 0.6rem;
+}
+
+article .e-content blockquote p:last-child {
+  margin-bottom: 0;
+  font-size: 0.85em;
+}
+/* keyboard users get the same black bar the design uses elsewhere */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #000000;
+  outline-offset: 2px;
+}
+
+/* bare URLs in old posts were wider than a phone screen */
+article .e-content {
+  overflow-wrap: break-word;
 }

@@ -20,6 +20,3 @@ Weiten des Internetz verschwinden zu lassen...Danke Erika... \<3
 > — Erika Steinbach (@SteinbachErika) [March 16,
 > 2012](https://twitter.com/SteinbachErika/status/180751527374368768)
 
-<p>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-</p>

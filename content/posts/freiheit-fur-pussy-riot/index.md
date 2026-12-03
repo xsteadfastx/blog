@@ -44,9 +44,6 @@ Steinbach:
 > — Erika Steinbach (@SteinbachErika) [August 3,
 > 2012](https://twitter.com/SteinbachErika/status/231351482258169857)
 
-<p>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-</p>
 Ach so... Respekt für Gotteshäusern. Eine weitere Aussage von ihr macht
 mir aber ehrlich gesagt sehr viel Angst:
 
@@ -58,9 +55,6 @@ mir aber ehrlich gesagt sehr viel Angst:
 > — Erika Steinbach (@SteinbachErika) [August 3,
 > 2012](https://twitter.com/SteinbachErika/status/231344047011270657)
 
-<p>
-<script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-</p>
 Und da sind wir bei einem ganz anderen Punkt. Wie würde sich Deutschland
 verhalten? Wieso beansprucht die Kirche in Deutschland immer noch
 schräge Sondergesetze? Ich erinnere an das Tanzverbot an Karfreitag.
