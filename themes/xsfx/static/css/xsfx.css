@@ -97,6 +97,8 @@ h1#logo a:link {
   /* 1.6 line box so nothing pokes out of the white plate */
   line-height: 1.6;
   text-shadow: 3px 3px #848484;
+  /* durchgestrichene Wortmarke — bewusst so */
+  text-decoration: line-through;
 }
 
 h1#logo {
