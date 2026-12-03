@@ -3,6 +3,7 @@
 # shows what waits behind it instead of the plain halftone.
 #
 #   nix run .#embed-posters -- content/posts/some-post/index.md
+#   nix run .#embed-posters -- --prune    # drop posters no post references
 #
 # Writes static/posters/<id>.webp: a short grayscale loop for video, a still for
 # audio. The id is the last path segment of the embed, which is the same string
@@ -117,28 +118,53 @@ poster() {
 	echo "keine vorlage: $id ($url)"
 }
 
+sources_in() { # every embed of a post, as a URL
+	{
+		grep -oE '<iframe[^>]* src="[^"]*"' "$1" | sed -E 's/.* src="([^"]*)"/\1/'
+		grep -oE '\{\{< *youtube +[A-Za-z0-9_-]+' "$1" |
+			awk '{print "https://www.youtube.com/embed/" $NF}'
+		grep -oE '\{\{< *vimeo +[A-Za-z0-9_-]+' "$1" |
+			awk '{print "https://player.vimeo.com/video/" $NF}'
+	} | grep -v '^$'
+}
+
+id_of() { # the same last-segment rule embed-consent.js uses
+	printf '%s\n' "$1" | grep -oE '/(embed|video|tracks|details)/[A-Za-z0-9_-]+' |
+		head -1 | cut -d/ -f3
+}
+
+# a poster is a cache entry, not content: one nobody references any more goes
+if [ "${1:-}" = "--prune" ]; then
+	referenced=$(
+		find content -name '*.md' -print0 | while IFS= read -r -d '' f; do sources_in "$f"; done |
+			while read -r src; do id_of "$src"; done | sort -u
+	)
+	for f in "$out"/*.webp; do
+		[ -e "$f" ] || continue
+		id=$(basename "$f" .webp)
+		if printf '%s\n' "$referenced" | grep -qx "$id"; then
+			continue
+		fi
+		echo "verwaist: $id"
+		rm -f "$f"
+	done
+	echo "fertig: $(find "$out" -name '*.webp' | wc -l) Poster, $(printf '%s\n' "$referenced" | grep -c .) Verweise"
+	exit 0
+fi
+
 for post in "$@"; do
 	[ -f "$post" ] || {
 		echo "kein post: $post" >&2
 		continue
 	}
-	# same pattern as embed-consent.js: the id is the last segment of the embed
 	while read -r src; do
-		[ -n "$src" ] || continue
-		id=$(printf '%s\n' "$src" | grep -oE '/(embed|video|tracks|details)/[A-Za-z0-9_-]+' | head -1 | cut -d/ -f3)
+		id=$(id_of "$src")
 		[ -n "$id" ] || {
 			echo "unbekanntes embed: ${src:0:60}"
 			continue
 		}
 		poster "$(page_url "$src")" "$id"
-	done < <(
-		# raw iframes, then the video shortcodes — those are most of the archive
-		grep -oE '<iframe[^>]* src="[^"]*"' "$post" | sed -E 's/.* src="([^"]*)"/\1/'
-		grep -oE '\{\{< *youtube +[A-Za-z0-9_-]+' "$post" |
-			awk '{print "https://www.youtube.com/embed/" $NF}'
-		grep -oE '\{\{< *vimeo +[A-Za-z0-9_-]+' "$post" |
-			awk '{print "https://player.vimeo.com/video/" $NF}'
-	)
+	done < <(sources_in "$post")
 done
 
 exit 0
