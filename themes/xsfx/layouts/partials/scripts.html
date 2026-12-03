@@ -1,4 +1,4 @@
-<script src="/js/jquery-3.4.1.min.js"></script>
+{{ with resources.Get "js/jquery-3.4.1.min.js" }}{{ with . | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>{{ end }}{{ end }}
 <script>
   $(document).ready(function() {
 
@@ -10,4 +10,4 @@
 
   });
 </script>
-<script src="/js/embed-consent.js" defer></script>
+{{ with resources.Get "js/embed-consent.js" }}{{ with . | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}{{ end }}

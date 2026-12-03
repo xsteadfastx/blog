@@ -6,8 +6,12 @@
   <title>{{ if eq .Title .Site.Title }}{{ .Title }}{{ else }}{{ .Site.Title }} | {{ .Title }}{{ end }}</title>
   {{ with .Site.Params.description }}<meta name="description" content="{{ . }}">{{ end }}
   {{ with .Site.Params.author }}<meta name="author" content="{{ . }}">{{ end }}
-  <link rel="stylesheet" href="{{ "/css/sscaffold.css" | relURL }}">
-  <link rel="stylesheet" href="{{ "/css/xsfx.css" | relURL }}">
+  {{/* fingerprinted: the site is rebuilt often and a cached stylesheet made the
+       browser show yesterday's layout while the server had today's */}}
+  {{ with resources.Get "css/sscaffold.css" }}{{ with . | fingerprint }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}{{ end }}
+  {{ with resources.Get "css/xsfx.css" }}{{ with . | fingerprint }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}{{ end }}
   {{ with .OutputFormats.Get "RSS" -}}
     {{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .RelPermalink $.Site.Title | safeHTML }}
   {{- end }}

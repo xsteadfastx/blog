@@ -1,7 +1,7 @@
 {{ define "footerfiles" }}
-<script src="/js/fuse.min.js"></script>
-<script src="/js/jquery.mark.min.js"></script>
-<script src="{{ "js/search.js" | absURL }}"></script>
+{{ with resources.Get "js/fuse.min.js" }}{{ with . | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>{{ end }}{{ end }}
+{{ with resources.Get "js/jquery.mark.min.js" }}{{ with . | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>{{ end }}{{ end }}
+{{ with resources.Get "js/search.js" }}{{ with . | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>{{ end }}{{ end }}
 {{ end }}
 {{ define "main" }}
 <main>
