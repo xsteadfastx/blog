@@ -37,7 +37,7 @@ Geschichte aufgerollt. Die Witwe Miariam Weissenstein und ihr Enkel Ben
 Peter Weissenstein müssen mit der Situation umgehen. Herzzerreissend.
 
 Mehr Infos gibt es auf der Arte
-[Seite](http://www.arte.tv/de/leben-in-bildern/7248470.html).
+[Seite](https://www.arte.tv/de/leben-in-bildern/7248470.html).
 
 <p>
 <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=10,0,0,0" id="playerArte" allowscriptaccess="always" width="640" height="410">

@@ -12,7 +12,7 @@ draft: false
 
 Es war ein sehr trauriger Tag im Internetz...der Trololo-Guy, oder auch
 [Eduard Anatoljewitsch
-Chil](http://de.wikipedia.org/wiki/Eduard_Anatoljewitsch_Chil) im
+Chil](https://de.wikipedia.org/wiki/Eduard_Anatoljewitsch_Chil) im
 "real-life", ist gestorben. Zu seinem Andenken kommt jetzt eine zu 800%
 verlangsamte Version seines Liedes, was durch diesen Effekt wie ein
 Ambient Meisterwerk klingt.

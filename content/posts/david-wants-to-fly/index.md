@@ -18,11 +18,11 @@ liebe ist Twin Peaks. Ich habe die Gold Box in wenigen Tagen
 durchgeschaut und war absolut begeistert. Ein Geniestreich.
 
 Die Kehrseite von David Lynch ist die Sekte "[Transzendentale
-Meditation](http://de.wikipedia.org/wiki/Transzendentale_Meditation)" zu
+Meditation](https://de.wikipedia.org/wiki/Transzendentale_Meditation)" zu
 der David Lynch gehört. Er gehört nicht nur dazu sondern ist auch eins
 der großen Aushängeschilder und Missionare. Neben ihm sind die üblichen
 60er Jahre Hippies Anhänger des Gurus [Maharishi Mahesh
-Yogi](http://de.wikipedia.org/wiki/Maharishi_Mahesh_Yogi). Die Bilder
+Yogi](https://de.wikipedia.org/wiki/Maharishi_Mahesh_Yogi). Die Bilder
 der Beatles als sie in Indien bei ihm waren sind unvergessen und tauchen
 immer wieder auf. In all den Jahren hat der verstorbene Guru ein
 milliardenschweres Imperium aufgebaut. Wie bei jeder "guten" Sekte

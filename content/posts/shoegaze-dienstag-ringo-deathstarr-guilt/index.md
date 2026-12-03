@@ -10,6 +10,6 @@ author: marvin
 draft: false
 ---
 
-[Ringo Deathstarr](http://www.ringodeathstarr.org/) hatte ich hier schon öfters. Sie wollen nicht mit My Bloody Valentine verglichen werden aber wenn man sie hört weiß man einfach bescheid. Dies ist ja auch garnicht schlimm. Ich mag es.
+[Ringo Deathstarr](https://www.ringodeathstarr.org/) hatte ich hier schon öfters. Sie wollen nicht mit My Bloody Valentine verglichen werden aber wenn man sie hört weiß man einfach bescheid. Dies ist ja auch garnicht schlimm. Ich mag es.
 
 {{< soundcloud_tracks 222317128 >}}

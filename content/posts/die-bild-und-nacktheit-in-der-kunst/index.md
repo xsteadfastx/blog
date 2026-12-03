@@ -42,7 +42,7 @@ Kunstkritiker versuchen:
 
 Weltklasse!
 
-([via](http://www.bild.de/regional/ruhrgebiet/ausstellung/peep-show-im-museum-25781366.bild.html))
+([via](https://www.bild.de/regional/ruhrgebiet/ausstellung/peep-show-im-museum-25781366.bild.html))
 
 **Update**: Hier noch mehr Kommentare von BILD-Lesern...
 

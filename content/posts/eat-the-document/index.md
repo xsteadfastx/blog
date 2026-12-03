@@ -13,9 +13,9 @@ Document" ist nun endlich online. Der, von Bob Dylan selber
 geschnittene, Dokumentar Film über seine Europa Tournee 1966. Ja genau,
 der legendären "Judas" Tour. Einige Auschnitte des Films kennt man schon
 aus Martin Scorsese Film "[No Direction
-Home](http://de.wikipedia.org/wiki/No_Direction_Home_%E2%80%93_Bob_Dylan)".
+Home](https://de.wikipedia.org/wiki/No_Direction_Home_%E2%80%93_Bob_Dylan)".
 Er ist start an den Film "[Dont Look
-Back](http://de.wikipedia.org/wiki/Dont_Look_Back)" von D. A. Pennebaker
+Back](https://de.wikipedia.org/wiki/Dont_Look_Back)" von D. A. Pennebaker
 angelehnt. Er zeigt Dylan bei der Tour 1966. Neben den erstklassigen
 Liveaufnehmen lohnt er sich wegen den Nebenszenen. Dylan wie er zum
 Beispiel den Time Redakteur in Grund und Boden redet oder wie er Joan

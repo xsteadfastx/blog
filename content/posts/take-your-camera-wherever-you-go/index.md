@@ -13,4 +13,4 @@ draft: false
 Das will ich immer machen... irgendwie bin ich zu schüchtern für den
 scheiß...  
 
-([via](http://thisisnthappiness.com/post/28527313250/guide-for-design-students))
+([via](https://thisisnthappiness.com/post/28527313250/guide-for-design-students))

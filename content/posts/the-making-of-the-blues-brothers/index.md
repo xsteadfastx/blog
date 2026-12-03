@@ -18,7 +18,7 @@ Brothers kann ich einfach immer wieder ansehen.
 
 Vor ein paar Tagen habe ich einen Artikel zu der Entstehung des Films
 auf der Website der [Vanity
-Fair](http://www.vanityfair.com/hollywood/2013/01/making-of-blues-brothers-budget-for-cocaine)
+Fair](https://www.vanityfair.com/hollywood/2013/01/making-of-blues-brothers-budget-for-cocaine)
 gelesen. Wirklich lesenswert. Hier ist eine Dokumentation die zum 25
 jährigen Jubiläum entstanden ist:
 

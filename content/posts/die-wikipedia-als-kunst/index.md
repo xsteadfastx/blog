@@ -27,10 +27,10 @@ So schön ist es dann wenn man sieht was aus Open Source Technologie
 alles entstehen kann. Wie die Wikipedia in den Kontext der Kunst gerückt
 wird. Ein Contentlieferant der besten Schule. Die Carlo Ratti Associati
 hat ein Manifest zu [Opensource Architecture auf der
-Wikipedia](http://en.wikipedia.org/wiki/Open_Source_Architecture)
+Wikipedia](https://en.wikipedia.org/wiki/Open_Source_Architecture)
 verfasst. Dieser Beitrag wird fleissig editiert und erweitert. Zur
 Design Bienniale in Istanbul haben sie einen [Plotter an die Wand
-montiert](http://www.dezeen.com/2012/10/16/open-source-architecture-manifesto-by-walter-nicolino-and-carlo-ratti/)
+montiert](https://www.dezeen.com/2012/10/16/open-source-architecture-manifesto-by-walter-nicolino-and-carlo-ratti/)
 der alle Edits und Eingriffe in den Artikel aufschreibt und verarbeitet.
 In Realtime. Was ein schönes Ding.
 

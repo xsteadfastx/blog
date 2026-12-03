@@ -51,7 +51,7 @@ Mutter der Familie hat hinten auf das Foto folgendes geschrieben:
 
 Jedes Jahr kommen die Enkel dieser Familie nach Yad Vashem um ihren
 Leuchter
-[abzuholen](http://lubavitch.com/news/article/2030091/Judea-Lives-The-Story-of-A-Chanukah-Menorah.html)
+[abzuholen](https://lubavitch.com/news/article/2030091/Judea-Lives-The-Story-of-A-Chanukah-Menorah.html)
 um ihn dann in ihr Fenster zu stellen. Gerade diese Berichte aus dem
 Holocaust bewegen mich doch sehr.
 

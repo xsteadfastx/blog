@@ -14,7 +14,7 @@ draft: false
 
 Eigentlich sollte das Leben sich ja so anfühlen wie Belle & Sebastian
 klingen.
-[Pitchfork](http://pitchfork.com/news/49599-pitchforktv-presents-a-documentary-on-belle-and-sebastians-if-youre-feeling-sinister/)
+[Pitchfork](https://pitchfork.com/news/49599-pitchforktv-presents-a-documentary-on-belle-and-sebastians-if-youre-feeling-sinister/)
 hat jetzt eine Dokumentation über ihr Album "If Your're Feeling
 Sinister" bei Youtube hochgeladen.
 

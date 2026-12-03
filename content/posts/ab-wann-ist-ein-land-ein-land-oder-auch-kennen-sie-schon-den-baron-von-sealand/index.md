@@ -45,7 +45,7 @@ Leben es als ein solches akzeptiert und ansieht. Viel schöner ist die
 Idee unabhängig zu sein...selber Länder zu definieren und in ihnen zu
 leben. Natürlich gibt es in der Richtung auch komische Ströhmungen wie
 die [kommissarische
-Reichsregierung](http://de.wikipedia.org/wiki/Kommissarische_Reichsregierung)...aber
+Reichsregierung](https://de.wikipedia.org/wiki/Kommissarische_Reichsregierung)...aber
 die meine ich damit nicht. Die Freiheit ist das was mich beeindruckt.
 Den Lebensraum zu nehmen der uns gehören sollte. Vielleicht spricht auch
 gerade nur der Besetzer-Romantiker aus mir...

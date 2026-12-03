@@ -50,9 +50,9 @@ Das Universum malt einen psychedelischen Traum.
 > Colo.
 >
 > For more information about the Cassini-Huygens mission, visit:
-> http://www.nasa.gov/cassini and http://saturn.jpl.nasa.gov. The
+> https://www.nasa.gov/cassini and http://saturn.jpl.nasa.gov. The
 > Cassini imaging team homepage is at http://ciclops.org.
 >
 > Image Credit: NASA/JPL-Caltech/SSI  
 >
-> <cite>[NASA](http://www.nasa.gov/mission_pages/cassini/multimedia/pia14944.html)</cite>
+> <cite>[NASA](https://www.nasa.gov/mission_pages/cassini/multimedia/pia14944.html)</cite>

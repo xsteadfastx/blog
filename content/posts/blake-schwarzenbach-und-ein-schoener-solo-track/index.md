@@ -14,4 +14,4 @@ Blake Schwarzenbach, Teil der legendären Bands "Jawbreaker" und "Jets To Brazil
 
 {{< soundcloud_tracks 215271477 >}}
 
-([via](http://www.brooklynvegan.com/archives/2015/07/jawbreakers_bla.html))
+([via](https://www.brooklynvegan.com/archives/2015/07/jawbreakers_bla.html))

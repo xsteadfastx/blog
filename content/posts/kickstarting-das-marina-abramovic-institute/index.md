@@ -14,7 +14,7 @@ draft: false
 
 Ich und Performancekunst. Wir haben da ein nicht so tolles Verhältnis.
 Wenn aber Marina Abramovic ein [Kickstarter
-Projekt](http://www.kickstarter.com/projects/422090958/marina-abramovic-institute-the-founders)
+Projekt](https://www.kickstarter.com/projects/422090958/marina-abramovic-institute-the-founders)
 gestartet hat um ein Institut aufzubauen und in ihrem Promovideo Lady
 Gaga auftreten lässt ist das Grund genug das hier zu posten. Das ganze
 ist nicht ganz NSFW...

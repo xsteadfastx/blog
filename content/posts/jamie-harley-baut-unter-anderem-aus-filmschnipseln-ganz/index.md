@@ -11,7 +11,7 @@ draft: false
 ---
 Jamie Harley baut, unter anderem, aus Filmschnipseln ganz tolle Musik
 Videos. Ich bin gerade auf sein
-[Tumblr-Blog](http://jamieharley.tumblr.com/) gestossen und kann gar
+[Tumblr-Blog](https://jamieharley.tumblr.com/) gestossen und kann gar
 nicht aufhören seine Videos anzuschauen.
 
 Hier ein Beispiel für sein Werk... "Moon Colors" von Two Bicycles...

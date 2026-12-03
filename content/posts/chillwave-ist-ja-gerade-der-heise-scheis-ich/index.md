@@ -21,7 +21,7 @@ Da freue ich mich dann besonders wenn so Bands wie ANNE mit ihrem Album
 ich das ich nicht an die Vinyl hier in Deutschland komme... meh
 
 Das ganze Album kann man sich bei "[Brooklyn
-Vegan](http://www.brooklynvegan.com/archives/2011/11/anne_release_dr.html#more)"
+Vegan](https://www.brooklynvegan.com/archives/2011/11/anne_release_dr.html#more)"
 anhören.
 
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=http%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F1352049&amp;show_artwork=true&amp;secret_token=s-o7Qnh"></iframe>

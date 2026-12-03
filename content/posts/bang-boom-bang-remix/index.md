@@ -19,4 +19,4 @@ kann man eigentlich leben ohne dieses Meisterwerk gesehen zu haben?
 
 {{< vimeo 46588921   >}}
 
-([via](http://www.spiegeloffline.de/2012/07/29/bang-boom-bang-remix-eine-hommage-an-einen-der-besten-deutschen-filme-aller-zeiten/))
+([via](https://www.spiegeloffline.de/2012/07/29/bang-boom-bang-remix-eine-hommage-an-einen-der-besten-deutschen-filme-aller-zeiten/))

@@ -11,7 +11,7 @@ draft: false
 ![festivalofcolors](festivalofcolors.jpg)
 
 Mein innerer Hippie ist schon wieder ganz aus dem Häuschen. Das
-[Festival of Colors](http://de.wikipedia.org/wiki/Holi) ist ein
+[Festival of Colors](https://de.wikipedia.org/wiki/Holi) ist ein
 indischer Feiertag der sich natürlich auch nach Amerika durchgegraben
 hat. Und wenn man die Bilder sieht weiß man wieso. Das muss ein Spaß
 sein...

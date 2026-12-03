@@ -11,7 +11,7 @@ draft: false
 
 Gerade in der analogen Fotografie gibt es so viel Techniken und
 Prozesse... heute habe ich über die
-[Daguerreotypie](http://de.wikipedia.org/wiki/Daguerreotypie) gelesen
+[Daguerreotypie](https://de.wikipedia.org/wiki/Daguerreotypie) gelesen
 und diese kleine Dokumentation dazu angeschaut. Es war eins der ersten
 Verfahren wie man Fotos machen konnte die einem auch erhalten bleiben.
 Es wurde auf eine Silberplatte fotografiert. Großartig...

@@ -15,7 +15,7 @@ draft: false
 Ok. Nichts neues. Uns allen war eigentlich schon vorher klar das
 Russland nicht gerade zu den herausragenden Verfechtern der Demokratie
 zählen. Es gibt viele Gründe weswegen gerade der "Schauprozess" gegen
-P[ussy Riot](http://de.wikipedia.org/wiki/Pussy_Riot) einem echt so sehr
+P[ussy Riot](https://de.wikipedia.org/wiki/Pussy_Riot) einem echt so sehr
 auf die Nerven geht. Die Künstler performen in der
 Christ-Erlöser-Kathedrale. In ihrem so genannten "Punk Gebet" geht es um
 Putin, die orthodoxe Kirche Russlands und ihre Vertreter die aufgerufen
@@ -25,7 +25,7 @@ nun bis zu sieben Jahren Haft im Arbeitslager. Ungewollt komisch wirkt
 der geplante Putin-Presse-Coup in dem er um milde Strafen für die drei
 Frauen fordert. Weltklasse! Die Urteilsverkünding wird in ein paar Tagen
 sein. Ich bitte euch darum euch zu
-[informieren](http://www.amnesty.de/urgent-action/ua-122-2012-3/prozessbeginn)
+[informieren](https://www.amnesty.de/urgent-action/ua-122-2012-3/prozessbeginn)
 und zu
 [handeln](http://takeaction.amnestyusa.org/siteapps/advocacy/ActionItem.aspx?c=6oJCLQPAJiJUG&b=6645049&aid=517749)!
 Kunst darf nicht kriminalisiert werden!

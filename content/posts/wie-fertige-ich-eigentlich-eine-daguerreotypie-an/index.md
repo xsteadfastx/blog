@@ -22,7 +22,7 @@ hielt.
 > zwischen 1835 und 1839 entwickelt hat. Die Daguerreotypie war schon
 > bei ihrer Veröffentlichung ein fertig ausgebildetes, voll
 > praxistaugliches System."  
->  <cite>[Wikipedia](http://de.wikipedia.org/wiki/Daguerreotypie)</cite>
+>  <cite>[Wikipedia](https://de.wikipedia.org/wiki/Daguerreotypie)</cite>
 
 Und passend zur aktuellen Patentsdiskussion:
 
@@ -30,7 +30,7 @@ Und passend zur aktuellen Patentsdiskussion:
 > jedermann zur freien und unentgeltlichen Nutzung zur Verfügung.
 > Ausgenommen war jedoch England aufgrund der vorherigen Erteilung eines
 > Patentes an einen Lizenznehmer Daguerres."  
->  <cite>[Wikipedia](http://de.wikipedia.org/wiki/Daguerreotypie)</cite>
+>  <cite>[Wikipedia](https://de.wikipedia.org/wiki/Daguerreotypie)</cite>
 
 Patent-Fu ist also schon sehr alt. Patente waren, sind und bleiben die
 Bremse der Kreativität.

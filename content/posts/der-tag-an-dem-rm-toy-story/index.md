@@ -14,4 +14,4 @@ draft: false
 Der Tag an dem `rm *` Toy Story 2 löschte...
 
 {{< youtube EL_g0tyaIeE   >}}
-([via](http://kottke.org/12/05/how-pixar-almost-deleted-toy-story-2))
+([via](https://kottke.org/12/05/how-pixar-almost-deleted-toy-story-2))

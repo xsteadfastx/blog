@@ -16,4 +16,4 @@ ist das Video zu "Sabotage" interpretiert mit Kindern...your argument
 ist immer noch invalid...
 
 {{< vimeo 42106181   >}}
-([via](http://kottke.org/12/05/sabotage-you-know-for-kids))
+([via](https://kottke.org/12/05/sabotage-you-know-for-kids))

@@ -12,4 +12,4 @@ Erst vor ein paar Tagen habe ich mich gefragt was Wild Nothing wohl so treibt. E
 
 {{< youtube 2XVwA4XCDeM >}}
 
-([via](http://pitchfork.com/news/62246-wild-nothing-announces-new-album-life-of-pause-shares-tv-queen-and-to-know-you/))
+([via](https://pitchfork.com/news/62246-wild-nothing-announces-new-album-life-of-pause-shares-tv-queen-and-to-know-you/))

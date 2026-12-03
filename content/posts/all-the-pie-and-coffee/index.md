@@ -14,7 +14,7 @@ draft: false
 Ich würde es fast die Mutter aller Supercuts nennen. Oder den Supercut
 auf den ich seit der Supercut-Welle gewartet habe. Eine Zusammenschnitt
 aller Kaffee-, und Kuchenszenen. Danke [Bryan
-Menegus](http://gifthorsedentistry.tumblr.com/).
+Menegus](https://gifthorsedentistry.tumblr.com/).
 
 Als kleine Zugabe gibt es eine Infografik von Slacktory über den
 Kaffeekonsum in der Serie.

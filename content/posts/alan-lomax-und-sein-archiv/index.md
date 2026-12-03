@@ -27,5 +27,5 @@ Alan Lomax widmete sich der Aufzeichnung von Interviews und Musik aus
 der ganzen Welt aber zu meist amerikanischer Folk-Musik. Er tingelte von
 Land zu Land und nahm Menschen und ihre Musik auf. Was mir bis heute
 nicht bewusst war: Es gibt sein Archiv im
-[Internetz](http://research.culturalequity.org/audio-guide.jsp). Ich bin
+[Internetz](https://research.culturalequity.org/audio-guide.jsp). Ich bin
 dann erstmal weg...

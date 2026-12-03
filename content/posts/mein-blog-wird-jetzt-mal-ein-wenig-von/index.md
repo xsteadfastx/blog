@@ -12,7 +12,7 @@ author: marvin
 draft: false
 ---
 Mein Blog wird jetzt mal ein wenig von Psychedelic geflutet. Aus
-[Gründen](http://www.blauenacht.nuernberg.de/) versuche ich mich gerade
+[Gründen](https://www.blauenacht.nuernberg.de/) versuche ich mich gerade
 ein wenig zu inspirieren...
 
 Hier sind einige Videos als die großartige Joshua Light Show in Berlin

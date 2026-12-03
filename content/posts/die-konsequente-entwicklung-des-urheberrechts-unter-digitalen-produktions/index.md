@@ -22,7 +22,7 @@ draft: false
 > das Recht auf Schutz des geistigen Eigentums seiner Bürger
 > durchzusetzen. Die Akademie der Künste wird sie dabei unterstützen.
 
-- [AdK-Blog](http://www.adk.de/de/blog/index.htm?we_objectID=30927)
+- [AdK-Blog](https://www.adk.de/de/blog/index.htm?we_objectID=30927)
 
 Was soll man nur zu einer Kunsteinrichtung wie die Akademie der Künste
 in Berlin sagen die versuchen wollen das Urheberrecht mit einem

@@ -10,7 +10,7 @@ author: marvin
 draft: false
 ---
 
-![cc-by-nc [XKCD](http://xkcd.com/1199/)](silence.png)
+![cc-by-nc [XKCD](https://xkcd.com/1199/)](silence.png)
 
 XKCD widmetseinen heutigen Strip einer meiner liebsten Kunstarbeiten.
 [4′33″](https://de.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3) von John

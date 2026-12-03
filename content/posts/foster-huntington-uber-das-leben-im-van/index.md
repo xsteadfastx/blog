@@ -20,8 +20,8 @@ Blogs ganz wunderbare Fotos und erzeugt jeden Tag in mir den Wunsch es
 ihm gleich zu tun. Nebenbei betreibt er ganz tolle Blogs. Unter anderem
 [van-life](http://www.van-life.net/), [the burning
 house](http://www.theburninghouse.com/), [a restless
-transplant](http://www.arestlesstransplant.com/) und ein Blog für die
-Outdoorfirma [Patagonia](http://patagonia.tumblr.com/). Fernweh bis
+transplant](https://www.arestlesstransplant.com/) und ein Blog für die
+Outdoorfirma [Patagonia](https://patagonia.tumblr.com/). Fernweh bis
 Meppen...
 
 {{< vimeo 46271767 >}}

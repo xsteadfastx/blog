@@ -11,7 +11,7 @@ draft: false
 ![artworks-000068571467-ctyent-t500x500](artworks-000068571467-ctyent-t500x500.jpg)
 
 Tycho alias Scott Hansen schafft ein digitales Gesamtkunstwerk.
-Angefangen bei seinen grandiosen [Blog](http://blog.iso50.com/) (eins
+Angefangen bei seinen grandiosen [Blog](https://blog.iso50.com/) (eins
 der wenigen die ich nicht nur um RSS-Reader lesen, sondern auch ab und
 zu direkt ansurfe), seinen Artworks bis hin zu dem wunderbaren
 melancholischen, elektrischen Dreampop.

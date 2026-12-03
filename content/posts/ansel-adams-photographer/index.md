@@ -11,13 +11,13 @@ draft: false
 ![640371](640371.jpg)
 
 Wie gut es tut alte Aufnahmen von der Foto-Legende [Ansel
-Adams](http://de.wikipedia.org/wiki/Ansel_Adams) bei der Arbeit zu
+Adams](https://de.wikipedia.org/wiki/Ansel_Adams) bei der Arbeit zu
 betrachten. Der ganze Prozess des Fotografierens weit weg von Photoshop
 und der ganz fürchterlichen HDR-Fotografie. Man füllt sich gleich wieder
 motiviert in die alte Technik einzusteigen, zu lernen und vor allem zu
 träumen. Übrigens bin ich ganz begeistert von der Qualität dieser kurzen
 Dokumentation aus den 50er Jahren. Das verdanken wir den [A/V
-Geeks](http://www.avgeeks.com/)...
+Geeks](https://www.avgeeks.com/)...
 
 {{< youtube efHKUxrgC0U >}}
 

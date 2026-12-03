@@ -12,7 +12,7 @@ draft: false
 ![764px-The_Little_Western_Wall_P6070072](764px-The_Little_Western_Wall_P6070072.jpg)
 
 Was man hier oben sieht ist die [HaKotel
-HaKatan](http://en.wikipedia.org/wiki/Little_Western_Wall) oder auch die
+HaKatan](https://en.wikipedia.org/wiki/Little_Western_Wall) oder auch die
 kleine Klagemauer genannt.
 
 Die "Klagemauer" ist vielleicht eins der bekanntesten heiligen Städte
@@ -62,7 +62,7 @@ heiligen Land diese zu besuchen.
 
 Mehr Infos:
 
--   [ateret](http://www.ateret.org.il/english/buildings/hakotel-hakatan.asp)
--   [wikipedia](http://en.wikipedia.org/wiki/Little_Western_Wall)
+-   [ateret](https://www.ateret.org.il/english/buildings/hakotel-hakatan.asp)
+-   [wikipedia](https://en.wikipedia.org/wiki/Little_Western_Wall)
 
  

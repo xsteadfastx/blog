@@ -47,7 +47,7 @@ Und ich bin dankbar dafür.
 > LOVE, afp
 
 Das ganze könnt ihr euch
-[hier](http://amandapalmer.net/producttypes/featured/) klicken.
+[hier](https://amandapalmer.net/producttypes/featured/) klicken.
 
 {{< youtube 1UK7EmzrLXQ >}}
 

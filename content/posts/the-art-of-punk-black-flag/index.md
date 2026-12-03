@@ -14,7 +14,7 @@ draft: false
 
 Das Museum of Contemporary Art in Los Angeles hat vor ein paar Tagen die
 erste Folge ihrer Serie "[The Art of
-Punk](http://www.youtube.com/user/MOCATV/videos)" online gestellt. Das
+Punk](https://www.youtube.com/user/MOCATV/videos)" online gestellt. Das
 Artwork der Punk/Hardcore-Releases waren mit der Grund wieso ich damals
 angefangen habe diese Musik in mich aufzusaugen. Sie provozieren, öffnen
 den Wunsch nach Antworten auf gesellschaftliche Lebensweisen. Vieles
@@ -30,6 +30,6 @@ viele Klassiker des Punk aufgreift und gestalterische und geschichtliche
 Analysen liefert. Eigentlich will ich jetzt mein Skateboard rausholen
 und so tun als ob ich wieder 16 bin. Danke [Bo
 Bushnell](https://twitter.com/BoBushnell) und [Bryan Ray
-Turcotte](http://killyouridols.com/).
+Turcotte](https://killyouridols.com/).
 
 {{< youtube N0u04EqNVjo >}}

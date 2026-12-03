@@ -10,8 +10,8 @@ date: "2011-08-29T09:58:00+02:00"
 author: marvin
 draft: false
 ---
-[Shepard Fairey](http://de.wikipedia.org/wiki/Shepard_Fairey) ist ja
-neben [Banksy](http://de.wikipedia.org/wiki/Banksy) der Künstler der
+[Shepard Fairey](https://de.wikipedia.org/wiki/Shepard_Fairey) ist ja
+neben [Banksy](https://de.wikipedia.org/wiki/Banksy) der Künstler der
 einem sofort einfällt...denkt man doch an Streetart. Das Obama HOPE
 Poster oder seine Klamottenlinie...mehr braucht es nicht zu sagen. Er
 ist mitten im Mainstream angekommen. In letzter Zeit fallen mir immer

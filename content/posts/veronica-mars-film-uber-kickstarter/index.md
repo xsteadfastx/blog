@@ -19,7 +19,7 @@ wird es mehr. Das Ziel sind \$2.000.000! Jeder der mich kennt weiß von
 meiner aller liebsten Serie "Veronica Mars". Wie viele DVD-Boxen ich
 schon gekauft und verschenkt habe um Leute mit der Serie anzufixen.
 Also, auf zu
-[Kickstarter](http://www.kickstarter.com/projects/559914737/the-veronica-mars-movie-project)
+[Kickstarter](https://www.kickstarter.com/projects/559914737/the-veronica-mars-movie-project)
 und wenn ihr die Serie nicht kennt: Für ein paar Euros die Staffeln auf
 Amazon klicken und süchtig werden.
 

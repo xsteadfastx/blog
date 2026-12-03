@@ -22,7 +22,7 @@ gelernt. Eigentlich finde ich immer etwas sehr interessant. Diesmal war
 es der Zufall und meine lange nächtliche Fahrt dich mich dieses Juwel
 hören lies. "The Crazy Never Die". Ein Radiofeature über Hunter S.
 Thompson. Der Sender wiederholte dieses Feature weil es den [deutschen
-Radiopreis gewonnen hat](http://www.dradio.de/aktuell/1860132/). Ok, ich
+Radiopreis gewonnen hat](https://www.dradio.de/aktuell/1860132/). Ok, ich
 kannte "Fear And Loathing In Las Vegas". Viel mehr wusste ich über
 Mister Thompson nicht. Fast zwei Stunden wurde ich unterhalten und
 natürlich informiert. Und jetzt kommt das traurige dieser Geschichte.

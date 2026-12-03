@@ -19,7 +19,7 @@ Doctor Who irgendwie im Internetz schauen muss. Ich lag falsch. Wie ich
 herausfand, gibt es Screenings der Folge weltweit in Kinos. Unter
 anderem auch in Nürnberg im Cinecitta. Das zeigte mir die blaue
 Polizeirufbox auf einer
-[Karte](http://www.doctorwho.tv/watch-the-day-of-the-doctor) an. Nun
+[Karte](https://www.doctorwho.tv/watch-the-day-of-the-doctor) an. Nun
 hängen die ausgedruckten Karten in meinem Büro und ich bin über
 glücklich. Als kleinen Heißmacher gibt es jetzt den ersten Teaser zur
 Episode... yeah...

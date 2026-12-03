@@ -15,4 +15,4 @@ begeistert...
 
 {{< youtube yAEm382PeS4 >}}
 
-([via](http://www.thisiscolossal.com/2013/08/hank-bought-a-bus/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+colossal+%28Colossal%29))
+([via](https://www.thisiscolossal.com/2013/08/hank-bought-a-bus/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+colossal+%28Colossal%29))

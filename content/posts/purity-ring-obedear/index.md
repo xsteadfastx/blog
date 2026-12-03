@@ -15,6 +15,6 @@ und Chillwave Sachen finde ich eh super interessant und die Purity Ring
 Songs die ich bis jetzt kannte um so mehr.
 
 Zur Ankündigung des Albums haben sie einen Song den man umsonst
-[runterladen](http://purityringsongs.com/) kann. Großartig!
+[runterladen](https://purityringsongs.com/) kann. Großartig!
 
 {{< youtube ETbGpGJNVLM >}}

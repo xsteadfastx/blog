@@ -23,7 +23,7 @@ Kindle-Bildschirmen bei der Entscheidung helfen? Eher nicht. Sie sind
 aber trotzdem ganz wunderbar anzuschauen. [Silvio
 Russo](http://www.silviolorusso.com/home/?project=56-broken-kindle-screens)
 und [Sebastian
-Schmieg](http://sebastianschmieg.com/56brokenkindlescreens/) haben 56
+Schmieg](https://sebastianschmieg.com/56brokenkindlescreens/) haben 56
 Bilder von den Bildschirmen gesammelt und als Buch veröffentlicht.
 
 > “56 Broken Kindle Screens” is a print on demand paperback that
@@ -41,4 +41,4 @@ denken.
 
 {{< vimeo 48643156 >}}
 
-([via](http://boingboing.net/2012/09/09/56-broken-kindle-screens-book.html))
+([via](https://boingboing.net/2012/09/09/56-broken-kindle-screens-book.html))

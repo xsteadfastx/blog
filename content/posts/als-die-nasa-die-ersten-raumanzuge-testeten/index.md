@@ -15,4 +15,4 @@ draft: false
 
 ![Space Suits](7142971855_6b46510ee1_b.jpg)
 
-([via](http://blog.iso50.com/31688/nasas-early-space-suit-tests/))
+([via](https://blog.iso50.com/31688/nasas-early-space-suit-tests/))

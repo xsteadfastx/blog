@@ -22,7 +22,7 @@ Veranstaltung einfach mal, mit einem Vortrag der in einem Oil Spill
 endete, gehackt. Großartigst! So geht ziviler Ungehorsam. Wir sollten
 uns die Veranstaltungen nicht von solchen Konzernen wegnehmen lassen.
 
-Das Peng!-Collective schreibt auf ihrer [Seite](http://slamshell.com/):
+Das Peng!-Collective schreibt auf ihrer [Seite](https://slamshell.com/):
 
 > Am 11. Dezember 2013 hat Shell zum Science Slam eingeladen. Junge
 > Wissenschaftler\_innen präsentieren ihre Ideen zum Thema erneuerbare

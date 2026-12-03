@@ -10,7 +10,7 @@ date: "2013-05-02T11:41:00+02:00"
 author: marvin
 draft: false
 ---
-[![cc-by-sa Joe Decruyenaere](800px-Salvation_Mountain_001.jpg)](http://www.flickr.com/people/38213125@N00)
+[![cc-by-sa Joe Decruyenaere](800px-Salvation_Mountain_001.jpg)](https://www.flickr.com/people/38213125@N00)
 
 Leonard Knight fasziniert mich. Er ist einer dieser Menschen die einen
 so inspirieren, dass es ganz egal ist welchen Nutzen oder Erfolg

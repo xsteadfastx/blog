@@ -19,4 +19,4 @@ Fernweh...here I come...
 
 {{< youtube WxfZkMm3wcg >}}
 
-([via](http://www.whudat.de/make-it-count-in-10-tagen-um-die-welt-clip/))
+([via](https://www.whudat.de/make-it-count-in-10-tagen-um-die-welt-clip/))

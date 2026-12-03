@@ -21,10 +21,10 @@ sind, jetzt werden die Bücher auch noch inhaltlich zerstört. Danke für
 nichts, liebe Contentmafia!
 
 [Sidim
-Changes](http://de.scribd.com/doc/148113352/Sidim-Changes "View Sidim Changes on Scribd")
+Changes](https://de.scribd.com/doc/148113352/Sidim-Changes "View Sidim Changes on Scribd")
 by
-[torrentfreak](http://de.scribd.com/torrentfreak "View torrentfreak's profile on Scribd")
+[torrentfreak](https://de.scribd.com/torrentfreak "View torrentfreak's profile on Scribd")
 
 <iframe class="scribd_iframe_embed" src="https://www.scribd.com/embeds/148113352/content?start_page=1&amp;view_mode=scroll&amp;access_key=key-eqzkw7o6dv6k26955qk&amp;show_recommendations=true" data-auto-height="false" data-aspect-ratio="0.706896551724138" scrolling="no" id="doc_27856" width="100%" height="600" frameborder="0"></iframe>
 
-([via](http://www.crackajack.de/2013/06/18/ebook-drm-rewrites-text/))
+([via](https://www.crackajack.de/2013/06/18/ebook-drm-rewrites-text/))

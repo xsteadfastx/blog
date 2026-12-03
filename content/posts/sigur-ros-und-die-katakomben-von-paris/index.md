@@ -14,12 +14,12 @@ male angehört habe, mache ich zur Zeit noch einen kleinen Bogen um die
 Platte. Die Düsterkeit von Kveikur würde mir gerade einfach zu sehr zu
 schaffen machen. Und trotzdem liebe ich die Band und alles was sie
 anfasst. Für den Youtube-Kanal "[La
-Blogotheque](http://www.blogotheque.net/)", welche Bands immer an
+Blogotheque](https://www.blogotheque.net/)", welche Bands immer an
 interessanten und außergewöhnlichen Orten auftreten lässt, hat Sigur Ros
 im unterirdischen Paris gespielt. Über diese
 [Katakomben](https://de.wikipedia.org/wiki/Katakomben_von_Paris) hatte
 ich vor längerer Zeit in der [National
-Geographic](http://ngm.nationalgeographic.com/2011/02/paris-underground/shea-text)
+Geographic](https://ngm.nationalgeographic.com/2011/02/paris-underground/shea-text)
 gelesen. Es sind Tunnelsysteme stillgelegter Steinbrüche unter der
 Stadt, die zum größtenteils nicht öffentlich zugänglich sind. Und doch
 sollen sie ein zentraler Punkt für Kunst in Paris sein. Ist das nicht

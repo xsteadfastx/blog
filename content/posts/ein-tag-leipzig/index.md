@@ -64,7 +64,7 @@ Auf dem Weg zur Hochschule für Grafik und Buchkunst...
 ![Leipzig](7765948608_0e49895b4e_b.jpg)
 
 Dann sind wir in die [Galerie für Zeitgenössische
-Kunst](http://www.gfzk-leipzig.de/) gegangen.
+Kunst](https://www.gfzk-leipzig.de/) gegangen.
 
 ![Leipzig](7765945634_5bd1073d56_b.jpg)
 

@@ -12,7 +12,7 @@ draft: false
 ![archiveorg](archiveorg.jpg)
 
 Es ist der erste Teil einer Dokumentation über
-[Archive.org](http://archive.org) erschienen. Archive.org hat es sich
+[Archive.org](https://archive.org) erschienen. Archive.org hat es sich
 zum Auftrag gemacht das größte digitale Archive zu werden. Zu werden?
 Ich glaube man kann wirklich sagen das es das längst ist. Ich könnte
 tagelang im Archiv stöbern. Von alten Public-Domain Spielfilmen bis hin
@@ -38,4 +38,4 @@ Wissens. Gänsehaut überall...
 
 <iframe src="https://archive.org/embed/archive_documentary_internet_archive_sequence" width="640" height="480" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
-([via](http://www.crackajack.de/2013/02/15/the-internet-archive-documentary/))
+([via](https://www.crackajack.de/2013/02/15/the-internet-archive-documentary/))

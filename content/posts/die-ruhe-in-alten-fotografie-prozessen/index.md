@@ -13,7 +13,7 @@ draft: false
 Was eine wunderbare Ruhe in dem Prozess des Fotografierens liegt. Ich
 rede nicht von digitalem, schnellem Knipsen. Sich Zeit zunehmen für die
 Materialien, das Motiv, den Prozess. [Matt
-Morris](http://www.mattmorrisfilms.com/) hat eine kurze Dokumentation
+Morris](https://www.mattmorrisfilms.com/) hat eine kurze Dokumentation
 über einen Fotografen, mit dem Namen Harry Taylor, gemacht. Großartig...
 
 {{< vimeo 53077087 >}}

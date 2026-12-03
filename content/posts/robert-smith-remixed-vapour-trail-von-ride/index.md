@@ -15,4 +15,4 @@ Es gibt ja schon lange keine Neuigkeiten von The Cure. Doch nun hat Robert Smith
 
 {{< soundcloud_tracks 226878880 >}}
 
-([via](http://www.stereogum.com/1835516/ride-vapour-trail-robert-smith-remix/mp3s/))
+([via](https://www.stereogum.com/1835516/ride-vapour-trail-robert-smith-remix/mp3s/))

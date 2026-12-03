@@ -13,7 +13,7 @@ draft: false
 Wenn ich eins an der Hippiezeit liebe dann sind es die hoch
 psychedelischen Lightshow auf den Konzerten der 60er Jahre. Vorreiter
 war der gute Herr [Joshua
-White](http://de.wikipedia.org/wiki/The_Joshua_Light_Show) der eine
+White](https://de.wikipedia.org/wiki/The_Joshua_Light_Show) der eine
 Gruppe von bis zu 10 Menschen um sich hatte. Ich bekomme einfach nicht
 genug von diesem Projektionen...
 

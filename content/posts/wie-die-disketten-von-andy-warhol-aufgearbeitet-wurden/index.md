@@ -11,7 +11,7 @@ draft: false
 ---
 Vor einiger Zeit ging durchs Netz, dass Disketten von Andy Warhol
 gefunden und "restauriert"
-[wurden](http://boingboing.net/2014/04/24/lost-warhol-originals-extracte.html).
+[wurden](https://boingboing.net/2014/04/24/lost-warhol-originals-extracte.html).
 Andy Warhol hatte im Zuge einer Promokampagne einen Amiga 1000 gebutzt
 um Bilder am Computer zu zeichnen. An diesem Beispiel wird die gesamte
 Tragik von digitalen Formaten klar. Disketten zerfallen und Formate sind

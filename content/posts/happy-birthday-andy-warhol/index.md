@@ -15,7 +15,7 @@ Viele halten dich für überschätzt. Ich liebe deine Sachen. Heute wäre
 dein Geburtstag und zur Feier des Tages gibt es hier Testaufnahmen die
 du von einigen großartigen Künstlern gemacht hast. Nebenbei wurde gerade
 an deinem Grab eine
-[Webcam](http://earthcam.com/usa/pennsylvania/pittsburgh/warhol/?cam=warhol_figmentstream)
+[Webcam](https://earthcam.com/usa/pennsylvania/pittsburgh/warhol/?cam=warhol_figmentstream)
 installiert. Geburtstagsluftballons im Wind...
 
 {{< youtube exFokKr-WEg >}}

@@ -37,7 +37,7 @@ Von allem in der Welt was man damit anstellen kann.
 > Virginia Tech music majors sing the finalized score and the K-12
 > students control the character avatars.
 
-Mehr darüber gibt es [hier](http://www.icat.vt.edu/funding/operacraft).
+Mehr darüber gibt es [hier](https://www.icat.vt.edu/funding/operacraft).
 Ich bin Fan.
 
 Ihr müsst auf Minute 20 springen. Vorher passiert nicht viel.

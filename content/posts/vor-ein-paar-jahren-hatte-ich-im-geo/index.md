@@ -23,7 +23,7 @@ halten. Nach den Jahren des Religionsverbotes scheint es da wirklich ein
 Religionsvakuum zu geben welches gefüllt werden will. Ich bin auf jeden
 Fall froh endlich zu wissen wie der "Messias der Taiga" nun heißt...
 [Sergei Anatoljewitsch
-Torop](http://de.wikipedia.org/wiki/Sergei_Anatoljewitsch_Torop).
+Torop](https://de.wikipedia.org/wiki/Sergei_Anatoljewitsch_Torop).
 
 VICE hat einen kleinen Dokumentarfilm über ihn gedreht...
 [hier](http://www.vice.com/read/the-mysteries-of-the-teacher-0000099-v18n12?Contentpage=-1)
@@ -32,4 +32,4 @@ geht es zu dem Artikel...
 {{< youtube W2Cv5hZfOmk >}}
 
 (pic cc
-[Sawromat](http://en.wikipedia.org/wiki/File:Vissarion-bulgary.jpg))
+[Sawromat](https://en.wikipedia.org/wiki/File:Vissarion-bulgary.jpg))

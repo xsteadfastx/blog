@@ -11,7 +11,7 @@ draft: false
 Dieses wunderbare Electro-Project von Drew Harris hat ein neues Album
 herausgebracht. Wenn ich das richtig verstanden habe ist es kein
 Nachfolge Album zu
-[Adventures](http://grmnygrmny.bandcamp.com/album/adventures). Es
+[Adventures](https://grmnygrmny.bandcamp.com/album/adventures). Es
 beinhaltet alte Aufnahmen der er remastered hat. Seit dem ich Germany
 Germany live in Nürnberg gesehen habe ist seine Musik mit dem letzten
 Sommer verschmolzen. Ich denke daran zurück wie wunderschön der Sommer

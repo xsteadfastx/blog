@@ -8,7 +8,7 @@ date: "2012-11-26T12:13:00+01:00"
 author: marvin
 draft: false
 ---
-[![cc by MrFredFedora](6077697151_26018b584b_b.jpg)](http://www.flickr.com/photos/fredfedora/6077697151/)
+[![cc by MrFredFedora](6077697151_26018b584b_b.jpg)](https://www.flickr.com/photos/fredfedora/6077697151/)
 
 Die Hoffnung stirbt zu letzt. Es passieren bei analogen Fotografieren
 immer wieder großartige Sachen. Sachen die die Plastik-Photoshop-Gang
@@ -24,4 +24,4 @@ es jetzt dieses Ebook mit Beispielen und Anleitung gibt.
 
 <http://www.caffenol-cookbook.com/>
 
-([via](http://caffenol.blogspot.de/2012/11/the-caffenol-cookbook-and-bible.html))
+([via](https://caffenol.blogspot.de/2012/11/the-caffenol-cookbook-and-bible.html))

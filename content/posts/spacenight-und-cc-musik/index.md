@@ -22,7 +22,7 @@ Nächte.
 
 Nach der letzten GEMA-Gebührenerhöhung sollte diese nun um Januar das
 letzte mal gesendet werden. Eine
-[Anfrage](http://research-institute.blogspot.de/2013/01/space-night-auf-br-alpha.html)
+[Anfrage](https://research-institute.blogspot.de/2013/01/space-night-auf-br-alpha.html)
 an das BR-Fernsehen wurde wie folgt beantwortet:
 
 > …vielen Dank für Ihre Anfrage an das Bayerische Fernsehen!
@@ -49,7 +49,7 @@ das Videomaterial der Nasa unter Public Domain veröffentlicht wird. Ein
 riesiger Nebeneffekt wäre die öffentliche Verbreitung von freier Musik
 und ein Fuß in der Tür der "großen Medien". Das Blog METAWELLE
 veröffentlichte einen [offenen
-Brief](http://metawelle.net/2013/01/18/netaudio-space-night) an den
+Brief](https://metawelle.net/2013/01/18/netaudio-space-night) an den
 BR-Alpha Chef Werner Reuß mit vielen sehr guten Ideen für die Einbindung
 freier Musik in das Konzept. Zum Beispiel wurde schon ein [Wiki mit
 Musikvorschlägen](http://wiki.superpolar.com/index.php?title=GEMA-freie_Musik_f%C3%BCr_die_SpaceNight)
@@ -60,4 +60,4 @@ https://twitter.com/ARD\_Presse/status/293784473886154752
 Man könnte von einem kleinen Wunder sprechen. Danke BR-Alpha für eure
 offenen Ohren!
 
-Mehr Infos [hier](http://www.heise.de/tp/blogs/6/153598)...
+Mehr Infos [hier](https://www.heise.de/tp/blogs/6/153598)...

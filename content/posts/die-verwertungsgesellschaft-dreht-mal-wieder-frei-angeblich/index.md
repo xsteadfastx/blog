@@ -13,7 +13,7 @@ draft: false
 Die "Verwertungsgesellschaft" dreht mal wieder frei. Angeblich sei
 Vogelgezwitscher eine Urheberrechtsverletzung. Zumindest wird das nun
 bei einem Video über wilden Salat auf Youtube
-[beanstandet](http://goo.gl/6vnHa). Zum Glück demontieren sie sich immer
+[beanstandet](https://goo.gl/6vnHa). Zum Glück demontieren sie sich immer
 wieder selbst...
 
 {{< youtube nPBlfeuZuWg >}}

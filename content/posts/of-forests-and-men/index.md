@@ -19,4 +19,4 @@ es kaum einen schöneren Ort als den Wald...
 
 {{< vimeo 19434428   >}}
 
-([via](http://www.geeksaresexy.net/2012/07/26/of-forests-and-men-video))
+([via](https://www.geeksaresexy.net/2012/07/26/of-forests-and-men-video))

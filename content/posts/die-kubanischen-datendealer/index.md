@@ -14,4 +14,4 @@ Eine kleine Dokumentation von [Vox](https://www.vox.com/2015/9/21/9352095/netfli
 
 {{< youtube fTTno8D-b2E >}}
 
-([via](http://www.nerdcore.de/2015/09/24/inside-a-cuban-digital-pirate-market/))
+([via](https://www.nerdcore.de/2015/09/24/inside-a-cuban-digital-pirate-market/))

@@ -35,6 +35,6 @@ versucht zu befreien.
 > where we recorded Bloom. Like Bloom, we hope that Forever Still is
 > experienced as a whole, long form.  
 >  <cite>[Beach
-> House](http://www.beachhousebaltimore.com/february-4-2013)</cite>
+> House](https://www.beachhousebaltimore.com/february-4-2013)</cite>
 
 {{< youtube lgD8vWIB8hs >}}

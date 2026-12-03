@@ -11,7 +11,7 @@ draft: false
 
 Es gibt so Projekte die die Welt wirklich besser machen. Zumindestens
 bilde ich es mir ein oder würde es mir sogar wünschen. Bei [Little Free
-Library](http://www.littlefreelibrary.org/) geht es um eine Idee das man
+Library](https://www.littlefreelibrary.org/) geht es um eine Idee das man
 kleine Häuschen aufbaut die als Kleinst-Bibliotheken agieren. Diese
 funktionieren als Ort um Bücher umsonst zu tauschen. Ach ja...wer baut
 sowas mit mir?

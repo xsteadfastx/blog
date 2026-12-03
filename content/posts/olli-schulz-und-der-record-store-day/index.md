@@ -12,7 +12,7 @@ draft: false
 
 Diesen Samstag ist wieder [Record Store Day](http://www.recordstoredaygermany.de/). Das bedeutet es gibt um Plattenladen des Vertrauens besondere Aktionen und vor allem tolle Sonderpressungen und andere Gimmicks. Olli Schulz hat das zum Anlass genommen, als offizieller Pate des Record Store Days, ein paar kleine Videos zu drehen.
 
-Ich werde natürlich diesen Samstag mal in den [mono-ton](http://mono-ton.eu/) spitzen.
+Ich werde natürlich diesen Samstag mal in den [mono-ton](https://mono-ton.eu/) spitzen.
 
 {{< youtube RjHi_Fh__4s >}}
 

@@ -15,18 +15,18 @@ Was passt schon besser zusammen als Chillwave und 80er Teenager Filme?
 Einer der besten Kombinationen der Popkultur. Ok ist kein Chillwave aber
 das Prinzip wurde bei dem Fanvideo zu Phoenix Lisztomania zur Perfektion
 gebracht. Ein Zusammenschnitt von Tanz Szenen aus [John
-Hughes](http://de.wikipedia.org/wiki/John_Hughes_(Regisseur)) Filmen.
+Hughes](https://de.wikipedia.org/wiki/John_Hughes_(Regisseur)) Filmen.
 Phoenix selber bezeichnete dann dieses Fanvideo zum besten Musikvideo
 was sie sich hätten vorstellen können für diesen Song. Da stimme ich nur
 zu. Ich verlinke das ganze mal unter dem eigentlichen Video über das ich
 hier schreibe. Dabei geht es zwar nicht um Szenen aus einem John Hughes
 Film sondern aus "[License to
-Drive](http://www.imdb.com/title/tt0095519/)". Oder im deutschen
+Drive](https://www.imdb.com/title/tt0095519/)". Oder im deutschen
 "Daddy's Caddilac". Alles kommt drin vor was man sich so wünscht:
 Gefälschter Führerschein bis hin zum "Knutschfelsen". Eine Ort der,
 glaube ich, nur in amerikanischen Teenie-Filmen exisitert. Ganz
 großartig. Vor allem kann man den Track auch noch einfach
-[runterladen](http://soundcloud.com/work-drugs/license-to-drive/s-Dqt4r).
+[runterladen](https://soundcloud.com/work-drugs/license-to-drive/s-Dqt4r).
 Gefällt mir und versüßt mir den Montag.
 
 {{< vimeo 37401727 >}}

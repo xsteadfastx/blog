@@ -14,5 +14,5 @@ draft: false
 
 Aus der Abteilung: "Es gibt schon ganz grandiose Band-Tshirts"...Heute:
 Rage against the Machine mit ihren
-<a hre="http://de.wikipedia.org/wiki/Zapatistische_Armee_der_Nationalen_Befreiung">EZLN</a>
+<a hre="https://de.wikipedia.org/wiki/Zapatistische_Armee_der_Nationalen_Befreiung">EZLN</a>
 Shirt...

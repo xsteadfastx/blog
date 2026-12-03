@@ -19,5 +19,5 @@ fotografiert er sehr viel. Ist das nicht der große Traum den er lebt?
 Mein Traum zu dem ich einfach zu feige bin. Ach ja...surfen kann ich
 nicht...noch nicht...
 
-Es lohnt absolut sein [Blog](http://www.arestlesstransplant.com/) "A
+Es lohnt absolut sein [Blog](https://www.arestlesstransplant.com/) "A
 Restless Transplant" zu lesen...

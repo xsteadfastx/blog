@@ -18,11 +18,11 @@ Yod](https://en.wikipedia.org/wiki/Father_Yod)", sammelten. Der scheint
 auf jeden Fall richtig einen an der Waffel gehabt zu haben. Natürlich
 gab es auch eine psychedelische Band mit dem Namen "Ya Ho Wa 13". Diese
 gibt es als Best-Of auf dem Soundtrack zu dem nun erscheinenden
-[Dokumentarfilm](http://thesourcedoc.com/) über "The Source". Als Stream
+[Dokumentarfilm](https://thesourcedoc.com/) über "The Source". Als Stream
 unter dem Trailer...
 
 {{< vimeo 58953915 >}}
 
 https://soundcloud.com/drag-city/sets/the-source-family-soundtrack
 
-([via](http://boingboing.net/2013/05/15/free-stream-the-source-family.html))
+([via](https://boingboing.net/2013/05/15/free-stream-the-source-family.html))

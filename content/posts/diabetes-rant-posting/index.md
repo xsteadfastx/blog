@@ -23,7 +23,7 @@ für die Patienten sind.
 Eine andere Geschichte sind die regelmäßigen Arzttermine. Zum Beispiel
 muss man als Diabetiker alle sechs Monate zur Augenuntersuchung, der
 sogenannte
-[Retinopathie](http://de.wikipedia.org/wiki/Diabetische_Retinopathie).
+[Retinopathie](https://de.wikipedia.org/wiki/Diabetische_Retinopathie).
 Es herrscht eine erhöhte Gefahr der Erblindung. Das kann nur mit
 regelmäßigen Untersuchungen vorgebeugt werden. Diese war für mich sehr
 schmerzhaft und vor allem beeinträchtigend. Nachdem man Augentropfen

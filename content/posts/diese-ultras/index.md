@@ -20,4 +20,4 @@ das Gremium des deutschen Fernsehpreises wenn man es mal braucht?
 {{< youtube x74tpuVBqoY >}}
 
 Ein guter Artikel der 11 Freunde zu der Dokumentation findet man
-[hier](http://www.11freunde.de/artikel/sky-sendet-fussball-ultras-und-ueberrascht-positiv).
+[hier](https://www.11freunde.de/artikel/sky-sendet-fussball-ultras-und-ueberrascht-positiv).

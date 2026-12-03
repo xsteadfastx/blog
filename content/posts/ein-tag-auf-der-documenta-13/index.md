@@ -19,12 +19,12 @@ eigentlich keine Chance zu haben alles, oder wenigstens einen großen
 Teil, zu sehen. Trotzdem konnte ich diesen Anspruch nicht ganz
 verdrängen als ich endlich meine gelbe Karte in der Hand hielt und in
 einer der Schlangen in dem
-[Fridericianum](http://de.wikipedia.org/wiki/Fridericianum_(Kassel))
+[Fridericianum](https://de.wikipedia.org/wiki/Fridericianum_(Kassel))
 stand. Die ersten Räume waren fast leer, weiß und mit ein paar Exponaten
 ausgestattet. Die Räume waren mit Wind durchflutet. Fast ein kleiner
 Sturm. Ich frage mich bis jetzt wie der erzeugt wurde. Das erste
 Ausstellungsobjekt war ein Brief an die Dokumenta-Kuratorin [Carolyn
-Christov-Bakargiev](http://de.wikipedia.org/wiki/Carolyn_Christov-Bakargiev),
+Christov-Bakargiev](https://de.wikipedia.org/wiki/Carolyn_Christov-Bakargiev),
 oder auch liebevoll CCB gennant, geschrieben. Auch wenn CCB in Interview
 immer wieder sagt das sie Abstand nehmen möchte von der klassischen
 Museums-Atmosphäre und viel Platz lassen will, merkte man, durch die
@@ -39,7 +39,7 @@ Installationen. Wir sahen leider nur wenig davon und ich bereue es...
 ![dOCUMENTA (13)](7602310024_36e6d3dc14_z_b.jpg)
 
 Highlights waren unter anderem der Baum aus Bronze "Idee di Pietra" von
-[Guiseppe Penone](http://de.wikipedia.org/wiki/Giuseppe_Penone). Das war
+[Guiseppe Penone](https://de.wikipedia.org/wiki/Giuseppe_Penone). Das war
 eins der ersten Kunstwerke der Documenta und wurde schon zwei Jahre vor
 der Eröffnung eingeweiht.
 
@@ -51,7 +51,7 @@ ganze aber aufgesetzt und wie eine Fratze seiner selbst. Alles muss Bio
 und Occupy sein... gespickt mit Hipster-Darstellern von denen man ahnt
 das sie in zwei Jahren, wie Ratten, das sinkende "Weltverbersserer-Boot"
 verlassen werden. Bio-Essen als Kunst zeigt das Kollektiv "[And And
-And](http://andandand.org/)".
+And](https://andandand.org/)".
 
 ![dOCUMENTA (13)](7602537720_992614347a_z_b.jpg)
 
@@ -119,7 +119,7 @@ Viel hatte ich darüber gelesen... es noch nie gesehen.
 ![dOCUMENTA (13)](7602307278_df7401699b_z_b.jpg)
 
 Auf der oberen Etage gab es dann die Ausstellung zur Documenta.
-[Geoeffry Farmer](http://en.wikipedia.org/wiki/Geoffrey_Farmer) hat
+[Geoeffry Farmer](https://en.wikipedia.org/wiki/Geoffrey_Farmer) hat
 Ausgaben des Time Magazines zerschnippelt und daraus eine riesige
 Collage gebaut.
 

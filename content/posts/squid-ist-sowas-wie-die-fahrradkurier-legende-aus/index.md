@@ -16,4 +16,4 @@ kleiner Film über ihn...
 
 {{< vimeo 43400918   >}}
 
-([via](http://prollyisnotprobably.com/2012/06/streetsblog-my-nyc-biking-story-squid/?utm_source=rss&utm_medium=rss&utm_campaign=streetsblog-my-nyc-biking-story-squid))
+([via](https://prollyisnotprobably.com/2012/06/streetsblog-my-nyc-biking-story-squid/?utm_source=rss&utm_medium=rss&utm_campaign=streetsblog-my-nyc-biking-story-squid))

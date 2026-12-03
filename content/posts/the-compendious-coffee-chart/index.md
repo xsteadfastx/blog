@@ -11,4 +11,4 @@ draft: false
 
 Eine grafische Liebeserklärung an den Schweiß Gottes...
 
-([via](http://thisisnthappiness.com/post/29915945197/the-compendious-coffee-chart))
+([via](https://thisisnthappiness.com/post/29915945197/the-compendious-coffee-chart))

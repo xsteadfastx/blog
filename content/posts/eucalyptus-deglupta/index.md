@@ -9,7 +9,7 @@ date: "2011-10-14T08:55:00+02:00"
 author: marvin
 draft: false
 ---
-http://www.flickr.com/photos/amelia525/303049143/
+https://www.flickr.com/photos/amelia525/303049143/
 
 > Eucalyptus deglupta is a tall tree, commonly known as the Rainbow
 > Eucalyptus, the Mindanao Gum, or the Rainbow Gum. It is the only

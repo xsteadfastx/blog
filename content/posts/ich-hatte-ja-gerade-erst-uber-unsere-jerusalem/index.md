@@ -21,6 +21,6 @@ Ich fasse es ja immer noch nicht das sie das Projekt in Deutschland
 eingestellt haben...und das nur wegen ein paar BILD-Zeitungslesenden
 Fortschrittsbremsen.
 
-[Hier](http://goo.gl/DkW20) geht es los...
+[Hier](https://goo.gl/DkW20) geht es los...
 
 {{< youtube qrNhV_JK0VI >}}

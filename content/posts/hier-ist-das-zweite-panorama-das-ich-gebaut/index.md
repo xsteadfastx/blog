@@ -14,6 +14,6 @@ draft: false
 
 Hier ist das zweite Panorama das ich gebaut habe. Dies ist bis jetzt das
 aufwendigste. Es entstand auf der
-[Davidszitadelle](http://de.wikipedia.org/wiki/Davidszitadelle). Von
+[Davidszitadelle](https://de.wikipedia.org/wiki/Davidszitadelle). Von
 dort oben hat man einen ganz tollen Ausblick über die Altstadt von
 Jerusalem.

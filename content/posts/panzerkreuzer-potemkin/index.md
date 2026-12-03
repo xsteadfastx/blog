@@ -18,7 +18,7 @@ schaue einfach nur viele Filme und das in vielen Genres. Alles was mir
 halt gefällt. Viele Klassiker habe ich noch nicht geschaut. Dies hat
 sich durch den besagten Kurs geändert. Vor allem der letzte Film des
 Kurses hat es mir angetan: [Panzerkreuzer
-Potemkin](http://de.wikipedia.org/wiki/Panzerkreuzer_Potemkin). Ein
+Potemkin](https://de.wikipedia.org/wiki/Panzerkreuzer_Potemkin). Ein
 russischer "Propaganda"-Film aus dem Jahre 1925. Die Bilder sind mächtig
 und wenn man versucht den Film aus den Augen der Zwanziger Jahre zu
 schauen sieht man wieso dieser Film als Beginn des modernen Films
@@ -34,7 +34,7 @@ Panzerkreuzer Potemkin wurde von vielen Regimen als Propaganda genutzt
 und aus diesem Grund sehr oft gekürzt. Es gibt viele verschiedene
 Fassungen in den verschiedensten Längen. Ich weiß gerade nicht welche
 Fassung auf archive.org zufinden ist,
-[verlinke](http://www.archive.org/details/BattleshipPotemkin) sie aber
+[verlinke](https://www.archive.org/details/BattleshipPotemkin) sie aber
 trotzdem. Es gibt eine neue Fassung die angeblich die zensierten Szenen
 beinhaltet. Sie wurde durch die Stiftung Deutsche Kinemathek vollständig
 restauriert und neu vertont. Ich kann nur raten mal nach der Version

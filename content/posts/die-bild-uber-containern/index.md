@@ -10,14 +10,14 @@ author: marvin
 draft: false
 ---
 Die [BILD
-berichtete](http://www.bild.de/news/inland/prozess/angeklagt-weil-er-kekse-aus-dem-muell-klaute-21985166.bild.html)
+berichtete](https://www.bild.de/news/inland/prozess/angeklagt-weil-er-kekse-aus-dem-muell-klaute-21985166.bild.html)
 über den "Keks Dieb Karsten H.". Es geht um eine Anklage gegen den
 sogennanten Keks-Dieb der aus den Müllbehältern einer Bäckerei Gebäck
 fischte. Das die zu einer Anklage und sogar zu eine Verurteilung wegen
 "Hausfriedensbruchs" führte ist ja schon lächerlich genug. Aber was der
 Gute Franz Josef Wagner, der größte unter den Betroffenheits-Poeten, in
 seiner täglich Kolumne dazu
-[raushaut](http://www.bild.de/news/standards/franz-josef-wagner/keks-dieb-in-lueneburg-21983588.bild.html)
+[raushaut](https://www.bild.de/news/standards/franz-josef-wagner/keks-dieb-in-lueneburg-21983588.bild.html)
 ist schon weltklasse:
 
 > Lieber Keks-Dieb Karsten H.,
@@ -56,7 +56,7 @@ Lebensmitteln, es ist die Ablehnung der Konsumgesellschaft. Zumindestens
 der Weg dorthin. Wie kann man diese Wegwerfgesellschaft mehr kritisieren
 als sich von dem Weggeworfenen der breiten Masse zu ernähren? Ich
 empfehle das Buch
-"[Evasion](http://en.wikipedia.org/wiki/Evasion_(book))" zu lesen. Es
+"[Evasion](https://en.wikipedia.org/wiki/Evasion_(book))" zu lesen. Es
 hat mir damals die Augen zum "Containern" oder "Dumpster Diven"
 geöffnet. Neben her ist das Buch pures Feuer in der permanent
 vorhandenen Alltagsdepression. Schon vor Jahren hört man das viele

@@ -15,4 +15,4 @@ tanken uns mit Büchern...
 
 ([via](http://bookshelfporn.com/post/23447405989/bookcase-petrol-bowser-an-art-installation-by),
 pic c
-[paul.arena](http://www.flickr.com/photos/69594509@N04/7212963614/in/photostream/))
+[paul.arena](https://www.flickr.com/photos/69594509@N04/7212963614/in/photostream/))

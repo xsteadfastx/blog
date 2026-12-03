@@ -12,7 +12,7 @@ draft: false
 
 ![nightwing](nightwing_theseries.jpg)
 
-Gerade durch Zufall über [thetvdb](http://thetvdb.org) entdeckt: [Nightwing: The Series](http://www.imdb.com/title/tt4113712/). Eine über [Kickstarter](https://www.kickstarter.com/projects/ismahawk/nightwing-the-series?lang=de) finanzierte Serie über den ehemaligen Robin [Nightwing](http://de.batman.wikia.com/wiki/Nightwing). Das ganze natürlich inoffiziell und fanmade. Selbst die Qualität kann man ertragen. Habe bis jetzt nur zwei Episoden gesehen. Werde es aber bis zum Ende durchziehen.
+Gerade durch Zufall über [thetvdb](https://thetvdb.org) entdeckt: [Nightwing: The Series](https://www.imdb.com/title/tt4113712/). Eine über [Kickstarter](https://www.kickstarter.com/projects/ismahawk/nightwing-the-series?lang=de) finanzierte Serie über den ehemaligen Robin [Nightwing](http://de.batman.wikia.com/wiki/Nightwing). Das ganze natürlich inoffiziell und fanmade. Selbst die Qualität kann man ertragen. Habe bis jetzt nur zwei Episoden gesehen. Werde es aber bis zum Ende durchziehen.
 
 {{< youtube o297A1wmys0 >}}
 

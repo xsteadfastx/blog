@@ -12,7 +12,7 @@ date: "2012-09-12T12:52:00+02:00"
 author: marvin
 draft: false
 ---
-[![cc by qiaomeng](4424212792_ac96d6c61a_b.jpg)](http://www.flickr.com/photos/qiaomeng/4424212792/in/photostream/)
+[![cc by qiaomeng](4424212792_ac96d6c61a_b.jpg)](https://www.flickr.com/photos/qiaomeng/4424212792/in/photostream/)
 
 Wer das Bedürfnis hat mal direkt in die Fratze des Kapitalismus zu
 schauen, muss sich nur diese Dokumentation über Nestle anschauen. Ich

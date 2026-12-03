@@ -17,4 +17,4 @@ Der ehemalige Wrestler und Schauspieler [Roddy Piper](https://de.wikipedia.org/w
 
 {{< youtube NUKbhKV7Ia8 >}}
 
-([via](http://boingboing.net/2015/08/03/roddy-piper-in-they-live-grea.html))
+([via](https://boingboing.net/2015/08/03/roddy-piper-in-they-live-grea.html))

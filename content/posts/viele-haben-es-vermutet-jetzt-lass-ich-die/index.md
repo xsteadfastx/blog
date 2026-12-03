@@ -12,4 +12,4 @@ draft: false
 Viele haben es vermutet...jetzt lass ich die Bombe platzen...wir
 Veganer...sind nicht von hier...
 
-([via](http://adultcrash.tumblr.com/post/23382194388/theyre-from-the-non-dairy-parts-of-the-milky-way))
+([via](https://adultcrash.tumblr.com/post/23382194388/theyre-from-the-non-dairy-parts-of-the-milky-way))

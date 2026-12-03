@@ -21,11 +21,11 @@ von Fair-Use gehört, und so öffnet man die Türen für
 
 Aktuell geht es um den Fall das Blogger in Deutschland abgemahnt werden
 für das Posten von Bildern des Künstlers [Nathan
-Sawaja](http://brickartist.com/). Kurios wird es wenn man liest das der
+Sawaja](https://brickartist.com/). Kurios wird es wenn man liest das der
 Künstler die Rechte an dem Bild keiner Firma verkauft hat und die
 Anwälte garantiert nicht nach seinem Willen handeln. Er kommentiert in
 einigen
-[Blogs](http://www.crackajack.de/2012/10/03/lego-artist-is-not-represented-by-this-law-firm-not-represented-by-this-photo-agency/):
+[Blogs](https://www.crackajack.de/2012/10/03/lego-artist-is-not-represented-by-this-law-firm-not-represented-by-this-photo-agency/):
 
 > This is Nathan Sawaya. I have been notified that my art is the subject
 > of this matter. To be clear, I am not represented by this law firm. I
@@ -57,4 +57,4 @@ Hier ein paar Links zu der aktuellen Abmahnhölle:
 - [We Like
 That](http://www.welikethat.de/2012/10/01/abmahnung-jetzt-hats-uns-auch-erwischt/)  
 -
-[Nerdcore](http://www.crackajack.de/2012/10/02/blog-abmahnungen-fur-lego-kunst/)
+[Nerdcore](https://www.crackajack.de/2012/10/02/blog-abmahnungen-fur-lego-kunst/)

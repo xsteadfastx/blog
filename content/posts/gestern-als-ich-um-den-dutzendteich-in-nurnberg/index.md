@@ -16,6 +16,6 @@ leben...das wurde mir alles so bewusst...
 
 <iframe frameborder="0" width="480" height="210" src="https://www.dailymotion.com/embed/video/xlyvkl_memory-tapes-offers_webcam"></iframe>  
 [Memory Tapes
-Offers](http://www.dailymotion.com/video/xlyvkl_memory-tapes-offers_webcam)
+Offers](https://www.dailymotion.com/video/xlyvkl_memory-tapes-offers_webcam)
 *von
-[le-pere-de-colombe](http://www.dailymotion.com/le-pere-de-colombe)*
+[le-pere-de-colombe](https://www.dailymotion.com/le-pere-de-colombe)*

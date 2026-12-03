@@ -15,7 +15,7 @@ Dusche stellen möchte nachdem bestimmte Aussagen gelesen hat.
 Ein besonderes Beispiel aus der "am liebsten danach duschen
 gehen"-Kategorie ist folgender Fall. Ein Spielzeugladen in Tel-Aviv
 möchte für 600 Euro Spielzeug bei einer [Nürnberger
-Firma](http://goo.gl/VvlVs) bestellen. Und so reagiert man wohl wenn man
+Firma](https://goo.gl/VvlVs) bestellen. Und so reagiert man wohl wenn man
 "ein paar kleine Vorurteile" oder einen richtig an der Waffel hat:
 
 > “We see that you have decided to be a real Jew, not only a liar but
@@ -27,4 +27,4 @@ Firma](http://goo.gl/VvlVs) bestellen. Und so reagiert man wohl wenn man
 
 Wenn einem da nicht die Kotze hochkommt dann weiß ich auch nicht mehr.
 
-([via](http://goo.gl/6Uz2Y))
+([via](https://goo.gl/6Uz2Y))

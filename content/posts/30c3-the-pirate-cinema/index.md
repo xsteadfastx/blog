@@ -19,7 +19,7 @@ Beamer projiziert. Das ganze ist dann sehr glitchig und irgendwie auch
 verstörend.
 
 Die Künstler haben einen Talk auf dem 30c3
-[gehalten](http://events.ccc.de/congress/2013/Fahrplan/events/5607.html).
+[gehalten](https://events.ccc.de/congress/2013/Fahrplan/events/5607.html).
 Ich mag das Projekt. Nur leider haben sie ihren Code nicht
 veröffentlicht. Ich würde mich sehr dafür interessieren.
 

@@ -10,7 +10,7 @@ draft: false
 freue ich mich besonders. Es ist von der ganz tollen und wunderbaren
 Katja mit der ich schon ganze Nächte durch diskutiert habe. Danke
 Katja... mehr von ihr könnt ihr sehen und lesen auf ihrem
-[Blog](http://floetelei.wordpress.com/).  
+[Blog](https://floetelei.wordpress.com/).  
 *  
 Kurzsichtigkeit lohnt sich wieder. Einfach nur sehen, was direkt vor
 Augen ist. Eitel ist nur, wer geistig vollkommen ist. Die Weitsichtigen

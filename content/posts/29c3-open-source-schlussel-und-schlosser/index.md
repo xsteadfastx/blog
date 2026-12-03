@@ -16,7 +16,7 @@ nicht mehr auf dem Congress, verfolge ihn aber jedes Jahr über die
 Streams und die nachträglich veröffentlichten Aufnahmen.
 
 Heute einen Beitrag der
-[Lockpicker](http://events.ccc.de/congress/2012/Fahrplan/events/5308.de.html):
+[Lockpicker](https://events.ccc.de/congress/2012/Fahrplan/events/5308.de.html):
 
 > Was bedeutet das Zeitalter offener Designs für die Sicherheit von
 > Schlössern? Zum Beispiel solchen, die auf eine geringe Verbreitung

@@ -9,7 +9,7 @@ author: marvin
 draft: false
 ---
 Gratulation! Den Award für die sexistische Kackscheiße der Woche bekommt
-[Media Markt](http://goo.gl/XXkrR). Sie richten in Österreich
+[Media Markt](https://goo.gl/XXkrR). Sie richten in Österreich
 "Frauenzonen" ein. Dort finden "Frauen" dann alles was eine Frau so
 interessiert...vom Mixer, über das Bügeleisen bis zum Lockenstab. Ihr
 habt echt garnichts kapiert...

@@ -43,4 +43,4 @@ Buben ihr...
 
 {{< youtube aDFlghRGkRU   >}}
 
-([via](http://ilovegraffiti.de/blog/2012/06/11/urteil-landgericht-berlin-verbietet-unlike-u/))
+([via](https://ilovegraffiti.de/blog/2012/06/11/urteil-landgericht-berlin-verbietet-unlike-u/))

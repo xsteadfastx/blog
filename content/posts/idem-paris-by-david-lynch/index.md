@@ -16,7 +16,7 @@ draft: false
 ![idemparis](idemparis.jpg)
 
 David Lynch hat einen kleinen Kurzfilm gedreht. Er besuchte die
-Lithografie-Werkstatt "[IDEM PARIS](http://www.idemparis.com/)" um seine
+Lithografie-Werkstatt "[IDEM PARIS](https://www.idemparis.com/)" um seine
 Werke zu drucken. Die Werkstatt wurde schon von Picasso, Miro, Cocteau
 und Matisse besucht. Sind ja nicht ganz unbedeutend. Ich liebe ja den
 Einblick in solche Werkstätten und Ateliers. Und erst der Sound der
@@ -41,4 +41,4 @@ Druckmaschine...
 
 {{< youtube _jFHrpknS4c >}}
 
-([via](http://welcometotwinpeaks.com/lynch/david-lynch-idem-paris/))
+([via](https://welcometotwinpeaks.com/lynch/david-lynch-idem-paris/))

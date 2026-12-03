@@ -16,7 +16,7 @@ draft: false
 Freitag-Nachmittags-Träumerei. Erst vor ein paar Tagen habe ich über
 Google Street View in der Antarktis berichtet. Gleich darauf schieben
 sie jetzt einen virtuellen Tauchgang in das Internetz. Zusammen mit der
-[Catlin Seaview Survey](http://www.catlinseaviewsurvey.com/) haben sie
+[Catlin Seaview Survey](https://www.catlinseaviewsurvey.com/) haben sie
 Riffe in Australien, auf Hawaii und den Philippinen online gestellt. Mal
 davon abgesehen das Google es einfach kann, mag ich den Aspekt der
 Aufklärung. Wenn wir sehen wie die Meere aussehen und wir anfangen uns

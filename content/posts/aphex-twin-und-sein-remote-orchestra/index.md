@@ -23,7 +23,7 @@ schauten auf eine Leinwand mit den visuellen Signalen für ihre Einsätze,
 Noten und Geschwindigkeit. Ok gut... man kann per MIDI sich ein
 Orchester zusammen klicken, aber ein Orchester per MIDI zu bedienen ist
 schon weltklasse. Das ganze fand am 10. September 2012 in Wroclaw, Polen
-[statt](http://pitchfork.com/news/44732-watch-aphex-twin-conduct-a-48-piece-orchestra-by-remote-control-in-poland/).
+[statt](https://pitchfork.com/news/44732-watch-aphex-twin-conduct-a-48-piece-orchestra-by-remote-control-in-poland/).
 
 {{< youtube uu5jH2BgPBM >}}
 

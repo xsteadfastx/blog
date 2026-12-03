@@ -18,4 +18,4 @@ Threat featured...
 
 {{< vimeo 1719921 >}}
 
-([via](http://gwadzilla.blogspot.de/2012/11/classic-sir-ben-kingsley-does-ian.html))
+([via](https://gwadzilla.blogspot.de/2012/11/classic-sir-ben-kingsley-does-ian.html))

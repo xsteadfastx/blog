@@ -24,5 +24,5 @@ Verein und vor allem sollte man das, nach seiner Aussage, nicht ernst
 nehmen. Klar...wegschauen und es einfach nicht ernst nehmen. So kann man
 das ganze auch gut wegdiskutieren. Nichts erkannt...!
 
-Einen Beitrag aus dem SWR gibt es [hier](http://goo.gl/KLY5l) und einen
-SPON Artikel [hier](http://goo.gl/q83HT).
+Einen Beitrag aus dem SWR gibt es [hier](https://goo.gl/KLY5l) und einen
+SPON Artikel [hier](https://goo.gl/q83HT).

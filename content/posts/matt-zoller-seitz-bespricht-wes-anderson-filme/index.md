@@ -13,7 +13,7 @@ Jetzt nachdem der Trailer zu Wes Anderson's nächsten Film "The Grand
 Budapest Hotel" draußen ist, muss man sich irgendwie die Zeit
 vertreiben. Ganz wunderbar kann man das mit den Besprechungen seiner
 Filme durch den Kritiker Matt Zoller Seitz für das Blog
-[RogerEbert.com](http://www.rogerebert.com/mzs/the-wes-anderson-collection-chapters-1-7-and-the-substance-of-style-chapters-1-5).
+[RogerEbert.com](https://www.rogerebert.com/mzs/the-wes-anderson-collection-chapters-1-7-and-the-substance-of-style-chapters-1-5).
 Wirklich ganz wunderbar gemacht.
 
 {{< vimeo 76874277 >}}

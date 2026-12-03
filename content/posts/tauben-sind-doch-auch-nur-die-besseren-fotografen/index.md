@@ -11,7 +11,7 @@ draft: false
 ![799px-Three_pigeons_with_cameras](799px-Three_pigeons_with_cameras.jpg)
 
 Der Tausendsassa [Dr. Julius
-Neubronner](http://de.wikipedia.org/wiki/Julius_Neubronner) kam auf die
+Neubronner](https://de.wikipedia.org/wiki/Julius_Neubronner) kam auf die
 Idee eine Kamera an Tauben zu schnallen. Noch bevor wir Nerds unseren
 Katzen Katzen Kameras und GPS-Empfänger um den Hals gehängt haben.
 Schönes Ding...

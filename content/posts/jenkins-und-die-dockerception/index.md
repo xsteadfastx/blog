@@ -140,7 +140,7 @@ Ich setze die Environment-Variabel direkt im Script, gehe in den Jenkins-Workspa
 Schenkt den PyPI-Servern eine Auszeit
 -------------------------------------
 
-Noch eine Kleinigkeit: Da die Abhängigkeiten für die Tests bei jedem Durchlauf neu heruntergeladen werden lohnt sich der Einsatz von [devpi](http://doc.devpi.net/). Der kann sehr viel mehr, wird aber von mir als einfacher PyPI-Mirror missbraucht. Ich habe dafür auch ein kleines [Image](https://hub.docker.com/r/xsteadfastx/devpi/). Läuft der Container sieht mein Jenkins Job kompletto so aus:
+Noch eine Kleinigkeit: Da die Abhängigkeiten für die Tests bei jedem Durchlauf neu heruntergeladen werden lohnt sich der Einsatz von [devpi](https://doc.devpi.net/). Der kann sehr viel mehr, wird aber von mir als einfacher PyPI-Mirror missbraucht. Ich habe dafür auch ein kleines [Image](https://hub.docker.com/r/xsteadfastx/devpi/). Läuft der Container sieht mein Jenkins Job kompletto so aus:
 
 ```
 import os

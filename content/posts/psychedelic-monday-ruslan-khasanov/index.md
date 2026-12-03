@@ -11,7 +11,7 @@ draft: false
 ---
 ![pacificlight](pacificlight.jpg)
 
-[Ruslan Khasanov](http://ruskhasanov.com/) feier ein psychedelisches
+[Ruslan Khasanov](https://ruskhasanov.com/) feier ein psychedelisches
 Feuerwerk ab. Schönen guten Morgen...
 
 {{< vimeo 71035290 >}}

@@ -20,7 +20,7 @@ In der Kulturzeit am 26. November ist es passiert. In einem Beitrag über
 das Treffen vom Dachverband der Burschenschaften wurde für eine 1/4
 Sekunde ein Bild Adolf Hitlers eingeblendet. In dem Beitrag ging es um
 die Burschenschaften und ihren erlassenen
-[Ariernachweis](http://www.spiegel.de/unispiegel/studium/rechtsruck-im-dachverband-burschenschafter-streiten-ueber-ariernachweis-a-767788.html)
+[Ariernachweis](https://www.spiegel.de/unispiegel/studium/rechtsruck-im-dachverband-burschenschafter-streiten-ueber-ariernachweis-a-767788.html)
 den man bei einer Mitgliedschaft erbringen muss. Dazu wurden ein paar
 Anspielungen auf Burschenschaftsmitglieder in der CDU gemacht. Ein
 Haufen rechte Kackscheiße. Und in Minute 2:57 passiert es dann: der

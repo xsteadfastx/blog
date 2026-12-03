@@ -14,7 +14,7 @@ Der Arbeitstag ist fast zu Ende. Eigentlich sollten sich ein "Weekend
 Feeling" einstellen. Ich weiß nicht. Vielleicht sind meine Gedanken
 gerade ein wenig zu belegt. Ich entlasse euch ins Wochenende mit diesem
 tollen Song von Will Wiesenfeld, der als
-[BATHS](http://www.bathsmusic.com/) ganz großartige Musik macht. Ich mag
+[BATHS](https://www.bathsmusic.com/) ganz großartige Musik macht. Ich mag
 den Namen. Er hat in einem Interview erzählt das die Badewanne immer
 sowas wie ein Rückzogsort für ihn war. Als kleinen Bonus gibt es ein
 HOWTO-Video zu dem Song.

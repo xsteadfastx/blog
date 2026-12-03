@@ -77,7 +77,7 @@ Netztes sind...
 > 2012](https://twitter.com/ALEC_EMPIRE/status/160161994656329728)
 
 > which looked like this
-> [discogs.com/Alec-Empire-Al…](http://t.co/kpz4QM6l "http://www.discogs.com/Alec-Empire-Alec-Empire-Vs-Elvis-Presley/release/20736")
+> [discogs.com/Alec-Empire-Al…](https://t.co/kpz4QM6l "http://www.discogs.com/Alec-Empire-Alec-Empire-Vs-Elvis-Presley/release/20736")
 >
 > — Alec Empire (@ALEC\_EMPIRE) [January 20,
 > 2012](https://twitter.com/ALEC_EMPIRE/status/160162196628840449)

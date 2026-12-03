@@ -11,7 +11,7 @@ draft: false
 ![Download](Download.png)
 
 Der ganz wunderbare
-[DJparadiddle](http://www.youtube.com/user/DJparadiddle) (über den
+[DJparadiddle](https://www.youtube.com/user/DJparadiddle) (über den
 wirklich viel zu wenig geschrieben wird) hat aus zwei Musik-Tutorial
 Videos ein großartiges Video geschnitten... Can't Nobody Psh Psh Like
 Jesus...

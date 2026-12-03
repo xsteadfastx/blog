@@ -10,7 +10,7 @@ author: marvin
 draft: false
 ---
 
-Ich muss mein Homeoffice für ein paar Tage in ein anderen Ort verlegen. Wie komme ich nun an meine inspirierende Musiksammlung auf dem Homeserver? Da ich [MPD](http://www.musicpd.org/) benutze, habe ich noch schnell ein Streaming Output definiert.
+Ich muss mein Homeoffice für ein paar Tage in ein anderen Ort verlegen. Wie komme ich nun an meine inspirierende Musiksammlung auf dem Homeserver? Da ich [MPD](https://www.musicpd.org/) benutze, habe ich noch schnell ein Streaming Output definiert.
 
 	audio_output {
 		type            "httpd"

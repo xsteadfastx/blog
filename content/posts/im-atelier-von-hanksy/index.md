@@ -14,4 +14,4 @@ Remixing bei Street-Art nicht passt... dann weiß ich auch nicht. Hier
 ein kleiner Rundgang durch sein Atelier.
 
 {{< youtube C8Nl8yPYlvw   >}}
-([via](http://thehundreds.com/in-the-studio-hanksy/))
+([via](https://thehundreds.com/in-the-studio-hanksy/))

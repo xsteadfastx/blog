@@ -18,4 +18,4 @@ Der Künstler [Daan Roosegaarde](https://en.wikipedia.org/wiki/Daan_Roosegaarde)
 
 {{< vimeo 158649199 >}}
 
-([via](http://www.nerdcore.de/2016/03/17/windlicht-laser-connected-windmills/))
+([via](https://www.nerdcore.de/2016/03/17/windlicht-laser-connected-windmills/))

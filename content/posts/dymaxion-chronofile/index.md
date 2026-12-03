@@ -8,9 +8,9 @@ author: marvin
 draft: false
 ---
 [Buckminster
-Fuller](http://de.wikipedia.org/wiki/Richard_Buckminster_Fuller)
+Fuller](https://de.wikipedia.org/wiki/Richard_Buckminster_Fuller)
 beeindruckt mich immer und immer wieder. Heute mit seinem "[Dymaxion
-Chronofile](http://de.wikipedia.org/wiki/Dymaxion#Dymaxion_Chronofile)".
+Chronofile](https://de.wikipedia.org/wiki/Dymaxion#Dymaxion_Chronofile)".
 Aber lest selber...
 
 > 1927 im Alter von 32 Jahren war Fuller bankrott und ohne Anstellung,

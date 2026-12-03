@@ -16,7 +16,7 @@ Weg von den geldfressenden, großen Labels die meist eh, abgelenkt durch
 ihre Profitmaximierung, nicht verstehen worum es bei der Kunst geht.
 
 Eine ganz tolle Aktion hat Amanda Palmer gerade auf
-[Kickstarter](http://www.kickstarter.com/projects/amandapalmer/amanda-palmer-the-new-record-art-book-and-tour)
+[Kickstarter](https://www.kickstarter.com/projects/amandapalmer/amanda-palmer-the-new-record-art-book-and-tour)
 gestartet. Sie braucht Geld für die Promo ihrer neuen Albums. Aber seht
 selber was sie in Bob Dylan-Style zu erzählen hat...
 

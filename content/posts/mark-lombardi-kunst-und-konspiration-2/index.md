@@ -21,7 +21,7 @@ mal vor das das FBI Bilder in einer Kunstgalerie beschlagnahmt um es zu
 Recherchezwecken zu benutzen? Als ich mehr über ihn las, erfuhr ich von
 dem Dokumentarfilm "Kunst und Konspiration". Und seit dem wollte ich ihn
 auch sehen. Also TADA!!! Schnell
-[schauen](http://www.arte.tv/guide/de/043707-000/mark-lombardi-kunst-und-konspiration)
+[schauen](https://www.arte.tv/guide/de/043707-000/mark-lombardi-kunst-und-konspiration)
 bevor die Contentmafia das Gatter zunagelt.
 
 > Globale Verstrickungen von Politik, Wirtschaft und Terrorismus: All
@@ -30,5 +30,5 @@ bevor die Contentmafia das Gatter zunagelt.
 > Verschwörung wurde. ARTE erkundet, wie Lombardis Werke entstanden und
 > was sie bewirken.  
 >
-> <cite>[ARTE](http://www.arte.tv/guide/de/043707-000/mark-lombardi-kunst-und-konspiration)</cite>
+> <cite>[ARTE](https://www.arte.tv/guide/de/043707-000/mark-lombardi-kunst-und-konspiration)</cite>
 

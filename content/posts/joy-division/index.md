@@ -10,7 +10,7 @@ date: "2012-11-05T14:58:00+01:00"
 author: marvin
 draft: false
 ---
-[![cc by dullhunk](148088455_a36ee1a04a_b.jpg)](http://www.flickr.com/photos/dullhunk/148088455/)
+[![cc by dullhunk](148088455_a36ee1a04a_b.jpg)](https://www.flickr.com/photos/dullhunk/148088455/)
 
 Am Samstag lief die Joy Division Doku von Grant Gee auf Arte. Ich habe
 die zwar schon seit einiger Zeit auf DVD, habe sie mir aber nochmal
@@ -34,7 +34,7 @@ sich auf Arte+7 anschauen. Bis die GEZ-Mafia die Tore schließt...
 > Jean-Luc Godard's Alphaville. " The person being quoted was Tony
 > Wilson.  
 >
-> <cite>[Wikipedia](http://en.wikipedia.org/wiki/Joy_Division_(2007_film))</cite>
+> <cite>[Wikipedia](https://en.wikipedia.org/wiki/Joy_Division_(2007_film))</cite>
 
 <p>
 <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=10,0,0,0" id="playerArte" allowscriptaccess="always" width="640" height="410">

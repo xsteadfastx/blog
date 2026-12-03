@@ -9,7 +9,7 @@ author: marvin
 draft: false
 ---
 Vor ein paar Jahren hatte ich die Chance für wenig Geld einen [JOBO
-CPE-2](http://www.jobo.com/jobo_service_analog/us_analog/instructions/instructions_manual_cpe-2_plus_00.htm)
+CPE-2](https://www.jobo.com/jobo_service_analog/us_analog/instructions/instructions_manual_cpe-2_plus_00.htm)
 zu kaufen. Leider war ich zu spät und die Maschine fand einen anderen
 Besitzer. So gerne ich mit ihr rumgespielt hätte, um so mehr mag ich das
 entwickeln per Hand. Vielleicht sind die Ergebnisse nicht 100% akkurat,

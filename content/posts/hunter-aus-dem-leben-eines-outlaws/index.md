@@ -17,4 +17,4 @@ Das WDR hat ein Hörspiel über [Hunter S. Thompson](https://de.wikipedia.org/wi
 
 [Hier](http://podcast-ww.wdr.de/medstdp/fsk0/67/678146/wdrhoerspielspeicher_2015-04-14_hunterausdemlebeneinesoutlaws_wdr3.mp3) geht es zur MP3...
 
-([via](http://www.nerdcore.de/2015/04/16/podcasts-hunter-s-thompson-techno-und-prof-trinkaus-annoying-things/))
+([via](https://www.nerdcore.de/2015/04/16/podcasts-hunter-s-thompson-techno-und-prof-trinkaus-annoying-things/))

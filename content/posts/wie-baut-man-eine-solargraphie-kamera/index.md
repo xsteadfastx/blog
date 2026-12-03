@@ -15,4 +15,4 @@ Auf meiner Liste der fotografischen Experimente steht seit jahren die Solargraph
 Hier eine kleine Anleitung wie man solch eine Kamera aus einer alten Aluminiumdose bauen kann.
 
 {{< youtube wtZOWEB_wcI >}}
-([via](http://petapixel.com/2015/04/29/how-to-make-a-diy-solargraphy-pinhole-camera-for-6-month-exposures/))
+([via](https://petapixel.com/2015/04/29/how-to-make-a-diy-solargraphy-pinhole-camera-for-6-month-exposures/))

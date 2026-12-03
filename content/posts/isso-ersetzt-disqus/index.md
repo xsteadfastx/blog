@@ -13,7 +13,7 @@ author: marvin
 draft: false
 ---
 
-Disqus ist böse. Zumindestens geht das gerade ganz schön durch die Blogosphere. Mal davon abgesehen bin ich immer Fan vieles selber zuhosten. Gerade wenn man darauf steht vieles auszuprobieren und nach Alternativen zu stöbern. [bl1nk](http://kuchen.io/) hat mich dabei auf [Isso](http://posativ.org/isso/) aufmerksam gemacht. Also stand das Ganze auf meiner Liste der Sachen die ich mit Pelican machen wollte. Und schon ging es los. Das ganze sollte in einer [virtualenv](http://www.virtualenv.org)-Umgebung laufen, mit [Supervisor](http://supervisord.org/) und [gunicorn](http://gunicorn.org/) gestartet werden und durch [NGINX](http://nginx.org/) geschleust werden.
+Disqus ist böse. Zumindestens geht das gerade ganz schön durch die Blogosphere. Mal davon abgesehen bin ich immer Fan vieles selber zuhosten. Gerade wenn man darauf steht vieles auszuprobieren und nach Alternativen zu stöbern. [bl1nk](https://kuchen.io/) hat mich dabei auf [Isso](https://posativ.org/isso/) aufmerksam gemacht. Also stand das Ganze auf meiner Liste der Sachen die ich mit Pelican machen wollte. Und schon ging es los. Das ganze sollte in einer [virtualenv](http://www.virtualenv.org)-Umgebung laufen, mit [Supervisor](https://supervisord.org/) und [gunicorn](https://gunicorn.org/) gestartet werden und durch [NGINX](https://nginx.org/) geschleust werden.
 
 Also erstmal mit "virtualenv" die Umgebung anlegen, isso und gunicorn installieren:
 

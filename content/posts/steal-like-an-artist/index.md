@@ -15,7 +15,7 @@ draft: false
 </embed>
 </object>
 </p>
-[Austin Kleon](http://www.austinkleon.com/steal/) spricht darüber wie
+[Austin Kleon](https://www.austinkleon.com/steal/) spricht darüber wie
 das "stehlen" die Kunst beeinflusst...wie es der Kunst hilft und das es
 eigentlich garnicht anders sein kann. Alles gab es schon mal vorher. Man
 sollte sich das schnappen was einem gefällt und loslegen. Wieso habe ich

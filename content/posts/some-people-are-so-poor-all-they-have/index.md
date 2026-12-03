@@ -12,4 +12,4 @@ draft: false
 
 Some People Are So Poor, All They Have Is Money...
 
-([via](http://goo.gl/i4eUf))
+([via](https://goo.gl/i4eUf))

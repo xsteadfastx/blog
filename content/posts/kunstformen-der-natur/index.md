@@ -13,8 +13,8 @@ draft: false
 
 Zwischen 1899 und 1904 erschienen zehn Bände gefüllt mit Drucken unter
 dem Titel "[Kunstformen der
-Natur](http://de.wikipedia.org/wiki/Kunstformen_der_Natur)". [Ernst
-Haeckel](http://de.wikipedia.org/wiki/Ernst_Haeckel) war Zoologe und
+Natur](https://de.wikipedia.org/wiki/Kunstformen_der_Natur)". [Ernst
+Haeckel](https://de.wikipedia.org/wiki/Ernst_Haeckel) war Zoologe und
 dokumentierte über Tiere alles bis hin zu Kleinstorganismen. Zu jenem
 Zeitpunkt waren manche Lebensformen noch nie dokumentiert worden. Mich
 fasziniert die Verbindung zwischen Wissenschaft und Kunst. Farben und

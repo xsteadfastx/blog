@@ -9,7 +9,7 @@ author: marvin
 draft: false
 ---
 
-Gestern durch Zufall bei [ttt](http://www.daserste.de/information/wissen-kultur/ttt/videos/max-richter-sleep-100.html) einen Beitrag über [SLEEP](http://www.deutschegrammophon.com/de/cat/4795267) von Max Richter gesehen. Ein 8 Stunden Klassik-Stück welches an den menschlichen Schlafrhythmus angelehnt ist. Super verträumt. Einziger Nachteil. Das ganze 8 Stunden-Stück kann man nur über iTunes kaufen. Ich frage mich echt was dieser Mist soll. Ich wäre sofort bereit gewesen meine Schatulle aufzumachen.
+Gestern durch Zufall bei [ttt](https://www.daserste.de/information/wissen-kultur/ttt/videos/max-richter-sleep-100.html) einen Beitrag über [SLEEP](https://www.deutschegrammophon.com/de/cat/4795267) von Max Richter gesehen. Ein 8 Stunden Klassik-Stück welches an den menschlichen Schlafrhythmus angelehnt ist. Super verträumt. Einziger Nachteil. Das ganze 8 Stunden-Stück kann man nur über iTunes kaufen. Ich frage mich echt was dieser Mist soll. Ich wäre sofort bereit gewesen meine Schatulle aufzumachen.
 
 {{< youtube K1sapLrAdpQ >}}
 

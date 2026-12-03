@@ -13,4 +13,4 @@ Es gibt kaum einen Blogpost den ich öfters aufsuche als den mit einem [Radio Li
 
 {{< soundcloud_tracks 225064814 >}}
 
-([via](http://www.stereogum.com/1833556/brothertiger-wake-stereogum-premiere/mp3s/))
+([via](https://www.stereogum.com/1833556/brothertiger-wake-stereogum-premiere/mp3s/))

@@ -10,7 +10,7 @@ draft: false
 ---
 ![Ben-R](Ben-R.jpg)
 
-Die frage stellt das [Burning House](http://theburninghouse.com/). Es
+Die frage stellt das [Burning House](https://theburninghouse.com/). Es
 ist ein Blog indem Fotos von Leuten veröffentlicht werden mit den
 "Gegenständen" die sie aus ihrem brennenden Haus retten würden. Also
 wahrscheinlich die wichtigsten Sachen die sie besitzen.

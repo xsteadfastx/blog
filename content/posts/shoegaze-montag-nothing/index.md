@@ -11,7 +11,7 @@ draft: false
 ---
 ![guilty of everything](nothing_guilty_of_everything.jpg)
 
-Wie klingt es eigentlich wenn ein paar Hardcore Leute Shoegaze machen. [Nothing](http://www.bandofnothing.com/) wurde von Domenic Palermo gegründet. Seinerzeit in der Band Horror Show. Ich kann mich noch daran erinnern wie ich die damals abgefeiert habe. Nun also die musikalische Konsequenz mit diesen kaum zu überwindenden Soundwänden.
+Wie klingt es eigentlich wenn ein paar Hardcore Leute Shoegaze machen. [Nothing](https://www.bandofnothing.com/) wurde von Domenic Palermo gegründet. Seinerzeit in der Band Horror Show. Ich kann mich noch daran erinnern wie ich die damals abgefeiert habe. Nun also die musikalische Konsequenz mit diesen kaum zu überwindenden Soundwänden.
 
 {{< youtube 72ZGnPo-E4k >}}
 

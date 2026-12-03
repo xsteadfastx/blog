@@ -17,4 +17,4 @@ verschlägt es mir die Sprache.
 
 {{< vimeo 52766487 >}}
 
-([via](http://www.crackajack.de/2012/11/06/mr-808-mechanical-robot-drummachine))
+([via](https://www.crackajack.de/2012/11/06/mr-808-mechanical-robot-drummachine))

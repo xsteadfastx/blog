@@ -15,4 +15,4 @@ Und weil wir gerade bei Jack Kerouac und "On The Road" waren gibt es nun
 eine kleine Zugabe. Eine Skizze von ihm selber wie das Artwork für das
 Buch aussehen sollte. Nice!
 
-([via](http://twentytwowords.com/2012/08/13/jack-kerouacs-design-for-the-cover-of-on-the-road/))
+([via](https://twentytwowords.com/2012/08/13/jack-kerouacs-design-for-the-cover-of-on-the-road/))

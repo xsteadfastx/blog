@@ -44,8 +44,8 @@ mehr um das Werk von Kerouacs. Es ging um die vier Menschen selber. Und
 so platt diese Erkenntnis klingt, es funktioniert.
 
 Mehr Infos gibt es
-[hier](http://www.arte.tv/de/on-jack-s-road/6937826,CmC=6937440.html)
-und auf dem [Blog](http://onjacksroad.tumblr.com/) der Dokumentation.
+[hier](https://www.arte.tv/de/on-jack-s-road/6937826,CmC=6937440.html)
+und auf dem [Blog](https://onjacksroad.tumblr.com/) der Dokumentation.
 
 {{< vimeo 49404710 >}}
 

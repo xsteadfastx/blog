@@ -12,6 +12,6 @@ draft: false
 
 Gerade gab es einen riesen Hagelschauer hier in Nürnberg. Ich liebe
 Donner und Gewitter. Nun sitze ich hier und höre diese beiden Tracks von
-[Gold Panda](http://soundcloud.com/gold-panda) an. Alles stimmt...
+[Gold Panda](https://soundcloud.com/gold-panda) an. Alles stimmt...
 
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=http%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F1957430&amp;auto_play=false&amp;show_artwork=true&amp;color=3366cc"></iframe>

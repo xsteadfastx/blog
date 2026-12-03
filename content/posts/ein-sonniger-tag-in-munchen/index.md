@@ -18,7 +18,7 @@ draft: false
 Vorgestern waren wir mit einigen Gaststudenten der ADBK Nürnberg in
 München. Ein wenig Sightseeing und vor allem Ausstellungsbesuche. Wir
 haben drei wirklich tolle Ausstellungen im [Haus der
-Kunst](http://www.hausderkunst.de/) gesehen. In "Bild gegen Bild" ging
+Kunst](https://www.hausderkunst.de/) gesehen. In "Bild gegen Bild" ging
 um Bilder der Konflikte. Gut gegen Böse und ob man die Sichtweise nicht
 auch umdrehen kann. Die Bilder und Installationen haben mir
 gefallen...nicht aber der oft teils verschwörerische Unterton wenn es um
@@ -38,7 +38,7 @@ Eine Mischung aus Zahnarztequipment, Musik und Licht.
 Danach wollten wir eigentlich nur raus in die Sonne. Da der englische
 Garten gleich um die Ecke war, machten wir uns auf den Weg. Mein
 Highlight waren die Surfer auf der
-[Eisbachwelle](http://de.wikipedia.org/wiki/Eisbach_(M%C3%BCnchen)). Ein
+[Eisbachwelle](https://de.wikipedia.org/wiki/Eisbach_(M%C3%BCnchen)). Ein
 wahnsinniges Schauspiel...und immer wieder frage ich mich: Wieso kannst
 du eigentlich nicht surfen?
 

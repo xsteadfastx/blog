@@ -22,7 +22,7 @@ und der Holocaust geht ja auch auf die Rechnung eines einzelnen
 Österreichers. Deutsche Geschichte as it best.
 
 Wovor wir unsere Augen nicht verschließen sollten zeigt die Karte
-"[Rechtes Land](http://www.rechtesland.de/)".
+"[Rechtes Land](https://www.rechtesland.de/)".
 
 > „Rechtes Land“ ist ein Atlas über rechte Strukturen und Aktivitäten in
 > Deutschland. Kartiert darin sind Orte von Neonazis und anderer extrem

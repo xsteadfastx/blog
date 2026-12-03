@@ -26,8 +26,8 @@ macht der 86 Jahre alte Brendon Grimshaw. Ein Lebenstraum...
 > land tortoises. The eldest, Desmond, is 76 years old according to
 > Grimshaw. He named the tortoise after his godson.
 
-- [Wikipedia](http://en.wikipedia.org/wiki/Moyenne_Island)
+- [Wikipedia](https://en.wikipedia.org/wiki/Moyenne_Island)
 
 {{< youtube vdqTmBGcg3M >}}
 
-([via](http://twentytwowords.com/2012/05/01/86-year-old-lives-alone-on-his-island-reintroducing-indigenous-giant-tortoises/))
+([via](https://twentytwowords.com/2012/05/01/86-year-old-lives-alone-on-his-island-reintroducing-indigenous-giant-tortoises/))

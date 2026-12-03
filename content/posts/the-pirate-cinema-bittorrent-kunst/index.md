@@ -21,7 +21,7 @@ Leute eine Datei haben wollen um so schneller kommt jeder an sein
 komplett heruntergeladenen Content.
 
 "[The Pirate
-Cinema](http://www.creativeapplications.net/sound/the-pirate-cinema-reveals-hidden-activity-of-peer-to-peer-file-sharing/)"
+Cinema](https://www.creativeapplications.net/sound/the-pirate-cinema-reveals-hidden-activity-of-peer-to-peer-file-sharing/)"
 (von Nicolas Maigret und Brendan Howell) lädt ständig die Top 100 Files
 von Pirate Bay runter und stellt die einzelnen Häppchen des
 zerschnetzelten Files auf drei Leinwänden da. Das ist dann sowas wie ein
@@ -31,4 +31,4 @@ anschaue.
 
 {{< vimeo 67518774 >}}
 
-([via](http://www.geek.com/apps/the-pirate-cinema-intercepts-torrent-traffic-for-art-1557517/))
+([via](https://www.geek.com/apps/the-pirate-cinema-intercepts-torrent-traffic-for-art-1557517/))

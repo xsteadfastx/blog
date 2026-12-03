@@ -34,7 +34,7 @@ handelt...es könnte auch nur Jonsi's Gesang sein. Ach ich bin so froh...
 
 Zum neuen Album hat Sigur Ros mehrere Künstler gefragt ob sie nicht das
 Album hören und dazu
-[Videos](http://www.sigur-ros.co.uk/valtari/videos/) machen könnten.
+[Videos](https://www.sigur-ros.co.uk/valtari/videos/) machen könnten.
 Alle haben das gleiche Budget dafür. Bis jetzt sind es drei Videos die
 daraus entstanden sind. Das zweite Video gefällt mir besonders. Es ist
 eine animierte Postkarte aus Island von der Künstlerin Inga

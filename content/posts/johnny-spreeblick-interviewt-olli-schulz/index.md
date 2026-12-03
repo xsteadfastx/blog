@@ -10,11 +10,11 @@ date: "2012-11-22T11:37:00+01:00"
 author: marvin
 draft: false
 ---
-[![cc by Franz Richter](980px-Olli_Schulz_0040.jpg)](http://de.wikipedia.org/w/index.php?title=Datei:Olli_Schulz_0040.JPG&filetimestamp=20120819204641)
+[![cc by Franz Richter](980px-Olli_Schulz_0040.jpg)](https://de.wikipedia.org/w/index.php?title=Datei:Olli_Schulz_0040.JPG&filetimestamp=20120819204641)
 
 Johnny Häusler von [Spreeblick](http://www.spreeblick.com/) hat den
 legendären Olli Schulz für seine Sendung auf FluxFM
-[interviewt](http://www.fluxfm.de/programm/fluxfm-spreeblick-mit-olli-schulz/).
+[interviewt](https://www.fluxfm.de/programm/fluxfm-spreeblick-mit-olli-schulz/).
 Die Sendung von Johnny gefällt mir eh sehr gut. Endlich mal interessante
 Interviews. Die Stimmung zwischen den Gesprächspartnern scheint wirklich
 zu stimmen. So hört man einen etwas anderen Olli Schulz als zum Beispiel

@@ -18,9 +18,9 @@ Gedenken ein Inteview von Stephen Colbert mit Maurice Sendak...
 <iframe src="https://media.mtvnservices.com/embed/mgid:cms:video:colbertnation.com:413972" width="512" height="288" frameborder="0"></iframe>
 **The Colbert Report**  
 Get More: [Colbert Report Full
-Episodes](http://www.colbertnation.com/full-episodes/),[Political Humor
+Episodes](https://www.colbertnation.com/full-episodes/),[Political Humor
 & Satire Blog](http://www.indecisionforever.com/),[Video
-Archive](http://www.colbertnation.com/video)
+Archive](https://www.colbertnation.com/video)
 
 </div>
 

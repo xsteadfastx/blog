@@ -35,4 +35,4 @@ abgegriffen. Seine Skulptur ist auf dem Mond gelandet...YEAH...
 >
 > <cite>[Wikipedia](https://de.wikipedia.org/wiki/Fallen_Astronaut)</cite>
 
-([via](http://laughingsquid.com/fallen-astronaut-a-figure-sculpture-that-was-left-on-the-moon-in-1971/))
+([via](https://laughingsquid.com/fallen-astronaut-a-figure-sculpture-that-was-left-on-the-moon-in-1971/))

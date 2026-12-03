@@ -17,13 +17,13 @@ Häuschen nach seinem Design :)
 
 Wenn man das tut braucht man aber auch passende Verbindungsstücke für
 die einzelnen Elemente der Konstruktion. Da ist man seit eh sehr
-erfinderisch. Es gibt ein sehr schönes [Wiki](http://www.domerama.com/)
+erfinderisch. Es gibt ein sehr schönes [Wiki](https://www.domerama.com/)
 mit allen Informationen zum "Dome" bauen. Dort hat man mal eine
-[Auflistung](http://www.domerama.com/dome-basics/geodesic-dome-hub-connectors/)
+[Auflistung](https://www.domerama.com/dome-basics/geodesic-dome-hub-connectors/)
 mit möglichen Verbindungsstücken geschrieben. Danke! Also auf gehts...
 
 ![geodesicconnectors](geodesicconnectors.jpg)
 
-([via](http://boingboing.net/2012/06/24/list-of-geodesic-hub-connector.html),
+([via](https://boingboing.net/2012/06/24/list-of-geodesic-hub-connector.html),
 pic cc
-[futurowoman](http://www.flickr.com/photos/futurowoman/4340956343/))
+[futurowoman](https://www.flickr.com/photos/futurowoman/4340956343/))

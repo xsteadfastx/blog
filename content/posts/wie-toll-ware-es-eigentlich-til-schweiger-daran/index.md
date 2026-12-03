@@ -20,8 +20,8 @@ die Kultur in diesem Land. Wenn man ihn so aus seinen eigenen Tatorten
 raus bekommen könnte...ein Traum.
 
 Leider ist der
-[Artikel](http://www.eine-zeitung.net/gesellschaft_schweiger391224.html)
+[Artikel](https://www.eine-zeitung.net/gesellschaft_schweiger391224.html)
 der dies verspricht Satire...meh...
 
 (pic cc [Thomas
-Schmidt](http://de.wikipedia.org/w/index.php?title=Datei:Boulevard-der-stars-IMG_1135x.JPG&filetimestamp=20110920222312))
+Schmidt](https://de.wikipedia.org/w/index.php?title=Datei:Boulevard-der-stars-IMG_1135x.JPG&filetimestamp=20110920222312))

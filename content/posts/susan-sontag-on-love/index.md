@@ -11,7 +11,7 @@ draft: false
 ![sontagonlove_brainpickings](sontagonlove_brainpickings.jpg)
 
 Maria Popova von
-[Brainpickings](http://www.brainpickings.org/index.php/2012/08/03/susan-sontag-on-love/)
+[Brainpickings](https://www.brainpickings.org/index.php/2012/08/03/susan-sontag-on-love/)
 hat Passagen über Liebe aus Susan Sontags Tagebücher gesammelt und von
-[Wendy MacNaughton](http://wendymacnaughton.blogspot.de/) illustrieren
+[Wendy MacNaughton](https://wendymacnaughton.blogspot.de/) illustrieren
 lassen. Wunderbar!

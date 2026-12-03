@@ -15,7 +15,7 @@ Seit Anfang des Jahres habe ich mich dazu entschlossen wieder Tagebuch zu führe
 
 Und was tut man da so wenn man Langeweile hat? Man googelt nach Bleistift Blogs und Podcasts. Hier also ein paar Links zum Einsteigen:
 
-Zur Hausarbeit höre ich die letzte Zeit den [Erasable](http://www.erasable.us/) Podcast nach. Auch wenn es mir schwer fällt als Neueinsteiger allem zu folgen, mag ich die spürbare Begeisterung.
+Zur Hausarbeit höre ich die letzte Zeit den [Erasable](https://www.erasable.us/) Podcast nach. Auch wenn es mir schwer fällt als Neueinsteiger allem zu folgen, mag ich die spürbare Begeisterung.
 
 Das [Lexikaliker](http://www.lexikaliker.de/) Blog habe ich von Anfang bis Ende durchgesehen. Unfassbares Know-How und so viele Information die in einigen Bestellungen geendet sind.
 
@@ -25,8 +25,8 @@ Bald wird es auch eine Dokumentation über Bleistifte geben. Der Name [No. 2: St
 
 {{< vimeo 132680043 >}}
 
-Ein Teilnehmer des Erasable Podcasts schreibt auf [Pencil Revolution](http://www.pencilrevolution.com/).
+Ein Teilnehmer des Erasable Podcasts schreibt auf [Pencil Revolution](https://www.pencilrevolution.com/).
 
-Und dann gibt es da noch einen einen [Laden](http://cwpencils.com/) in New York der wirklich nur Bleistifte verkauft.
+Und dann gibt es da noch einen einen [Laden](https://cwpencils.com/) in New York der wirklich nur Bleistifte verkauft.
 
 Also erwartet bald ein mehr Bleistift Content.

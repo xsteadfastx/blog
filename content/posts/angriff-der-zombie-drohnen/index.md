@@ -12,10 +12,10 @@ draft: false
 [![cc-by-sa Max Braun](5376776371_745dc8f877_b.jpg)](https://www.flickr.com/photos/72645106@N00/5376776371/in/photolist-9c8ohT-8yjAXV#)
 
 Vor ein paar Tagen krachte die
-[Meldung](http://www.heise.de/newsticker/meldung/Drohnen-sollen-Amazon-Pakete-ausliefern-2058436.html)
+[Meldung](https://www.heise.de/newsticker/meldung/Drohnen-sollen-Amazon-Pakete-ausliefern-2058436.html)
 rein, dass Amazon irgendwann Pakete mit Drohnen ausliefern will. Jetzt
 hatten wir an solchen Meldungen schon fast alles. vom Pizzacopter bis
-zum [Dönercoptor](http://www.doenercopter.de/). Nun also Amazon-Pakete.
+zum [Dönercoptor](https://www.doenercopter.de/). Nun also Amazon-Pakete.
 Dabei wird die Drohne meist als unbemannte und ethisch recht fragwürdige
 Tötungsmaschine wahrgenommen. Und da sind wir wieder an dem Punkt an dem
 Technik in jede Richtung benutzt wird. Das macht es auch so spannend.
@@ -29,7 +29,7 @@ Raspberry Pi und einer Parrot eine hackende Drohne gebaut. Diese knackt
 das Wlan mit der die Drohnen gesteuert werden und zwingt die Drohne dazu
 sich mit seinem eigenen angebotenen Netz zu verbinden. So hat man am
 Ende ein Schwarm Zombie-Drohnen, die das Gebiet unsicher machen. Auf
-seiner [Seite](http://samy.pl/skyjack/) hat er alle Einzelheiten
+seiner [Seite](https://samy.pl/skyjack/) hat er alle Einzelheiten
 beschrieben. Den [Sourcecode](https://github.com/samyk/skyjack) hat er
 auch veröffentlicht.
 

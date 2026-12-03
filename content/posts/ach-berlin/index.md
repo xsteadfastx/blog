@@ -10,7 +10,7 @@ draft: false
 ---
 ![IMG_20151024_192201](21864572164_2c1cd05f74_b.jpg)
 
-Es war nur ein kleiner Wochendendurlaub der sehr nötig war. Ich sage nur eins: Die [Boticelli Ausstellung](http://www.botticelli-renaissance.de/) in der Gemäldegalerie ist großartig.
+Es war nur ein kleiner Wochendendurlaub der sehr nötig war. Ich sage nur eins: Die [Boticelli Ausstellung](https://www.botticelli-renaissance.de/) in der Gemäldegalerie ist großartig.
 
 ![IMG_20151024_145523](22498305781_c4ed4baf94_b.jpg)
 

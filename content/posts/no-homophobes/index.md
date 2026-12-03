@@ -15,7 +15,7 @@ draft: false
 Man braucht nicht Twitter oder das Internetz um zu sehen, dass homophobe
 Begriffe in der Umgangssprache angekommen sind. Da wo viel gesagt wird
 werden auch viele beknackte Sachen gesagt. Die Seite
-[NoHomophobes.com](http://www.nohomophobes.com/#!/today/) zählt Tweets
+[NoHomophobes.com](https://www.nohomophobes.com/#!/today/) zählt Tweets
 mit den Begriffen "Faggot", "No Homo", "So Gay" und "Dyke". Sie will so
 aufklären, ins Bewusstsein rufen was die Begriffe bedeuten und dafür
 Sensibilisieren. Bin aber immer wenig skeptisch bei Internet-Prangern.
@@ -32,6 +32,6 @@ gelesen wird...
 > We no longer tolerate racist language, we’re getting better at dealing
 > with sexist language, but sadly we’re still not actively addressing
 > homophobic and transphobic language in our society.  
->  <cite>[NoHomophobes.com](http://www.nohomophobes.com/#!/about/)</cite>
+>  <cite>[NoHomophobes.com](https://www.nohomophobes.com/#!/about/)</cite>
 
 ([via](http://www.kraftfuttermischwerk.de/blogg/?p=41724))

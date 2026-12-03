@@ -24,6 +24,6 @@ Zusammenfassung seiner Karriere. Ganz oben und doch zerbrochen.
 {{< youtube siUMfxpuwBI >}}
 
 Pitchfork hat einen sehr langen
-[Artikel](http://pitchfork.com/features/articles/9246-elliott-smith/)
+[Artikel](https://pitchfork.com/features/articles/9246-elliott-smith/)
 veröffentlicht, in dem viele Menschen, die Elliott Smith kannten, zu
 Wort kommen. Eine Sammlung an Erinnerungen.

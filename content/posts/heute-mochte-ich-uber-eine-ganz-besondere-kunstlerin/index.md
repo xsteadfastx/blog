@@ -24,7 +24,7 @@ Herzen kommt. Nun ist es da: "Before The Mountains". Und es ist
 großartig geworden.
 
 Jede Woche erscheint nun ein Video auf ihrere
-[Homepage](http://sarahbrendel.de/) wo ihre Freunde über das Album
+[Homepage](https://sarahbrendel.de/) wo ihre Freunde über das Album
 sprechen...und ich muss ehrlich sagen das es mich wirklich rührt. Vor
 allem als gleich beim ersten Video mein Trauzeuge zu sehen ist. Es
 bricht mir oft das Herz das man sich doch so selten sieht...

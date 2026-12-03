@@ -18,7 +18,7 @@ vorbei. Ich tat es ab als Meme für Leute die sich sonst nicht mit Memen
 beschäftigen. Doch seit Wochen dreht dieser Song mit seinem Video
 absolut frei. Kein Medium und keine Zielgruppe scheint sicher davor.
 Nicht zuletzt durch die [Aufhebung des
-Copyrights](http://www.techdirt.com/articles/20121002/11573120572/gangnam-style-shows-what-can-happen-when-you-dont-lean-copyright.shtml)
+Copyrights](https://www.techdirt.com/articles/20121002/11573120572/gangnam-style-shows-what-can-happen-when-you-dont-lean-copyright.shtml)
 von dem "Künstler" selber, werden unfassbare Remixe, Cover und anderer
 Schabernack betrieben. Interessant wird es genau jetzt! An dem Punkt an
 dem Ai Weiwei den Song nachtanzt und als Video veröffentlicht. Sein Bild
@@ -38,4 +38,4 @@ Wäre er nicht Künstler... wäre er sicher Tänzer geworden.
 <iframe src="https://gu-embedded-video.appspot.com/?a=false&amp;u=/music/video/2012/oct/24/ai-weiwei-gangnam-style-video" style="border:0; overflow:hidden;" scrolling="no" width="460px" height="397px"></iframe>  
 <!-- End of guardian embedded video -->
 
-([via](http://www.crackajack.de/2012/10/25/ai-wei-wei-does-gangnam-style/))
+([via](https://www.crackajack.de/2012/10/25/ai-wei-wei-does-gangnam-style/))

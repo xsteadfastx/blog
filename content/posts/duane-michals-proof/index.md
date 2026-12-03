@@ -18,6 +18,6 @@ see for yourself!"</ins>
 
 Foto und Text sind oft doch näher beieinander als man denkt. Gerade
 begeistern mich [Duane
-Michals](http://de.wikipedia.org/wiki/Duane_Michals) Fotografien sehr.
+Michals](https://de.wikipedia.org/wiki/Duane_Michals) Fotografien sehr.
 Irgendwas zwischen Melancholie und Leben... es gibt soviel zu
 entdecken...

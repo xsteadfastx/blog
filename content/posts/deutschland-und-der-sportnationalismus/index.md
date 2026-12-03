@@ -47,5 +47,5 @@ Miroslav Klose bei der WM 2010 wie folgt kommentierte:
 Ich frage mich ehrlich wie einem so etwas "rausrutschen" kann... Sorry
 Deutschland... wir sind immer noch keine Freunde...
 
-([via](http://www.spiegel.de/kultur/tv/ard-reporter-sostmeier-zu-olympiasieg-seit-2008-wird-zurueckgeritten-a-847447.html),
-[via](http://www.spiegel.de/kultur/tv/innerer-reichsparteitag-fuer-klose-spruch-von-zdf-moderatorin-loest-protest-aus-a-700458.html))
+([via](https://www.spiegel.de/kultur/tv/ard-reporter-sostmeier-zu-olympiasieg-seit-2008-wird-zurueckgeritten-a-847447.html),
+[via](https://www.spiegel.de/kultur/tv/innerer-reichsparteitag-fuer-klose-spruch-von-zdf-moderatorin-loest-protest-aus-a-700458.html))

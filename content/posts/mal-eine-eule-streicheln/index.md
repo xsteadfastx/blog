@@ -15,4 +15,4 @@ Traum bleiben mal so eine süße Eule zu streicheln...
 
 {{< youtube KsVk6cYLwUw   >}}
 
-([via](http://www.crackajack.de/2012/07/31/gentle-head-massage-for-a-baby-owl/))
+([via](https://www.crackajack.de/2012/07/31/gentle-head-massage-for-a-baby-owl/))

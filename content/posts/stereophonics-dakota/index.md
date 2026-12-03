@@ -14,7 +14,7 @@ draft: false
 Ab und zu muss man einfach alte Indie-Gassenhauer rauskramen. Als ich
 meine Ausbildung in Peine-Ost machte und jeden Tag lange mit dem Auto
 zur Arbeit fuhr, hörte ich viel den britischen Sender
-[BFBS](http://de.wikipedia.org/wiki/British_Forces_Broadcasting_Service).
+[BFBS](https://de.wikipedia.org/wiki/British_Forces_Broadcasting_Service).
 Einer der einzigen Radiosender die man in Niedersachsen ertragen kann.
 Ab und zu haben sie dann auch Knaller raus gehauen. Einer davon war der
 Song "Dakota" von den Stereophonics. Der Song liegt mir immer noch so in

@@ -21,4 +21,4 @@ Weltklasse!
 
 {{< youtube iQpD9LolO-k >}}
 
-([via](http://boingboing.net/2013/01/18/nerds-are-one-of-the-most-da.html))
+([via](https://boingboing.net/2013/01/18/nerds-are-one-of-the-most-da.html))

@@ -34,5 +34,5 @@ Archivmaterial des WDR zusammen geschnitten. Computer-Pr0n as it best.
 
 {{< youtube O-q5-AFHK_A >}}
 
-[Hier](http://www.spiegel.de/netzwelt/gadgets/tv-tipp-wdr-computernacht-zeigt-50-jahre-computergeschichte-a-892615.html)
+[Hier](https://www.spiegel.de/netzwelt/gadgets/tv-tipp-wdr-computernacht-zeigt-50-jahre-computergeschichte-a-892615.html)
 gibt es einen Artikel des Spiegels zu der Dokumentation.

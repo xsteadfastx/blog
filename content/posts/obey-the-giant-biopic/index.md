@@ -35,4 +35,4 @@ dahinter.
 
 {{< vimeo 64039197 >}}
 
-([via](http://blog.vandalog.com/2013/04/obey-the-giant-first-shepard-fairey-biopic-now-online/))
+([via](https://blog.vandalog.com/2013/04/obey-the-giant-first-shepard-fairey-biopic-now-online/))

@@ -17,4 +17,4 @@ Es wurde dazu aufgerufen das Hörspiel gemeinsam einzusprechen. Vertont wurde da
 
 > Nur 70 Tage haben Sie gebraucht, alle 1.400 Seiten des Romans einzusprechen. Bis dieses Audiomaterial zu einem 80-stündigen Hörspiel wurde, hat es etwas länger gedauert: gut 11 Monate haben Andreas Ammer und Andreas Gerth damit verbracht, die von Ihnen interpretierten Seiten und die vom Übersetzer Ulrich Blumenbach gesprochenen Fußnoten mit der Musik der „Goldenen Maschine“ zu arrangieren.
 
-Und dies kann man sich nun Szene für Szene auf der [Website](http://unendlichesspiel.de/) anhören oder sogar runterladen. Macht es bevor es für immer verschwindet. Es sind 10GB MP3 Files. Ich habe alles in OPUS umgewandelt. Dann sind es nur noch 3GB.
+Und dies kann man sich nun Szene für Szene auf der [Website](https://unendlichesspiel.de/) anhören oder sogar runterladen. Macht es bevor es für immer verschwindet. Es sind 10GB MP3 Files. Ich habe alles in OPUS umgewandelt. Dann sind es nur noch 3GB.

@@ -34,6 +34,6 @@ zusammenfasst:
 https://twitter.com/antiprodukt/status/299182124894932992
 
 Mehr Infos gibt es [hier](https://www.taz.de/!110503/) und
-[hier](http://www.tagesspiegel.de/berlin/polizei-justiz/ermittlung-nach-demo-in-frankfurt-bundesweite-razzia-bei-fotografen/7742288.html).
+[hier](https://www.tagesspiegel.de/berlin/polizei-justiz/ermittlung-nach-demo-in-frankfurt-bundesweite-razzia-bei-fotografen/7742288.html).
 
 {{< youtube A_FAvWAMuZM >}}

@@ -25,7 +25,7 @@ Variationen, folgender Text:
 
 Was auch immer das bedeuten soll. Es gibt eine Anspielung auf den
 Historiker [Arnold J.
-Toynbee](http://en.wikipedia.org/wiki/Arnold_J._Toynbee), oder eine
+Toynbee](https://en.wikipedia.org/wiki/Arnold_J._Toynbee), oder eine
 Kurzgeschichte von Ray Bradbury, und den Film "2001: Odyssee im
 Weltraum" von Stanley Kubrick. Es wird vermutet das der "Verleger"
 dieser Platten die Ideen der beiden Zusammen nimmt um damit seine Angst
@@ -36,7 +36,7 @@ mittlerweile Trittbrettfahrer gibt bleibt unklar.
 
 Auf jeden Fall ganz schön harter Tobak. Angetrieben von seiner
 Faszination hat der Künstler [Justin
-Duerr](http://en.wikipedia.org/wiki/Justin_Duerr) sich aufgemacht um das
+Duerr](https://en.wikipedia.org/wiki/Justin_Duerr) sich aufgemacht um das
 Rätsel zu klären. Und das in einem Dokumentarfilm...der sich wirklich
 lohnt anzuschauen. Der Film heißt [Resurrect
 Dead](http://www.resurrectdead.com/). Irgendwo zwischen Science-Fiction
@@ -45,4 +45,4 @@ und Verfolgungswahn...
 {{< vimeo 27086415 >}}
 
 (pic cc
-[Zuzu](http://it.wikipedia.org/wiki/File:Toynbee_tile_in_crosswalk_at_intersection_of_13th_and_Market_streets_Philadelphia.jpeg))
+[Zuzu](https://it.wikipedia.org/wiki/File:Toynbee_tile_in_crosswalk_at_intersection_of_13th_and_Market_streets_Philadelphia.jpeg))

@@ -17,4 +17,4 @@ man ein Privatkonzert gewinnen kann. Ist auch egal. Aber diese Bewerbung
 der Polizeiazubis aus Eutin ist das "Da Fuck" des "What the fuck
 Montags"...
 
-([via](http://creative.arte.tv/de/labor/heimspiel-cro/cro-heimspiel-eutin))
+([via](https://creative.arte.tv/de/labor/heimspiel-cro/cro-heimspiel-eutin))

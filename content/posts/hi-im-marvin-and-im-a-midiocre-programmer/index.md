@@ -9,6 +9,6 @@ author: marvin
 draft: false
 ---
 
-[Jacob Kaplan-Moss](http://jacobian.org/) hat eine Keynote auf der PyCon2015 gehalten. Es lohnt sich wirklich sie sich einmal anzuschauen. Nehmt euch die knappen 30 Minuten. Für jeden der sich noch nicht einmal traut sich selber als Programmierer zu sehen.
+[Jacob Kaplan-Moss](https://jacobian.org/) hat eine Keynote auf der PyCon2015 gehalten. Es lohnt sich wirklich sie sich einmal anzuschauen. Nehmt euch die knappen 30 Minuten. Für jeden der sich noch nicht einmal traut sich selber als Programmierer zu sehen.
 
 {{< youtube hIJdFxYlEKE >}}

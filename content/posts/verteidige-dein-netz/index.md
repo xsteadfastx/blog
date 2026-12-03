@@ -43,7 +43,7 @@ man in der aktuellen
 [Abmahnhölle](https://xsteadfastx.org/2012/10/09/abmahnholle/) sehen.
 Auch wie das Gesetz zustande kam, sollte man mal kritisch beleuchten.
 Sascha Lobo hat dazu einen sehr lesenwerten
-[Blogeintrag](http://saschalobo.com/2012/08/31/funf-entscheidende-fragen-zum-leistungsschutzrecht/)
+[Blogeintrag](https://saschalobo.com/2012/08/31/funf-entscheidende-fragen-zum-leistungsschutzrecht/)
 geschrieben.
 
 {{< youtube OvhrC2eWIxw >}}

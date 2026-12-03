@@ -27,4 +27,4 @@ Also Leute... auf ins Amt... unterschreiben...!
 
 -   [Wo kann ich für das Volksbegehren gegen Studiengebühren
     unterschreiben?](http://wo-unterschreiben.de/)
--   [Mehr Informationen](http://volksbegehren-studiengebuehren.de/)
+-   [Mehr Informationen](https://volksbegehren-studiengebuehren.de/)

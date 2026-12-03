@@ -12,7 +12,7 @@ draft: false
 ![devotion_to_duty](devotion_to_duty.png)
 
 Heute ist der [System Administrator Appreciation
-Day](http://de.wikipedia.org/wiki/System_Administrator_Appreciation_Day).
+Day](https://de.wikipedia.org/wiki/System_Administrator_Appreciation_Day).
 Ein Tag an dem die oft übersehende Arbeit von Systemadministratoren
 gewürdigt werden soll. Also an alle Mitstreiter da draussen: haltet die
 Uptime aufrecht...

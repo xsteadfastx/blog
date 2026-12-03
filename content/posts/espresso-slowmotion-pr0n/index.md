@@ -16,4 +16,4 @@ Ich sollte eh viel mehr Kaffee trinken...
 
 {{< youtube XEo3lf0-nxY >}}
 
-([via](http://boingboing.net/2013/12/17/slowmo-espresso.html))
+([via](https://boingboing.net/2013/12/17/slowmo-espresso.html))

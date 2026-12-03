@@ -16,7 +16,7 @@ als Ehrung des ägyptischen Königs Ptolemaios V. sowie seiner Frau und
 deren Ahnen, eingemeiselt wurde. Dadurch wurde es möglich ägyptische
 Hieroglyphen zu übersetzen. Dieses Prinzip wird nun auf
 Programmiersprachen angewandt. Ein Wiki mit den Namen [Rosetta
-Code](http://rosettacode.org/wiki/Rosetta_Code) in dem
+Code](https://rosettacode.org/wiki/Rosetta_Code) in dem
 Programmieraufgaben in den verschiedenen Sprachen gelöst werden. In
 letzter Zeit programmiere ich wieder mehr. Natürlich auf unterstem
 Niveau aber mit viel Spaß und viel mehr Verzweiflung. Ich stehe einfach

@@ -15,4 +15,4 @@ Es kommt wohl bald eine Dokumentation zu Jawbreaker. Eine Band die ich immer wie
 
 {{< vimeo 223189941 >}}
 
-([via](http://pitchfork.com/news/jawbreaker-documentary-dont-break-down-gets-new-trailer-premiere-date-watch/))
+([via](https://pitchfork.com/news/jawbreaker-documentary-dont-break-down-gets-new-trailer-premiere-date-watch/))

@@ -12,4 +12,4 @@ draft: false
 
 Was soll man noch dazu schreiben? Ach Woody...
 
-([via](http://www.mnn.com/lifestyle/responsible-living/blogs/woody-guthries-wonderful-list-of-new-years-resolutions-for-1942))
+([via](https://www.mnn.com/lifestyle/responsible-living/blogs/woody-guthries-wonderful-list-of-new-years-resolutions-for-1942))

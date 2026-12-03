@@ -19,7 +19,7 @@ Doktor und am Ende.. SPOILERS!!!
 {{< youtube -U3jrS-uhuo >}}
 
 Dann ist ein
-[Trailer](http://www.doctorwho.tv/whats-new/video/trailer-an-adventure-in-space-and-time)
+[Trailer](https://www.doctorwho.tv/whats-new/video/trailer-an-adventure-in-space-and-time)
 erschienen zum Fernsehfilm "An Adventure in Space and Time". Er
 behandelt wohl die Geschichte der Entstehung Doctor Who's bei der BBC.
 Meta und so. Also ich bin Fan und würde mir ja alles reinziehen.

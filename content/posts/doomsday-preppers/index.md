@@ -11,7 +11,7 @@ date: "2012-09-20T15:11:00+02:00"
 author: marvin
 draft: false
 ---
-[![c by National Geographic](on-lawlessness_47922_0_0_610x457.jpg)](http://channel.nationalgeographic.com/channel/doomsday-preppers/galleries/most-memorable-prepper-quotes/at/on-lawlessness-47922/)
+[![c by National Geographic](on-lawlessness_47922_0_0_610x457.jpg)](https://channel.nationalgeographic.com/channel/doomsday-preppers/galleries/most-memorable-prepper-quotes/at/on-lawlessness-47922/)
 
 Ich bin ja schon seit Jahren ein regelmäßiger Leser der "National
 Geographic". Und da meine Eltern im Besitz eines SKY-Abo's sind komme
@@ -19,7 +19,7 @@ ich ab und zu in den Genuss des gleichnamigen Dokumentationskanals. Eine
 Werbung auf dem Sender brachte mich ihr Dokumentationsreihe "Doomsday
 Preppers". Bei dem Begriff "Preppers" klingelte es bei mir. Ich glaube
 ich habe das erste mal davon in einem Podcast von
-[Holgi](http://wrint.de) davon gehört.
+[Holgi](https://wrint.de) davon gehört.
 
 > "Der englische Begriff Prepper (Plural: Preppers; Personenbezogene
 > Ableitung von englisch: Preparedness, deutsch: Vorbereitet sein)
@@ -28,7 +28,7 @@ ich habe das erste mal davon in einem Podcast von
 > Einlagerung von Vorräten, die Errichtung von Schutzbauten oder
 > Schutzvorrichtungen an bestehenden Gebäuden, das Vorhalten von
 > Schutzkleidung, Werkzeug, oder Waffen und anderem."  
->  <cite>[Wikipedia](http://de.wikipedia.org/wiki/Prepper)</cite>
+>  <cite>[Wikipedia](https://de.wikipedia.org/wiki/Prepper)</cite>
 
 Es handelt sich also um Menschen die sich auf den "großen Knall"
 vorbereiten. Oder es in ihrer Szenesprache zu sagen "if something hits
@@ -41,7 +41,7 @@ leben umzustellen um auf den großen Knall zu warten. So wird angehortet,
 an Waffen ausgebildet und Bunker gebaut. Es gibt nichts was es nicht
 gibt. Ob es ein ältere Herr ist, der 42 Schulbusse im Boden versenkt und
 zu einer unterirdischen [Stadt
-verbindent](http://en.wikipedia.org/wiki/Ark_Two_Shelter) oder ein
+verbindent](https://en.wikipedia.org/wiki/Ark_Two_Shelter) oder ein
 Trucker der seinen LKW zum mobilen Katatrophen-Bunker umfunktioniert hat
 und damit die USA bereist. Lebensmittelvorräte für mehrere Jahre oder
 auch Hippie-Kommunen die in alten Raketenbunkern sich eine Liebesoase

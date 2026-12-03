@@ -17,7 +17,7 @@ natürlich am beeindruckendsten wenn die Projektionsfläche groß genug
 ist. Durch das Pinhole bekommt man ein super scharfes Bild der sich
 draussen befindenden Stadt...wunderschön...
 
-Hier wurde das von [Stenop.es](http://stenop.es/) realisiert. Sie haben
+Hier wurde das von [Stenop.es](https://stenop.es/) realisiert. Sie haben
 ganze Zimmer abgedunktelt, die Fenster verhüllt und ein Loch in die
 Abdeckung gemacht. Dadurch fiel das Licht in die Wohnung mit einem
 umgedrehten Bild der Stadt die sich vor dem Fenster abspielt.

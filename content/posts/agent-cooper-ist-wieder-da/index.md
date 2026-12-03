@@ -9,10 +9,10 @@ date: "2013-02-25T12:15:00+01:00"
 author: marvin
 draft: false
 ---
-[![c by Michelle Levy](168462842283670351_pcOnR5R0_c.jpg)](http://www.michelle-levy.com/)
+[![c by Michelle Levy](168462842283670351_pcOnR5R0_c.jpg)](https://www.michelle-levy.com/)
 
 Michelle Levy hat eine
-[Kunstaustellung](http://www.michelle-levy.com/agentc.html), über die
+[Kunstaustellung](https://www.michelle-levy.com/agentc.html), über die
 vermeintliche Rückkehr Agent Dale Coopers, gemacht. Ich glaube es ist
 das Joch was wir tragen nach dem unendlich fordernden Cliffhanger am
 Ende der zweiten Staffel. Kaum eine andere Serie hatte diesen
@@ -22,4 +22,4 @@ Staffel... wo bist du Agent Cooper?
 
 {{< vimeo 34109390 >}}
 
-([via](http://welcometotwinpeaks.com/photos/dale-cooper-sightings/))
+([via](https://welcometotwinpeaks.com/photos/dale-cooper-sightings/))

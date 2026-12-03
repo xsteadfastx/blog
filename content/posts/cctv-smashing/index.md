@@ -17,7 +17,7 @@ draft: false
 
 Gerade heute Morgen wurde ich herzallerliebst von unserem Radiowecker
 geweckt. Deutschlandfunk berichtete von den aller neusten [Stasi-esquen
-Vorschläge](http://www.dradio.de/dlf/sendungen/interview_dlf/1991511/)
+Vorschläge](https://www.dradio.de/dlf/sendungen/interview_dlf/1991511/)
 des Innenministers Friedrich die Videoüberwachung in Deutschland voran
 zutreiben. Dazu muss man eigentlich gar nichts mehr schreiben. Alles was
 ich weiß ist: Man muss wohl keinen Bananenöffnungstest machen bevor man
@@ -34,4 +34,4 @@ trotzdem noch...
 
 {{< youtube 9GCsd2TJKjQ >}}
 
-([via](http://boingboing.net/2013/01/26/berlin-activists-create-cctv-s.html))
+([via](https://boingboing.net/2013/01/26/berlin-activists-create-cctv-s.html))

@@ -23,11 +23,11 @@ Meldung hat mich die letzte Zeit zu berührt, schockiert wie diese:
 > HIV-Infektionen sei in Griechenland sprunghaft angestiegen, schreibt
 > das Magazin unter Berufung auf Seuchenexperten und Ärzte in Athen.
 
-([via](http://www.augsburger-allgemeine.de/panorama/Verzweiflungstat-Viele-Griechen-stecken-sich-mit-HIV-an-id17712921.html))
+([via](https://www.augsburger-allgemeine.de/panorama/Verzweiflungstat-Viele-Griechen-stecken-sich-mit-HIV-an-id17712921.html))
 
 Nach einem Bericht sind die HIV-Fälle in der letzten Zeit um 1,250%
 gestiegen. Dies berichtet der
-[Guardian](http://www.guardian.co.uk/world/blog/2012/mar/15/greece-breadline-hiv-malaria).
+[Guardian](https://www.guardian.co.uk/world/blog/2012/mar/15/greece-breadline-hiv-malaria).
 Man kämpft gegen Krankheiten wie Malaria und das in der heutigen Zeit.
 Wie verzweifelt müssen Menschen sein wenn sie sich absichtlich mit HIV
 anstecken damit sie Geld vom Staat bekommen. Wenn ich dann sehe wie hier

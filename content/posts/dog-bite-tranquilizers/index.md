@@ -17,4 +17,4 @@ machen und ganz fest an den Frühling glauben.
 
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/20038562&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
 
-([via](http://www.dazeddigital.com/music/article/18430/1/dog-bite-tranquilizers?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=dog-bite-tranquilizers))
+([via](https://www.dazeddigital.com/music/article/18430/1/dog-bite-tranquilizers?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=dog-bite-tranquilizers))

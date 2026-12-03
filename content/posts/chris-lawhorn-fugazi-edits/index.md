@@ -12,7 +12,7 @@ draft: false
 ---
 ![artworks-000031981465-pwbtky-original](artworks-000031981465-pwbtky-original.jpg)
 
-[Chris Lawhorn](http://www.chrislawhorn.com/) hat, mit der Erlaubnis von
+[Chris Lawhorn](https://www.chrislawhorn.com/) hat, mit der Erlaubnis von
 Fugazi, die komplette Discography der Band auf eine Albumlänge
 gesampelt.
 

@@ -11,7 +11,7 @@ draft: false
 ![pegasvs](pegasvs.jpg)
 
 Optik und Sound sind bei diesem Video, der Band
-[PEGASVS](http://pegasvs.tumblr.com/), wirklich aller erste Sahne.
+[PEGASVS](https://pegasvs.tumblr.com/), wirklich aller erste Sahne.
 Irgendwie Krautrock aber doch sehr eingängig und dreamy.
 
 {{< vimeo 54842290 >}}

@@ -16,4 +16,4 @@ diese Platte in der richtigen Geschwindigkeit abzuspielen...viel Spaß...
 
 {{< youtube pZWgdg2jayw   >}}
 
-([via](http://www.rollingstone.com/music/news/jack-whites-third-man-creates-3rpm-record-20120328))
+([via](https://www.rollingstone.com/music/news/jack-whites-third-man-creates-3rpm-record-20120328))

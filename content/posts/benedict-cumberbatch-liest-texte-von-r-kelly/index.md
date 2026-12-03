@@ -15,4 +15,4 @@ Cumberbatch, der R. Kelly Liedtexte vorliest.
 
 {{< youtube sNPp74zh8lM >}}
 
-([via](http://boingboing.net/2013/12/05/cumberbatch-reads-r-kelly.html))
+([via](https://boingboing.net/2013/12/05/cumberbatch-reads-r-kelly.html))

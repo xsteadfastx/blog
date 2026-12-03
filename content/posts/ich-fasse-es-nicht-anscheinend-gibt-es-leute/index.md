@@ -13,4 +13,4 @@ draft: false
 Ich fasse es nicht...anscheinend gibt es Leute die nicht wussten das es
 die Titanic wirklich gab...meine Fresse...
 
-([via](http://twitpic.com/97vogu))
+([via](https://twitpic.com/97vogu))

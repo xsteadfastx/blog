@@ -14,4 +14,4 @@ draft: false
 
 Unfassbar. Sofial Coppola und Bill Murray drehen für Netflix ein Weihnachtsspecial mit dem Namen "A Very Murray Christmas". Alles was es bis jetzt gibt ist ein kleiner Teaser. Das reicht aber um mich anzufixen. Alles was aus ihrer Feder stammt kann einfach nicht schlecht werden. Ach ja, und Bill Murray... das gleiche gilt natürlich auch für ihn.
 
-([via](http://kottke.org/15/05/a-very-murray-christmas))
+([via](https://kottke.org/15/05/a-very-murray-christmas))

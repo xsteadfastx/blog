@@ -50,7 +50,7 @@ Lieblingsserie ist. Ich will gar nicht spoilern was die Geschichte
 angeht. Nur soviel: Das Ende ist nur der Anfang. Und ich bin Fan.
 
 Ich bin gespannt wie es weitergehen wird. Schließlich ist heute ein
-[Buch](http://veronicamars.wikia.com/wiki/The_Thousand_Dollar_Tan_Line)
+[Buch](https://veronicamars.wikia.com/wiki/The_Thousand_Dollar_Tan_Line)
 raus gekommen und eine eventuell kommt eine Dick-Spin-Off.
 
 Manchmal schaue ich mir nur noch mal die Pilot-Episode an. So ganz als

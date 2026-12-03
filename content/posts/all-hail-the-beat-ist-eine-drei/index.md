@@ -15,4 +15,4 @@ Nelson George. Wahnsinn in wie vielen Songs diese Drumsounds stecken.
 
 {{< vimeo 40094608   >}}
 
-([via](http://idealistpropaganda.blogspot.de/2012/05/all-hail-beat-short-history-of-roland.html))
+([via](https://idealistpropaganda.blogspot.de/2012/05/all-hail-beat-short-history-of-roland.html))

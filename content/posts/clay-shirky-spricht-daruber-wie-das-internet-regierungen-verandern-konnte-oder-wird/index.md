@@ -55,4 +55,4 @@ Und TED-Talks sind eh immer super...
 
 {{< youtube CEN4XNth61o   >}}
 
-([via](http://www.crackajack.de/2012/09/26/clay-shirky-ted-how-the-internet-will-one-day-transform-government/))
+([via](https://www.crackajack.de/2012/09/26/clay-shirky-ted-how-the-internet-will-one-day-transform-government/))

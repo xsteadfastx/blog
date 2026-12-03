@@ -39,4 +39,4 @@ einrichten. Die Räumlichkeiten sollten für Schulungen und
 Veranstaltungen genutzt werden. Daraus wird wohl erstmal nichts...und
 das alles wegen dem fehlenden Notausgang...
 
-([via](http://www.nordbayern.de/region/nuernberg/kein-treff-fur-nazis-in-nurnberg-1.2266553))
+([via](https://www.nordbayern.de/region/nuernberg/kein-treff-fur-nazis-in-nurnberg-1.2266553))

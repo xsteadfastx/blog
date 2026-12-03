@@ -19,9 +19,9 @@ einem Land was von alten Menschen geführt wird darf man keine
 Freiheitsliebe erwarten. Deswegen müssen wir sie einfordern, das
 Internet befreien. Das funktioniert im Kleinem schon garnicht mal so
 schlecht. Siehe zum Beispiel
-[Freifunk](http://de.wikipedia.org/wiki/Freies_Funknetz) in Berlin.
+[Freifunk](https://de.wikipedia.org/wiki/Freies_Funknetz) in Berlin.
 
 Über das DIY-Internet der Occupy Bewegung in New York wurde ein kleiner
 Dokumentarfilm gedreht. Es lohnt sich diesen auch anzuschauen...
 
-([via](http://www.crackajack.de/2012/04/06/free-the-network-documentary-about-diy-internet/))
+([via](https://www.crackajack.de/2012/04/06/free-the-network-documentary-about-diy-internet/))

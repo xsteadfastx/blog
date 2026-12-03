@@ -78,9 +78,9 @@ Esoterik ist so stark wie noch nie. Und das macht mich sehr traurig.
 
 Mehr Infos hier:
 
--   [Esowatch](http://www.esowatch.com/ge/index.php?title=Power_Balance)
+-   [Esowatch](https://www.esowatch.com/ge/index.php?title=Power_Balance)
 -   [Ratioblog](http://www.ratioblog.de/entry/biathleten-vertrauen-auf-neue-arten-von-hokuspokus)
 -   [Sueddeutsche](http://www.sueddeutsche.de/wissen/power-balance-baender-wie-man-ein-billiges-armband-teuer-verkauft-1.1053007)
--   [Wikipedia](http://en.wikipedia.org/wiki/Power_balance)
+-   [Wikipedia](https://en.wikipedia.org/wiki/Power_balance)
 -   und endlich das passende Produkt für mich: [das Placebo
-    Band](http://skepticbros.com/store/)
+    Band](https://skepticbros.com/store/)

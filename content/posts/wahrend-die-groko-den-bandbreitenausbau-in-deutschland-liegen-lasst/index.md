@@ -24,6 +24,6 @@ nicht ganz Star Trek aber auf jeden Fall mehr als \#schlandnet,
 \#drosselkom und keine Bandbreiten auf Dörfern.
 
 Mehr gibt es
-[hier](http://www.theatlantic.com/technology/archive/2013/12/norway-decided-to-digitize-all-the-norwegian-books/282008/).
+[hier](https://www.theatlantic.com/technology/archive/2013/12/norway-decided-to-digitize-all-the-norwegian-books/282008/).
 
-([via](http://www.crackajack.de/2013/12/12/norway-digitizes-norwegian-books-all-of-them))
+([via](https://www.crackajack.de/2013/12/12/norway-digitizes-norwegian-books-all-of-them))

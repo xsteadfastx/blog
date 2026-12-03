@@ -18,4 +18,4 @@ mich war die Zeitung mit die einzige lesbare Zeitung in Deutschland. Ich
 glaube das sollte ich nochmal überdenken...
 
 ![533971731](533971731.png)
-([via](http://twitpic.com/8twv83))
+([via](https://twitpic.com/8twv83))

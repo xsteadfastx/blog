@@ -12,7 +12,7 @@ draft: false
 
 [![https://www.reddit.com/r/tvgifs/comments/13uw0l/hey_dad_think_fast_modern_family/](https://media1.giphy.com/media/YuNzqtXUcwbV6/giphy.gif)](https://giphy.com/gifs/modern-family-YuNzqtXUcwbV6)
 
-Ich bin eigentlich ziemlich glücklich mit meinem Umstieg von Wordpress auf [Pelican](http://blog.getpelican.com/). Dieses Static-Site-Ding macht in meinen Augen wirklich Sinn. Vor allem passt es sich gut in diesen GIT-Workflow ein. Alles in Markdown und keine DB im Nacken plus Backups die durch GIT ganz wunderbar sind. Meine Entscheidung für Pelican fiel durch die Programmiersprache Python. Ich dachte es ist schön wenn man fähig ist ein wenig zu verstehen was dort passiert und es eventuell die Möglichkeit gibt auch etwas dem Projekt zurück zu geben. Dies habe ich nun mit ein paar Erweiterungen für das [liquid_tags](https://github.com/getpelican/pelican-plugins/tree/master/liquid_tags) Plugin getan. Ich habe gemerkt das ich oft viele Sachen einbinde und dies frisst Zeit sich erstmal die Embeded-Codes rauszusuchen oder selber zu basteln. Dies soll für einige Dienste nun durch diese Erweiterungen verbessert werden.
+Ich bin eigentlich ziemlich glücklich mit meinem Umstieg von Wordpress auf [Pelican](https://blog.getpelican.com/). Dieses Static-Site-Ding macht in meinen Augen wirklich Sinn. Vor allem passt es sich gut in diesen GIT-Workflow ein. Alles in Markdown und keine DB im Nacken plus Backups die durch GIT ganz wunderbar sind. Meine Entscheidung für Pelican fiel durch die Programmiersprache Python. Ich dachte es ist schön wenn man fähig ist ein wenig zu verstehen was dort passiert und es eventuell die Möglichkeit gibt auch etwas dem Projekt zurück zu geben. Dies habe ich nun mit ein paar Erweiterungen für das [liquid_tags](https://github.com/getpelican/pelican-plugins/tree/master/liquid_tags) Plugin getan. Ich habe gemerkt das ich oft viele Sachen einbinde und dies frisst Zeit sich erstmal die Embeded-Codes rauszusuchen oder selber zu basteln. Dies soll für einige Dienste nun durch diese Erweiterungen verbessert werden.
 
 ## flickr
 Hier war das Problem anhand der ID an alle Informationen zu kommen um das HTML-Tag zu bauen. Ich habe mich dazu Entschieden einfach die Flickr-API zu nutzen. Dies ist natürlich nicht der optimalste Weg, es funktioniert aber. Um die API zu nutzen braucht man erstmal einen [Key von Flickr](ttps://www.flickr.com/services/apps/create/apply). Den packt man in die Pelican-Config unter der Variable `FLICKR_API_KEY` und schon kann man aus
@@ -37,7 +37,7 @@ dies hier:
 Den Code gibt es [hier](https://github.com/getpelican/pelican-plugins/blob/master/liquid_tags/soundcloud.py).
 
 ## giphy
-Manche Sachen sagt man besser mit einem GIF. Ja, es macht jedes zweite Blog. Egal... es ist wunderbar. Noch einfacher wenn man mit einem einfachen Tag [Giphy](http://giphy.com)-Animationen einbinden kann. Dank der API (wiederum braucht man einen [Key](https://github.com/giphy/GiphyAPI)) ging das auch ziemlich einfach. Key in die Config (`GIPHY_API_KEY`) und es kann los gehen.
+Manche Sachen sagt man besser mit einem GIF. Ja, es macht jedes zweite Blog. Egal... es ist wunderbar. Noch einfacher wenn man mit einem einfachen Tag [Giphy](https://giphy.com)-Animationen einbinden kann. Dank der API (wiederum braucht man einen [Key](https://github.com/giphy/GiphyAPI)) ging das auch ziemlich einfach. Key in die Config (`GIPHY_API_KEY`) und es kann los gehen.
 
 	\{\% giphy y6Nhc2E1ch2ww \%\}
 

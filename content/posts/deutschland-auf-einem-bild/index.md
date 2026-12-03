@@ -18,4 +18,4 @@ Erst vor ein paar Tagen hatte ich eine späte Diskussion über die Bedeutung von
 
 Ich meinte darauf nur das man sich dann in Deutschland deswegen keine Sorgen machen müsse. Kunst und Kultur spielen da nicht so die tragende Rolle im gesellschaftlichen Verständnis der Deutschen. Als ich dann [las](http://www.monopol-magazin.de/beamte-verpassen-erwin-wurm-kunstwerk-ein-kn%C3%B6llchen) das ein Kunstwerk von Erwin Wurm ein Knöllchen für Falschparken erhielt, fühlte ich mich dadurch bestätigt. Germans m(
 
-([via](http://www.thisiscolossal.com/2015/06/erwin-wurm-ticket/))
+([via](https://www.thisiscolossal.com/2015/06/erwin-wurm-ticket/))

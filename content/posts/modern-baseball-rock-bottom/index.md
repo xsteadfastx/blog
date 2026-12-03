@@ -18,4 +18,4 @@ So isses.
 
 {{< youtube 8vzaVDAMFjs >}}
 
-([via](http://pitchfork.com/news/61296-modern-baseball-escape-high-school-cliches-in-rock-bottom-video/))
+([via](https://pitchfork.com/news/61296-modern-baseball-escape-high-school-cliches-in-rock-bottom-video/))
