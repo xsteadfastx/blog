@@ -87,6 +87,9 @@
           test -s ${site}/feed/index.html
           test -s ${site}/fonts/IBMPlexMono-Medium.woff2
           test -n "$(find ${site} -name index.html -print -quit)"
+          # third-party frames must not be requested before a click
+          ! grep -rqE '<iframe[^>]* src="https?://' --include=*.html ${site}
+          grep -rq 'data-src="https' --include=*.html ${site}
           touch $out
         '';
 

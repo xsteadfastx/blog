@@ -14,5 +14,7 @@
 {{ end }}
 <section class="p-summary">{{ .Summary | plainify }}</section>
 <section class="e-content">
-{{ .Content}}
+{{/* External frames keep their URL in data-src: nothing is requested from the
+     provider until the reader clicks (see static/js/embed-consent.js). */}}
+{{ .Content | replaceRE `(?s)(<iframe[^>]*?)\ssrc="((?:https?:)?//[^"]+)"` `${1} data-src="${2}" src="about:blank"` | safeHTML }}
 </section>
