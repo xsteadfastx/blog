@@ -109,13 +109,21 @@ article h1 {
   text-align: left;
 }
 
-main article,
-main section {
+main > article,
+main > section {
   padding: 1.0rem 1.0rem;
 }
 
+main > article:first-of-type {
+  padding-top: 6rem;
+}
+
+main > article.single-page {
+  padding-bottom: 6rem;
+}
+
 main article .e-content {
-  padding-left: 0px;
+  padding: 0;
 }
 
 header {
@@ -124,7 +132,8 @@ header {
   border-bottom-color: #000000;
   border-bottom-style: solid;
   border-bottom-width: 10px;
-  padding-bottom: 20px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 
 footer {
