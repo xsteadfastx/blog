@@ -27,6 +27,13 @@ mkdir -p "$out"
 FF=(ffmpeg)
 FP=(ffprobe)
 
+# age-restricted videos need the browser's session. Opt in, because it reads
+# your cookie store: EMBED_POSTER_COOKIES=chromium nix run .#embed-posters -- …
+YT=(yt-dlp --no-warnings --no-playlist)
+if [ -n "${EMBED_POSTER_COOKIES:-}" ]; then
+	YT+=(--cookies-from-browser "$EMBED_POSTER_COOKIES")
+fi
+
 # embed src -> the page yt-dlp understands, for the providers we know
 page_url() {
 	case "$1" in
@@ -50,7 +57,7 @@ frames() { "${FP[@]}" -v error -count_frames -select_streams v \
 download() { # url start seconds -> the segment file, if it has a video stream
 	local url="$1" start="$2" tmp="$3" seg
 	rm -f "$tmp"/seg.*
-	timeout 180 yt-dlp --no-warnings --no-playlist \
+	timeout 180 "${YT[@]}" \
 		-f 'bv*[height<=480]/b[height<=480]/worst' \
 		--download-sections "*$start-$((start + 2))" \
 		-o "$tmp/seg.%(ext)s" "$url" >/dev/null 2>&1 || return 1
@@ -71,7 +78,7 @@ poster() {
 	tmp=$(mktemp -d) || return
 	trap 'rm -rf "$tmp"' RETURN
 
-	dur=$(timeout 60 yt-dlp --no-warnings --no-playlist --print duration "$url" 2>/dev/null)
+	dur=$(timeout 60 "${YT[@]}" --print duration "$url" 2>/dev/null)
 
 	# The sample point decides whether this works at all: many videos hold a
 	# still card for a while, and a loop of one frame is a still where movement
@@ -107,7 +114,7 @@ poster() {
 	done
 
 	# audio, or a video yt-dlp would not hand out: its artwork as a still
-	if timeout 180 yt-dlp --no-warnings --no-playlist --skip-download \
+	if timeout 180 "${YT[@]}" --skip-download \
 		--write-thumbnail --convert-thumbnails jpg \
 		-o "$tmp/art.%(ext)s" "$url" >/dev/null 2>&1 && [ -s "$tmp/art.jpg" ]; then
 		"${FF[@]}" -v error -y -i "$tmp/art.jpg" \
