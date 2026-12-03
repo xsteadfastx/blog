@@ -26,8 +26,8 @@
 
 @font-face {
   font-family: 'IBM Plex Mono';
-  src: url('/fonts/IBMPlexMono-SemiBoldItalic.woff2') format('woff2');
-  font-weight: 600;
+  src: url('/fonts/IBMPlexMono-ThinItalic.woff2') format('woff2');
+  font-weight: 100;
   font-style: italic;
   font-display: swap;
 }
@@ -83,14 +83,14 @@ a:hover {
 
 h1#logo,
 h1#logo a:link {
-  font-size: 5rem;
-  text-shadow: 4px 4px #848484;
+  font-size: 6.5rem;
+  text-shadow: 2px 2px #848484;
 }
 
 @media (min-width: 80.0rem) {
   h1#logo,
   h1#logo a:link {
-    font-size: 7rem;
+    font-size: 9rem;
   }
 }
 
@@ -172,13 +172,6 @@ iframe {
   padding-bottom: 5px;
 }
 
-header .upsidedown {
-  transform: rotate(-180deg);
-  -webkit-transform: rotate(-180deg);
-  -moz-transform: rotate(-180deg);
-  display: inline-block;
-}
-
 body .meta {
   display: none;
 }
@@ -239,10 +232,10 @@ article.h-entry h1.p-name {
   font-style: italic;
 }
 
-/* the logo is the quiet one of the two — SemiBold italic */
+/* the logo is the quiet one of the two — thin italic, lowercase */
 h1#logo,
 h1#logo a:link {
-  font-weight: 600;
+  font-weight: 100;
 }
 
 article.h-entry h1.p-name {

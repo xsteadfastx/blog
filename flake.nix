@@ -82,7 +82,7 @@
         # a broken build can silently produce empty output; assert the shape
         smoke = pkgs.runCommand "site-smoke-test" { } ''
           test -s ${site}/index.html
-          grep -q 'XSTE' ${site}/index.html
+          grep -q 'xsteadfastx' ${site}/index.html
           test -s ${site}/index.json
           test -s ${site}/feed/index.html
           test -s ${site}/fonts/IBMPlexMono-Medium.woff2
