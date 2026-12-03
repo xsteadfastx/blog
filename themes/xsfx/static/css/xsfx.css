@@ -34,6 +34,14 @@
 
 @font-face {
   font-family: 'IBM Plex Mono';
+  src: url('/fonts/IBMPlexMono-LightItalic.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
   src: url('/fonts/IBMPlexMono-BoldItalic.woff2') format('woff2');
   font-weight: bold;
   font-style: italic;
@@ -83,15 +91,24 @@ a:hover {
 
 h1#logo,
 h1#logo a:link {
-  font-size: 6.5rem;
-  text-shadow: 2px 2px #848484;
+  /* one family for the whole site: Plex Light italic in caps. The caps carry
+     the height that lowercase lacked, so the lightest face still holds at this
+     size. Fluid, because ten caps are ~6em wide: 11vw keeps the word inside a
+     375px phone, the 8.5rem cap keeps it inside the content column. */
+  font-family: "IBM Plex Mono", monospace;
+  font-size: clamp(3rem, 11vw, 8.5rem);
+  font-weight: 100;
+  font-style: italic;
+  /* tighter than the body — the wordmark should read as one block */
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  /* 1.6 line box so nothing pokes out of the white plate */
+  line-height: 1.6;
+  text-shadow: 3px 3px #848484;
 }
 
-@media (min-width: 80.0rem) {
-  h1#logo,
-  h1#logo a:link {
-    font-size: 9rem;
-  }
+h1#logo {
+  margin: 0;
 }
 
 h1#logo a:link,
@@ -114,14 +131,20 @@ main > section {
   padding: 1.0rem 1.0rem;
 }
 
+/* air under the header band — the first entry on a list and the only entry on
+   a post page. The rest of a list keeps the small gap between entries,
+   otherwise every post gets a 120px hole around it. */
 main > article:first-of-type {
   padding-top: 6rem;
 }
 
+/* a post page also wants that air above the footer band */
 main > article.single-page {
   padding-bottom: 6rem;
 }
 
+/* sscaffold pads every <section> with 7.5rem; the content section inside an
+   article must not have any of that */
 main article .e-content {
   padding: 0;
 }
@@ -132,6 +155,8 @@ header {
   border-bottom-color: #000000;
   border-bottom-style: solid;
   border-bottom-width: 10px;
+  /* equal breathing room above and below the plate; the h1 margin that used
+     to provide the top half is gone (see h1#logo) */
   padding-top: 2rem;
   padding-bottom: 2rem;
 }
@@ -229,26 +254,18 @@ h5,
 h6 {
   font-weight: 700;
   letter-spacing: -0.03em;
-  line-height: 1.05;
+  line-height: 1.2;
 }
 
-/* statement type: the logo and article titles go heavy italic */
-h1#logo,
-h1#logo a:link,
-article.h-entry h1.p-name {
-  font-family: "IBM Plex Mono", monospace;
-  font-weight: 700;
-  font-style: italic;
-}
-
-/* the logo is the quiet one of the two — thin italic, lowercase */
-h1#logo,
-h1#logo a:link {
-  font-weight: 100;
-}
-
+/* article titles: Light italic, the quiet counterpart to the caps wordmark
+   (the wordmark itself is set in its own block at the top of this file) */
 article.h-entry h1.p-name {
   margin-top: 1rem;
-  font-size: 3.2rem;
+  font-size: 5rem;
+  font-weight: 300;
+  font-style: italic;
   letter-spacing: -0.05em;
+  /* 3px, weil der Light-Strich ~1.5px breit ist — der Versatz muss breiter
+     sein als der Strich, sonst verschwindet der Schatten dahinter */
+  text-shadow: 3px 3px #848484;
 }
