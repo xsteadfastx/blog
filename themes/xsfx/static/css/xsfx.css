@@ -40,14 +40,6 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('/fonts/IBMPlexMono-BoldItalic.woff2') format('woff2');
-  font-weight: bold;
-  font-style: italic;
-  font-display: swap;
-}
-
 body {
   background-color: #ffffff;
   color: #000000;
