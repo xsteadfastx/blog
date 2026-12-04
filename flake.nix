@@ -129,7 +129,9 @@
             gawk
             findutils
           ];
-          text = builtins.readFile ./scripts/notebooks;
+          text = builtins.replaceStrings [ "@plot@" ] [ "${./scripts/notebook_plots.py}" ] (
+            builtins.readFile ./scripts/notebooks
+          );
         };
 
         preCommitGen = pre-commit.lib.generate {
