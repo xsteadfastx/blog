@@ -168,6 +168,19 @@
               (builtins.readFile ./scripts/notebooks);
         };
 
+        # what you run after writing a post: render its notebook, pull a poster for
+        # its embeds. Authoring only — network and a kernel live on your machine.
+        post = pkgs.writeShellApplication {
+          name = "post";
+          runtimeInputs = with pkgs; [
+            embed-posters
+            notebooks
+            coreutils
+            gnugrep
+          ];
+          text = builtins.readFile ./scripts/post;
+        };
+
         preCommitGen = pre-commit.lib.generate {
           inherit pkgs system;
           src = ./.;
@@ -194,7 +207,7 @@
       {
         packages = {
           default = site;
-          inherit embed-posters notebooks;
+          inherit embed-posters notebooks post;
         };
         checks = {
           default = site;

@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+# The step after writing a post: render its notebook if it has one, pull a poster
+# for its embeds if it has any. Both are authoring work — the one needs the network
+# and a browser session, the other needs the packages your notebook imports — so
+# neither may happen in a build or in a commit hook.
+#
+#   nix run .#post -- content/posts/foo
+#   nix run .#post -- --execute content/posts/foo   (run the notebook first)
+#
+# Running it twice is harmless: an existing poster is left alone, an unchanged
+# notebook renders the same markdown.
+set -uo pipefail
+
+EXECUTE=()
+if [ "${1:-}" = "--execute" ]; then
+	EXECUTE=(--execute)
+	shift
+fi
+
+if [ ! -d content ]; then
+	echo "run from the repository root: nix run .#post -- content/posts/foo" >&2
+	exit 1
+fi
+
+if [ "$#" -eq 0 ]; then
+	echo "which post? nix run .#post -- content/posts/foo" >&2
+	exit 1
+fi
+
+status=0
+for dir in "$@"; do
+	dir="${dir%/}"
+	if [ ! -d "$dir" ]; then
+		echo "kein Verzeichnis: $dir" >&2
+		status=1
+		continue
+	fi
+
+	if [ -f "$dir/index.ipynb" ]; then
+		notebooks "${EXECUTE[@]}" "$dir" || status=1
+	else
+		echo "kein Notebook in $dir"
+	fi
+
+	if [ -f "$dir/index.md" ]; then
+		embed-posters "$dir/index.md" || status=1
+	else
+		echo "kein index.md in $dir" >&2
+		status=1
+	fi
+done
+
+exit "$status"
