@@ -36,6 +36,13 @@ page_url() {
 	esac
 }
 
+luma() { # mean brightness of the first frame, 0-255
+	# metadata=print logs at info level, so this one cannot be quiet
+	"${FF[@]}" -v info -nostats -i "$1" -frames:v 1 \
+		-vf 'signalstats,metadata=print:key=lavfi.signalstats.YAVG' -f null - 2>&1 |
+		grep -o 'YAVG=[0-9.]*' | head -1 | cut -d= -f2
+}
+
 frames() { "${FP[@]}" -v error -count_frames -select_streams v \
 	-show_entries stream=nb_read_frames -of csv=p=0 "$1" 2>/dev/null | head -1; }
 
@@ -73,17 +80,24 @@ poster() {
 		if seg=$(download "$url" "$start" "$tmp"); then
 			# yt-dlp hands back more than the two seconds asked for, so cap the
 			# loop at 20 frames: a plate is a hint, not a film
-			# a fifth of the width, back up with nearest, six gray levels, and
-			# a lift before the quantising so a dark scene does not turn into a
-			# black rectangle. Block edges survive a lossy encode, halftone
-			# noise does not — 29 KB this way against 373 KB dithered
+			# every poster is pulled to roughly the same mean brightness first:
+			# a nightly VHS rip and a studio clip should not give a black plate
+			# and a white one. Then a fifth of the width, back up with nearest,
+			# six gray levels. Block edges survive a lossy encode, halftone noise
+			# does not — 35 KB this way against 373 KB dithered
+			y0=$(luma "$seg")
+			adj=$(awk -v y="${y0:-120}" 'BEGIN { d = (120 - y) / 255; if (d < -0.3) d = -0.3; if (d > 0.5) d = 0.5; printf "%.3f", d }')
 			"${FF[@]}" -v error -y -i "$seg" -frames:v 20 \
-				-vf 'fps=10,scale=96:-2:flags=area,scale=480:-2:flags=neighbor,format=gray,eq=brightness=0.06:contrast=1.2,lutyuv=y=floor(val/43)*43' \
+				-vf "fps=10,scale=96:-2:flags=area,scale=480:-2:flags=neighbor,format=gray,eq=brightness=$adj:contrast=1.1,lutyuv=y=floor(val/43)*43" \
 				-loop 0 -q:v 60 "$webp"
 			n=$(frames "$webp")
-			# more than one frame (it moves) and more than 3 KB (something is
-			# on it: a white or black shot would show an empty plate)
-			if [ "${n:-0}" -gt 1 ] && [ "$(stat -c%s "$webp" 2>/dev/null || echo 0)" -gt 3000 ]; then
+			# it has to move (more than one frame), carry detail (more than
+			# 3 KB) and be neither a black nor a blown-out shot — a plate that
+			# only shows black is worse than the plain halftone
+			y=$(luma "$webp")
+			if [ "${n:-0}" -gt 1 ] &&
+				[ "$(stat -c%s "$webp" 2>/dev/null || echo 0)" -gt 3000 ] &&
+				[ -n "$y" ] && awk -v y="$y" 'BEGIN { exit !(y > 20 && y < 215) }'; then
 				echo "video: $id ($start s von ${dur:-?} s, $n Bilder)"
 				return
 			fi
