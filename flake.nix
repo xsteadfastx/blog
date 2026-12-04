@@ -80,10 +80,14 @@
         };
 
         # a broken build can silently produce empty output; assert the shape
-        smoke = pkgs.runCommand "site-smoke-test" { } ''
+        smoke = pkgs.runCommand "site-smoke-test" { nativeBuildInputs = [ pkgs.jq ]; } ''
           test -s ${site}/index.html
           grep -q 'xsteadfastx' ${site}/index.html
           test -s ${site}/index.json
+          # the search index is built from one range over all pages; a stale or
+          # doubly rendered file would let the search page show every hit twice
+          # and nobody would notice until a reader complained
+          test "$(jq 'length - ([.[].permalink] | unique | length)' ${site}/index.json)" -eq 0
           test -s ${site}/feed/index.html
           test -s ${site}/fonts/IBMPlexMono-Medium.woff2
           test -n "$(find ${site} -name index.html -print -quit)"
@@ -118,20 +122,50 @@
 
         # Renders content/posts/*/index.ipynb to index.md. Runs when you write a
         # notebook, never in the build: nbconvert brings Jupyter along.
+        notebookPython = pkgs.python3.withPackages (ps: [
+          ps.nbconvert
+          ps.ipykernel
+        ]);
+
+        notebookKernel = pkgs.runCommand "notebook-kernel" { } ''
+          mkdir -p $out/kernels/python3
+          cat >$out/kernels/python3/kernel.json <<'JSON'
+          {
+            "argv": [ "python3", "-m", "ipykernel_launcher", "-f", "{connection_file}" ],
+            "display_name": "Python 3 (site)",
+            "language": "python"
+          }
+          JSON
+        '';
+
         notebooks = pkgs.writeShellApplication {
           name = "notebooks";
           runtimeInputs = with pkgs; [
-            python3Packages.nbconvert
-            python3
+            # nbconvert and the kernel in one interpreter: jupyter_client starts the
+            # kernel with the interpreter that runs nbconvert, so both have to be the
+            # same python or the kernel dies on `No module named ipykernel_launcher`.
+            # It carries the standard library and nothing else — a notebook that
+            # imports more has to be executed in a shell that has it (see the header
+            # of scripts/notebooks); guessing dependencies in Nix would be the
+            # opposite of reproducible.
+            notebookPython
+            # a kernelspec of our own: the one ipykernel ships calls `python`, which
+            # resolves to a bare interpreter that cannot import it
+            notebookKernel
             coreutils
             gnugrep
             gnused
             gawk
             findutils
           ];
-          text = builtins.replaceStrings [ "@plot@" ] [ "${./scripts/notebook_plots.py}" ] (
-            builtins.readFile ./scripts/notebooks
-          );
+          text =
+            builtins.replaceStrings
+              [ "@plot@" "@kernels@" ]
+              [
+                "${./scripts/notebook_plots.py}"
+                "${notebookKernel}"
+              ]
+              (builtins.readFile ./scripts/notebooks);
         };
 
         preCommitGen = pre-commit.lib.generate {

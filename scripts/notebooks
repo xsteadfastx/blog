@@ -4,8 +4,20 @@
 # everyone else with Jupyter on Hugo does — nbconvert --to markdown — only wired
 # so that the front matter of the existing page survives.
 #
-#   nix run .#notebooks            all notebooks
-#   nix run .#notebooks -- content/posts/nasa-data-api
+#   nix run .#notebooks                          all notebooks
+#   nix run .#notebooks -- content/posts/foo    one
+#   nix run .#notebooks -- --execute content/posts/foo
+#                                               run it first, then convert. The
+#                                               kernel has the standard library
+#                                               only; for pandas and friends run the
+#                                               command inside a shell that has them:
+#                                                 nix shell nixpkgs#python3Packages.ipykernel \
+#                                                       nixpkgs#python3Packages.pandas \
+#                                                   -c nix run .#notebooks -- --execute <post>
+#
+# Nothing is executed during a build: a build has no network, and the APIs these
+# notebooks once talked to are mostly gone. --execute is an authoring step, and the
+# outputs it writes into the notebook are what makes the page reproducible later.
 #
 # A notebook that fails to convert is reported and skipped: a broken notebook must
 # not take the site down.
@@ -13,6 +25,17 @@ set -uo pipefail
 
 # the chart builder, placed by the flake (the wrapper has no repo around it)
 PLOT="${PLOT:-@plot@}"
+
+# the wrapper's python has a kernel spec, but jupyter only finds it via this path.
+# It carries the standard library and nothing else: a notebook that imports pandas
+# or matplotlib needs you to run it in a shell that has them, then convert.
+export JUPYTER_PATH="@kernels@:${JUPYTER_PATH:-}"
+
+EXECUTE=0
+if [ "${1:-}" = "--execute" ]; then
+	EXECUTE=1
+	shift
+fi
 
 if [ ! -d content ]; then
 	echo "run from the repository root: nix run .#notebooks" >&2
@@ -24,9 +47,23 @@ convert() { # a post directory holding index.ipynb
 	[ -f "$dir/index.ipynb" ] || return 0
 	tmp=$(mktemp -d) || return 1
 
-	# jupyter-nbconvert, not `jupyter nbconvert`: the package ships the direct
+	# --execute runs the notebook here, on your machine: it needs the kernel, the
+	# packages and whatever network the notebook talks to, none of which a build
+	# sandbox has. The outputs land in the file, so everything after this is offline
+	# again — and the page stays reproducible even when the API behind it is gone.
+	if [ "$EXECUTE" -eq 1 ]; then
+		if ! timeout 900 python3 -m nbconvert --to notebook --execute --inplace \
+			--ExecutePreprocessor.timeout=600 "$dir/index.ipynb"; then
+			echo "Ausführung fehlgeschlagen: $dir (Kernel oder Pakete fehlen?)" >&2
+			rm -rf "$tmp"
+			return 1
+		fi
+		echo "ausgeführt: $dir"
+	fi
+
+	# python3 -m nbconvert, not `jupyter nbconvert`: the package ships the direct
 	# entry point, the dispatcher would need python3Packages.jupyter_core too
-	if ! jupyter-nbconvert --to markdown --output index --output-dir "$tmp" \
+	if ! python3 -m nbconvert --to markdown --output index --output-dir "$tmp" \
 		"$dir/index.ipynb" >/dev/null 2>&1; then
 		echo "nbconvert fehlgeschlagen: $dir" >&2
 		rm -rf "$tmp"
