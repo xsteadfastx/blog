@@ -242,15 +242,33 @@ body main div h1 {
 }
 
 /* statement type: heavy, tight mono headings */
+/* headings in the same voice as the post title: Light italic. Bold was the only
+   heavy weight on the page and read as a different typeface next to the thin
+   wordmark. */
 h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: -0.02em;
   line-height: 1.2;
+}
+
+h2 {
+  font-size: 2.5rem;
+}
+
+h3 {
+  font-size: 1.9rem;
+}
+
+h4,
+h5,
+h6 {
+  font-size: 1.5rem;
 }
 
 /* a long command line in an old post must scroll inside its own box, not push
