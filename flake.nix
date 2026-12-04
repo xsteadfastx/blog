@@ -181,6 +181,17 @@
           text = builtins.readFile ./scripts/post;
         };
 
+        # hugo new in the layout this site needs, then the post step
+        new = pkgs.writeShellApplication {
+          name = "new";
+          runtimeInputs = with pkgs; [
+            hugo
+            post
+            coreutils
+          ];
+          text = builtins.replaceStrings [ "@config@" ] [ "${siteConfig}" ] (builtins.readFile ./scripts/new);
+        };
+
         preCommitGen = pre-commit.lib.generate {
           inherit pkgs system;
           src = ./.;
@@ -207,7 +218,12 @@
       {
         packages = {
           default = site;
-          inherit embed-posters notebooks post;
+          inherit
+            embed-posters
+            notebooks
+            post
+            new
+            ;
         };
         checks = {
           default = site;
