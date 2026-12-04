@@ -14,7 +14,6 @@ Es ist mal wieder soweit: Sein ganzes Backup-Gedöns überdenken und versuchen e
 
 Den Shell des Backupusers auf `git-shell` setzen.
 
-
 ```bash
 %%bash
 sudo chsh -s $(which git-shell) backupuser
@@ -22,14 +21,12 @@ sudo chsh -s $(which git-shell) backupuser
 
 Man legt das Verzeichnis `git-shell-commands` in das Homeverzeichnis des Backup-Users.
 
-
 ```bash
 %%bash 
 mkdir /home/backupuser/git-shell-commands
 ```
 
 Nun kann man Symlinks in dieses Verzeichnis legen mit den Kommandos die der Backup-User über SSH ausführen darf.
-
 
 ```bash
 %%bash

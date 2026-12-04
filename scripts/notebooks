@@ -38,22 +38,32 @@ convert() { # a post directory holding index.ipynb
 		return 1
 	fi
 
-	# a notebook output that needs JavaScript cannot work here: Bokeh embeds its
-	# whole runtime and then finds nothing to draw. The site ships no third-party
-	# script, so those blocks go — 1.2 MB in the Bokeh post alone.
-	stripped=$(grep -c '<script' "$tmp/index.md" || true)
-	if [ "${stripped:-0}" -gt 0 ]; then
-		python3 - "$tmp/index.md" <<'PY_STOP'
+	# A notebook output that needs JavaScript cannot work here: Bokeh embeds its
+	# whole runtime, draws nothing, and leaves an empty <div class="plotdiv"> that
+	# would show up as literal markup in the page. The site ships no third-party
+	# script, so those blocks go — 1.2 MB in the Bokeh post alone — and the gap gets
+	# a line that says why.
+	if python3 - "$tmp/index.md" <<'PY_STOP'
 import re
 import sys
 
 path = sys.argv[1]
 source = open(path, encoding="utf-8").read()
-open(path, "w", encoding="utf-8").write(
-    re.sub(r"<script\b.*?</script>", "", source, flags=re.S)
-)
+scripts = len(re.findall(r"<script\b", source))
+source = re.sub(r"<script\b.*?</script>", "", source, flags=re.S)
+source = re.sub(r'<div class="(?:plotdiv|bk-[^"]*)"[^>]*>\s*</div>', "", source)
+source = re.sub(r"^BokehJS successfully loaded\.\s*$", "", source, flags=re.M)
+source = re.sub(r"\n{3,}", "\n\n", source).rstrip() + "\n"
+if scripts:
+    source += (
+        "\n> Die Diagramme dieses Posts entstanden in einem laufenden Bokeh-Notebook.\n"
+        "> Ohne den Kernel von damals lassen sie sich hier nicht zeichnen.\n"
+    )
+open(path, "w", encoding="utf-8").write(source)
+sys.exit(0 if scripts else 1)
 PY_STOP
-		echo "  $stripped Script-Blöcke entfernt (Bokeh o. ä. zeichnet hier nicht)"
+	then
+		echo "  Skript-Ausgaben entfernt (Bokeh o. ä. zeichnet hier nicht)"
 	fi
 
 	{

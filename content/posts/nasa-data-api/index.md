@@ -13,25 +13,19 @@ Die NASA hat eine neue [Daten-API](https://data.nasa.gov/developer/) veröffentl
 
 Das [requests](http://docs.python-requests.org/en/latest/)-Modul kann man nicht genug loben. Es kann auch gleich das JSON parsen.
 
-
 ```
 import requests
 ```
 
 Hier bekommen wir die Daten für das Bild an meinem Hochzeitstag:
 
-
 ```
 r = requests.get('https://api.data.gov/nasa/planetary/apod?date=2011-09-10&api_key=DEMO_KEY')
 ```
 
-
 ```
 r.json()
 ```
-
-
-
 
     {u'concept_tags': False,
      u'date': u'2011-09-10',
@@ -39,24 +33,16 @@ r.json()
      u'title': u"Rollback from GRAIL's Rocket",
      u'url': u'http://apod.nasa.gov/apod/image/1109/Delta2_GRAIL_MST_rollback900.jpg'}
 
-
-
 Neben der Beschreibung bekommen wir auch die URL für das Bild. Mal anzeigen lassen:
-
 
 ```
 from IPython.display import Image
 Image(r.json()['url'])
 ```
 
-
-
-
     
 ![jpeg](index_files/index_7_0.jpg)
     
-
-
 
 Und siehe da... läuft! Ach ich bin wirklich mal gespannt was da noch so kommt.
 

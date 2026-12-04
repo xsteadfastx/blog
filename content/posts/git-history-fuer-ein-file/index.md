@@ -13,7 +13,6 @@ Ich setze auf allen Servern die ich administriere [etckeeper](https://github.com
 
 Hier als Beispiel mal mit meiner `pelicanconf.py`:
 
-
 ```
 !git log -p ../../pelicanconf.py
 ```
@@ -339,4 +338,3 @@ Hier als Beispiel mal mit meiner `pelicanconf.py`:
     [32m+[m
     [32m+[m[32mARTICLE_URL = 'posts/{date:%Y}/{date:%m}/{slug}/'[m
     [32m+[m[32mARTICLE_SAVE_AS = 'posts/{date:%Y}/{date:%m}/{slug}/index.html'[m
-
