@@ -42,6 +42,21 @@ document.querySelectorAll("iframe[data-src]").forEach(function (frame) {
     plate.style.fontSize = Math.round(Math.min(38, Math.max(10, size))) + "px";
   }
 
+  // a poster made by scripts/embed-posters turns the plate into a preview; when
+  // there is no file the request fails quietly and the halftone stays
+  var match = src.match(/\/(?:embed|video|tracks|details)\/([A-Za-z0-9_-]+)/);
+  if (match) {
+    var preview = new Image();
+    preview.className = "embed-plate__poster";
+    preview.alt = "";
+    preview.onload = function () {
+      // an <img>, so the loop actually runs — a background-image does not
+      plate.classList.add("embed-plate--poster");
+      plate.prepend(preview);
+    };
+    preview.src = "/posters/" + match[1] + ".webp";
+  }
+
   plate.addEventListener("click", function () {
     frame.title = frame.title || label;
     frame.src = src;

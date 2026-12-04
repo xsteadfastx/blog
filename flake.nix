@@ -90,8 +90,31 @@
           # third-party frames must not be requested before a click
           ! grep -rqE '<iframe[^>]* src="https?://' --include=*.html ${site}
           grep -rq 'data-src="https' --include=*.html ${site}
+          # every poster that exists must reach the site: nix only builds
+          # tracked files, and a missing poster falls back to the plain plate
+          # without an error, so nothing else would notice
+          test "$(find ${site}/posters -name '*.webp' | wc -l)" -eq \
+            "$(find ${./static/posters} -name '*.webp' | wc -l)" 2>/dev/null ||
+            test ! -d ${./static/posters}
           touch $out
         '';
+
+        # Building a poster needs the network, so it can never be part of the
+        # site build. Wrapped here anyway, so it comes with its tools and is
+        # shellchecked: nix run .#embed-posters -- content/posts/foo/index.md
+        embed-posters = pkgs.writeShellApplication {
+          name = "embed-posters";
+          runtimeInputs = with pkgs; [
+            yt-dlp
+            ffmpeg
+            coreutils
+            gnugrep
+            gnused
+            gawk
+            findutils
+          ];
+          text = builtins.readFile ./scripts/embed-posters;
+        };
 
         preCommitGen = pre-commit.lib.generate {
           inherit pkgs system;
@@ -117,7 +140,10 @@
         };
       in
       {
-        packages.default = site;
+        packages = {
+          default = site;
+          inherit embed-posters;
+        };
         checks = {
           default = site;
           inherit smoke;

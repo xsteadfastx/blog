@@ -1,0 +1,130 @@
+#!/usr/bin/env bash
+# Builds a preview poster for the embeds of a post, so the click-to-load plate
+# shows what waits behind it instead of the plain halftone.
+#
+#   nix run .#embed-posters -- content/posts/some-post/index.md
+#
+# Writes static/posters/<id>.webp: a short grayscale loop for video, a still for
+# audio. The id is the last path segment of the embed, which is the same string
+# embed-consent.js derives from data-src. Anything that fails — dead link, login
+# wall, unknown provider — leaves no file, and the plate keeps the halftone. A
+# missing poster must never stop you writing, so: exit 0 always.
+set -uo pipefail
+# writeShellApplication (packages.embed-posters) turns errexit on; this script is
+# written the other way round — every step may fail, nothing may abort
+set +o errexit
+
+# yt-dlp and ffmpeg come from the flake wrapper, so the script itself stays a
+# script; it just has to be run in the repo
+if [ ! -d content ]; then
+	echo "run from the repository root: nix run .#embed-posters -- <post>" >&2
+	exit 1
+fi
+out=static/posters
+mkdir -p "$out"
+
+FF=(ffmpeg)
+FP=(ffprobe)
+
+# embed src -> the page yt-dlp understands, for the providers we know
+page_url() {
+	case "$1" in
+	*archive.org/embed/*) printf 'https://archive.org/details/%s\n' "${1##*/embed/}" ;;
+	*/embed/*) printf 'https://www.youtube.com/watch?v=%s\n' "${1##*/embed/}" ;;
+	*player.vimeo.com/video/*) printf 'https://vimeo.com/%s\n' "${1##*/video/}" ;;
+	*) printf '%s\n' "$1" ;;
+	esac
+}
+
+frames() { "${FP[@]}" -v error -count_frames -select_streams v \
+	-show_entries stream=nb_read_frames -of csv=p=0 "$1" 2>/dev/null | head -1; }
+
+download() { # url start seconds -> the segment file, if it has a video stream
+	local url="$1" start="$2" tmp="$3" seg
+	rm -f "$tmp"/seg.*
+	timeout 180 yt-dlp --no-warnings --no-playlist \
+		-f 'bv*[height<=480]/b[height<=480]/worst' \
+		--download-sections "*$start-$((start + 2))" \
+		-o "$tmp/seg.%(ext)s" "$url" >/dev/null 2>&1 || return 1
+	seg=$(find "$tmp" -name 'seg.*' -size +1k | head -1)
+	[ -n "$seg" ] || return 1
+	# audio-only sources have no video stream; the artwork is the poster then
+	[ -n "$("${FP[@]}" -v error -select_streams v -show_entries stream=height \
+		-of csv=p=0 "$seg" 2>/dev/null | head -1)" ] || return 1
+	printf '%s\n' "$seg"
+}
+
+poster() {
+	local url="$1" id="$2" webp="$out/$2.webp" tmp dur n start
+	[ -e "$webp" ] && {
+		echo "vorhanden: $id"
+		return
+	}
+	tmp=$(mktemp -d) || return
+	trap 'rm -rf "$tmp"' RETURN
+
+	dur=$(timeout 60 yt-dlp --no-warnings --no-playlist --print duration "$url" 2>/dev/null)
+
+	# The sample point decides whether this works at all: many videos hold a
+	# still card for a while, and a loop of one frame is a still where movement
+	# was meant. So try a few points and keep the first whose loop really moves.
+	for frac in 0.3 0.5 0.7 0.15 0.85; do
+		start=$(awk -v d="${dur:-0}" -v f="$frac" 'BEGIN { s = int(d * f); if (s < 3) s = 3; print s }')
+		if seg=$(download "$url" "$start" "$tmp"); then
+			# yt-dlp hands back more than the two seconds asked for, so cap the
+			# loop at 20 frames: a plate is a hint, not a film
+			# a fifth of the width, back up with nearest, six gray levels, and
+			# a lift before the quantising so a dark scene does not turn into a
+			# black rectangle. Block edges survive a lossy encode, halftone
+			# noise does not — 29 KB this way against 373 KB dithered
+			"${FF[@]}" -v error -y -i "$seg" -frames:v 20 \
+				-vf 'fps=10,scale=96:-2:flags=area,scale=480:-2:flags=neighbor,format=gray,eq=brightness=0.06:contrast=1.2,lutyuv=y=floor(val/43)*43' \
+				-loop 0 -q:v 60 "$webp"
+			n=$(frames "$webp")
+			# more than one frame (it moves) and more than 3 KB (something is
+			# on it: a white or black shot would show an empty plate)
+			if [ "${n:-0}" -gt 1 ] && [ "$(stat -c%s "$webp" 2>/dev/null || echo 0)" -gt 3000 ]; then
+				echo "video: $id ($start s von ${dur:-?} s, $n Bilder)"
+				return
+			fi
+			rm -f "$webp"
+		fi
+	done
+
+	# audio, or a video yt-dlp would not hand out: its artwork as a still
+	if timeout 180 yt-dlp --no-warnings --no-playlist --skip-download \
+		--write-thumbnail --convert-thumbnails jpg \
+		-o "$tmp/art.%(ext)s" "$url" >/dev/null 2>&1 && [ -s "$tmp/art.jpg" ]; then
+		"${FF[@]}" -v error -y -i "$tmp/art.jpg" \
+			-vf 'scale=480:-2:flags=lanczos,format=gray' -q:v 70 "$webp" && echo "standbild: $id"
+		return
+	fi
+
+	echo "keine vorlage: $id ($url)"
+}
+
+for post in "$@"; do
+	[ -f "$post" ] || {
+		echo "kein post: $post" >&2
+		continue
+	}
+	# same pattern as embed-consent.js: the id is the last segment of the embed
+	while read -r src; do
+		[ -n "$src" ] || continue
+		id=$(printf '%s\n' "$src" | grep -oE '/(embed|video|tracks|details)/[A-Za-z0-9_-]+' | head -1 | cut -d/ -f3)
+		[ -n "$id" ] || {
+			echo "unbekanntes embed: ${src:0:60}"
+			continue
+		}
+		poster "$(page_url "$src")" "$id"
+	done < <(
+		# raw iframes, then the video shortcodes — those are most of the archive
+		grep -oE '<iframe[^>]* src="[^"]*"' "$post" | sed -E 's/.* src="([^"]*)"/\1/'
+		grep -oE '\{\{< *youtube +[A-Za-z0-9_-]+' "$post" |
+			awk '{print "https://www.youtube.com/embed/" $NF}'
+		grep -oE '\{\{< *vimeo +[A-Za-z0-9_-]+' "$post" |
+			awk '{print "https://player.vimeo.com/video/" $NF}'
+	)
+done
+
+exit 0
