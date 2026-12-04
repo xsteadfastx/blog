@@ -116,6 +116,21 @@
           text = builtins.readFile ./scripts/embed-posters;
         };
 
+        # Renders content/posts/*/index.ipynb to index.md. Runs when you write a
+        # notebook, never in the build: nbconvert brings Jupyter along.
+        notebooks = pkgs.writeShellApplication {
+          name = "notebooks";
+          runtimeInputs = with pkgs; [
+            python3Packages.nbconvert
+            coreutils
+            gnugrep
+            gnused
+            gawk
+            findutils
+          ];
+          text = builtins.readFile ./scripts/notebooks;
+        };
+
         preCommitGen = pre-commit.lib.generate {
           inherit pkgs system;
           src = ./.;
@@ -142,7 +157,7 @@
       {
         packages = {
           default = site;
-          inherit embed-posters;
+          inherit embed-posters notebooks;
         };
         checks = {
           default = site;

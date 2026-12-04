@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+# Renders every content/posts/*/index.ipynb to markdown, so Hugo has something to
+# publish: the notebook stays the source, index.md is the rendering. This is what
+# everyone else with Jupyter on Hugo does — nbconvert --to markdown — only wired
+# so that the front matter of the existing page survives.
+#
+#   nix run .#notebooks            all notebooks
+#   nix run .#notebooks -- content/posts/nasa-data-api
+#
+# A notebook that fails to convert is reported and skipped: a broken notebook must
+# not take the site down.
+set -uo pipefail
+
+if [ ! -d content ]; then
+	echo "run from the repository root: nix run .#notebooks" >&2
+	exit 1
+fi
+
+convert() { # a post directory holding index.ipynb
+	local dir="$1" tmp fm
+	[ -f "$dir/index.ipynb" ] || return 0
+	tmp=$(mktemp -d) || return 1
+
+	# jupyter-nbconvert, not `jupyter nbconvert`: the package ships the direct
+	# entry point, the dispatcher would need python3Packages.jupyter_core too
+	if ! jupyter-nbconvert --to markdown --output index --output-dir "$tmp" \
+		"$dir/index.ipynb" >/dev/null 2>&1; then
+		echo "nbconvert fehlgeschlagen: $dir" >&2
+		rm -rf "$tmp"
+		return 1
+	fi
+
+	# keep the page's own front matter, replace only the body
+	fm=$(awk 'NR == 1 && $0 == "---" {fm = 1} fm {print} fm && NR > 1 && $0 == "---" {exit}' "$dir/index.md" 2>/dev/null)
+	if [ -z "$fm" ]; then
+		echo "kein Frontmatter in $dir/index.md — übersprungen" >&2
+		rm -rf "$tmp"
+		return 1
+	fi
+
+	{
+		printf '%s\n\n' "$fm"
+		cat "$tmp/index.md"
+	} >"$dir/index.md"
+
+	rm -rf "$dir/index_files"
+	[ -d "$tmp/index_files" ] && mv "$tmp/index_files" "$dir/"
+	rm -rf "$tmp"
+	echo "konvertiert: $dir ($(grep -c '^```' "$dir/index.md") Codeblöcke)"
+	return 0
+}
+
+if [ "$#" -gt 0 ]; then
+	for dir in "$@"; do
+		convert "$dir"
+	done
+else
+	for dir in content/posts/*/; do
+		convert "${dir%/}"
+	done
+fi
+
+exit 0
