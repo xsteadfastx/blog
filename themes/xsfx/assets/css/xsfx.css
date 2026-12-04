@@ -260,6 +260,24 @@ pre {
   overflow-x: auto;
 }
 
+/* sscaffold makes pre *and* code blocks and only rescues `p > code`, so a code
+   span inside a list item became a full-width bar with the bullet dangling above
+   it. Inline code is inline; the block is the pre around it. */
+code,
+kbd,
+samp {
+  display: inline;
+  white-space: normal;
+  overflow: visible;
+  margin: 0;
+}
+
+pre > code {
+  display: block;
+  padding: 1rem 1.5rem;
+  white-space: pre;
+}
+
 /* article titles: Light italic, the quiet counterpart to the caps wordmark
    (the wordmark itself is set in its own block at the top of this file). Hung
    on the class, not the tag: a post title is an h1, a teaser on a list is an
