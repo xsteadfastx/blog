@@ -38,6 +38,24 @@ convert() { # a post directory holding index.ipynb
 		return 1
 	fi
 
+	# a notebook output that needs JavaScript cannot work here: Bokeh embeds its
+	# whole runtime and then finds nothing to draw. The site ships no third-party
+	# script, so those blocks go — 1.2 MB in the Bokeh post alone.
+	stripped=$(grep -c '<script' "$tmp/index.md" || true)
+	if [ "${stripped:-0}" -gt 0 ]; then
+		python3 - "$tmp/index.md" <<'PY_STOP'
+import re
+import sys
+
+path = sys.argv[1]
+source = open(path, encoding="utf-8").read()
+open(path, "w", encoding="utf-8").write(
+    re.sub(r"<script\b.*?</script>", "", source, flags=re.S)
+)
+PY_STOP
+		echo "  $stripped Script-Blöcke entfernt (Bokeh o. ä. zeichnet hier nicht)"
+	fi
+
 	{
 		printf '%s\n\n' "$fm"
 		cat "$tmp/index.md"

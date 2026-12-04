@@ -122,6 +122,7 @@
           name = "notebooks";
           runtimeInputs = with pkgs; [
             python3Packages.nbconvert
+            python3
             coreutils
             gnugrep
             gnused
