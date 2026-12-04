@@ -51,6 +51,12 @@ luma() { # mean brightness of the first frame, 0-255
 		grep -o 'YAVG=[0-9.]*' | head -1 | cut -d= -f2
 }
 
+detail() { # edge density of the first frame: text and screencasts score high
+	"${FF[@]}" -v info -nostats -i "$1" -frames:v 1 \
+		-vf 'format=gray,edgedetect,signalstats,metadata=print:key=lavfi.signalstats.YAVG' \
+		-f null - 2>&1 | grep -o 'YAVG=[0-9.]*' | head -1 | cut -d= -f2
+}
+
 frames() { "${FP[@]}" -v error -count_frames -select_streams v \
 	-show_entries stream=nb_read_frames -of csv=p=0 "$1" 2>/dev/null | head -1; }
 
@@ -106,12 +112,15 @@ poster() {
 				-loop 0 -q:v 60 "$webp"
 			n=$(frames "$webp")
 			# it has to move (more than one frame), carry detail (more than
-			# 3 KB) and be neither a black nor a blown-out shot — a plate that
-			# only shows black is worse than the plain halftone
+			# 3 KB), be neither a black nor a blown-out shot, and not be a
+			# screencast: at a fifth of the width, terminal text is noise, and a
+			# noisy plate looks broken where the plain halftone looks deliberate
 			y=$(luma "$webp")
+			d=$(detail "$webp")
 			if [ "${n:-0}" -gt 1 ] &&
 				[ "$(stat -c%s "$webp" 2>/dev/null || echo 0)" -gt 3000 ] &&
-				[ -n "$y" ] && awk -v y="$y" 'BEGIN { exit !(y > 20 && y < 215) }'; then
+				[ -n "$y" ] && awk -v y="$y" 'BEGIN { exit !(y > 20 && y < 215) }' &&
+				[ -n "$d" ] && awk -v d="$d" 'BEGIN { exit !(d < 12) }'; then
 				echo "video: $id ($start s von ${dur:-?} s, $n Bilder)"
 				return
 			fi
@@ -123,8 +132,14 @@ poster() {
 	if timeout 180 "${YT[@]}" --skip-download \
 		--write-thumbnail --convert-thumbnails jpg \
 		-o "$tmp/art.%(ext)s" "$url" >/dev/null 2>&1 && [ -s "$tmp/art.jpg" ]; then
-		"${FF[@]}" -v error -y -i "$tmp/art.jpg" \
-			-vf "$(plate_filter "$(luma "$tmp/art.jpg")")" -q:v 70 "$webp" && echo "standbild: $id"
+		# the same rule as for the loop: a screencast's thumbnail is text too
+		d=$(detail "$tmp/art.jpg")
+		if [ -n "$d" ] && awk -v d="$d" 'BEGIN { exit !(d >= 12) }'; then
+			echo "zu fein (Text/Screencast): $id"
+		else
+			"${FF[@]}" -v error -y -i "$tmp/art.jpg" \
+				-vf "$(plate_filter "$(luma "$tmp/art.jpg")")" -q:v 70 "$webp" && echo "standbild: $id"
+		fi
 		return
 	fi
 
