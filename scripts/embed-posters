@@ -149,7 +149,8 @@ if [ "${1:-}" = "--prune" ]; then
 	for f in "$out"/*.webp; do
 		[ -e "$f" ] || continue
 		id=$(basename "$f" .webp)
-		if printf '%s\n' "$referenced" | grep -qx "$id"; then
+		# a youtube id may start with a dash, and grep would read it as a flag
+		if printf '%s\n' "$referenced" | grep -qxF -- "$id"; then
 			continue
 		fi
 		echo "verwaist: $id"
