@@ -10,4 +10,10 @@
 
   });
 </script>
-{{ with resources.Get "js/embed-consent.js" }}{{ with . | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}{{ end }}
+{{/* the poster url carries the build time, or the browser keeps showing the
+     previous loop: static files get no fingerprint and no cache headers */}}
+{{ with resources.Get "js/embed-consent.js" }}
+  {{ with . | resources.ExecuteAsTemplate "js/embed-consent.js" (dict "v" (now.Format "20060102150405")) }}
+    {{ with . | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}
+  {{ end }}
+{{ end }}

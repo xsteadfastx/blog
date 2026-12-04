@@ -68,7 +68,7 @@ document.querySelectorAll("iframe[data-src]").forEach(function (frame) {
       plate.classList.add("embed-plate--poster");
       plate.prepend(preview);
     };
-    preview.src = "/posters/" + match[1] + ".webp";
+    preview.src = "/posters/" + match[1] + ".webp?v={{ .v }}";
   }
 
   plate.addEventListener("click", function () {

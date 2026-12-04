@@ -69,6 +69,14 @@ download() { # url start seconds -> the segment file, if it has a video stream
 	printf '%s\n' "$seg"
 }
 
+# pixelated on purpose: a fifth of the width, back up with nearest, six gray
+# levels. Block edges survive a lossy encode, halftone noise does not. Shared by
+# the loop and the still, or the two kinds of poster look like two different
+# sites — which is exactly what happened when this lived in two places.
+plate_filter() { # luma-of-source
+	awk -v y="${1:-120}" 'BEGIN { d = (120 - y) / 255; if (d < -0.3) d = -0.3; if (d > 0.5) d = 0.5; printf "scale=96:-2:flags=area,scale=480:-2:flags=neighbor,format=gray,eq=brightness=%.3f:contrast=1.1,lutyuv=y=floor(val/43)*43", d }'
+}
+
 poster() {
 	local url="$1" id="$2" webp="$out/$2.webp" tmp dur n start
 	[ -e "$webp" ] && {
@@ -93,10 +101,8 @@ poster() {
 			# and a white one. Then a fifth of the width, back up with nearest,
 			# six gray levels. Block edges survive a lossy encode, halftone noise
 			# does not — 15 KB this way against 373 KB dithered
-			y0=$(luma "$seg")
-			adj=$(awk -v y="${y0:-120}" 'BEGIN { d = (120 - y) / 255; if (d < -0.3) d = -0.3; if (d > 0.5) d = 0.5; printf "%.3f", d }')
 			"${FF[@]}" -v error -y -i "$seg" -frames:v 10 \
-				-vf "fps=10,scale=96:-2:flags=area,scale=480:-2:flags=neighbor,format=gray,eq=brightness=$adj:contrast=1.1,lutyuv=y=floor(val/43)*43" \
+				-vf "fps=10,$(plate_filter "$(luma "$seg")")" \
 				-loop 0 -q:v 60 "$webp"
 			n=$(frames "$webp")
 			# it has to move (more than one frame), carry detail (more than
@@ -118,7 +124,7 @@ poster() {
 		--write-thumbnail --convert-thumbnails jpg \
 		-o "$tmp/art.%(ext)s" "$url" >/dev/null 2>&1 && [ -s "$tmp/art.jpg" ]; then
 		"${FF[@]}" -v error -y -i "$tmp/art.jpg" \
-			-vf 'scale=480:-2:flags=lanczos,format=gray' -q:v 70 "$webp" && echo "standbild: $id"
+			-vf "$(plate_filter "$(luma "$tmp/art.jpg")")" -q:v 70 "$webp" && echo "standbild: $id"
 		return
 	fi
 
