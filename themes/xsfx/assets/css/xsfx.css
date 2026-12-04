@@ -253,6 +253,13 @@ h6 {
   line-height: 1.2;
 }
 
+/* a long command line in an old post must scroll inside its own box, not push
+   the whole page sideways */
+pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
 /* article titles: Light italic, the quiet counterpart to the caps wordmark
    (the wordmark itself is set in its own block at the top of this file). Hung
    on the class, not the tag: a post title is an h1, a teaser on a list is an
