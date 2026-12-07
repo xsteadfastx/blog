@@ -15,7 +15,8 @@
   {{ with .OutputFormats.Get "RSS" -}}
     {{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .RelPermalink $.Site.Title | safeHTML }}
   {{- end }}
-  <link rel="feed alternate" type="text/html" href="{{ "/all/index.html" | relURL }}">
+  {{/* the h-feed in plain HTML, for readers that do not parse RSS */}}
+  <link rel="alternate" type="text/mf2+html" href="{{ "/" | relURL }}">
   {{ template "_internal/twitter_cards.html" . }}
 </head>
 <body>

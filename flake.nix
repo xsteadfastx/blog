@@ -38,7 +38,6 @@
             locallinks = [
               "search"
               "impressum"
-              "all"
             ];
             sociallinks = {
               github = "https://github.com/xsteadfastx/";
