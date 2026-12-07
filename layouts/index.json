@@ -1,5 +1,10 @@
-{{- $.Scratch.Add "index" slice -}}
+{{- /* $index is a local list, not Scratch: Scratch lives on the page object and
+       survives the incremental rebuilds of `hugo server`, where `Add` appends to
+       the slice it already holds — the whole index grew by one copy per rebuild
+       (25 copies = 25176 duplicate hits in the search). A fresh build never
+       shows it, a devserver left running does. */ -}}
+{{- $index := slice -}}
 {{- range .Site.RegularPages -}}
-    {{- $.Scratch.Add "index" (dict "title" .Title "tags" .Params.tags "categories" .Params.categories "contents" .Plain "permalink" .Permalink) -}}
+  {{- $index = $index | append (dict "title" .Title "tags" .Params.tags "categories" .Params.categories "contents" .Plain "permalink" .Permalink) -}}
 {{- end -}}
-{{- $.Scratch.Get "index" | jsonify -}}
+{{- $index | jsonify -}}
