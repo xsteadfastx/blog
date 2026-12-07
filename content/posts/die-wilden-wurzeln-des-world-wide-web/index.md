@@ -27,11 +27,4 @@ Mehr Infos gibt es
 und schaut euch die Doku an bevor wieder das Fallbeil der
 Verwerter-Mafia auf uns alle runterrasselt.
 
-<p>
-<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=10,0,0,0" id="playerArte" allowscriptaccess="always" width="640" height="410">
-<param name="allowFullScreen" value="true"></param><param name="allowScriptAccess" value="always"></param><param name="quality" value="high"><param name="movie" value="http://videos.arte.tv/videoplayer.swf?mode=prod&amp;videorefFileUrl=http%3A%2F%2Fvideos%2Earte%2Etv%2Fde%2Fdo%5Fdelegate%2Fvideos%2Fdie%2Dwilden%2Dwurzeln%2Ddes%2Dworld%2Dwide%2Dweb%2D%2D7495068%2Cview%2CasPlayerXml%2Exml&amp;admin=false&amp;autoPlay=true&amp;localizedPathUrl=http%3A%2F%2Fvideos%2Earte%2Etv%2Fcae%2Fstatic%2Fflash%2Fplayer%2F⟨=de&amp;configFileUrl=http%3A%2F%2Fvideos%2Earte%2Etv%2Fcae%2Fstatic%2Fflash%2Fplayer%2Fconfig%2Exml&amp;videoId=7495068&amp;embed=true&amp;autoPlay=false">
-
-<embed src="http://videos.arte.tv/videoplayer.swf?mode=prod&amp;videorefFileUrl=http%3A%2F%2Fvideos%2Earte%2Etv%2Fde%2Fdo%5Fdelegate%2Fvideos%2Fdie%2Dwilden%2Dwurzeln%2Ddes%2Dworld%2Dwide%2Dweb%2D%2D7495068%2Cview%2CasPlayerXml%2Exml&amp;admin=false&amp;autoPlay=true&amp;localizedPathUrl=http%3A%2F%2Fvideos%2Earte%2Etv%2Fcae%2Fstatic%2Fflash%2Fplayer%2F⟨=de&amp;configFileUrl=http%3A%2F%2Fvideos%2Earte%2Etv%2Fcae%2Fstatic%2Fflash%2Fplayer%2Fconfig%2Exml&amp;videoId=7495068&amp;embed=true&amp;autoPlay=false" width="640" height="410" allowfullscreen="true" name="playerArte" quality="high" allowscriptaccess="always" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash">
-</embed>
-</object>
-</p>
+*Video: der eingebettete Flash-Player ist seit dem Ende von Flash nicht mehr abspielbar.*

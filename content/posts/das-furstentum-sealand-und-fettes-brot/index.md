@@ -19,11 +19,4 @@ Dieses selbstausgerufene Fürstentum vor Großbritannien. Bis heute spiele
 ich ja immer noch mit der Idee mir einen Adelstitel dort zu kaufen. Man
 weiß ja nie...
 
-<p>
-<object width="575" height="324">
-<param name="movie" value="http://videoplayer.vevo.com/embed/Embedded?videoId=DEAH91300088&amp;playlist=false&amp;autoplay=0&amp;playerId=62FF0A5C-0D9E-4AC1-AF04-1D9E97EE3961 &amp;playerType=embedded&amp;env=0&amp;cultureName=en-US&amp;cultureIsRTL=False"></param><param name="wmode" value="transparent"></param><param name="bgcolor" value="#000000"></param><param name="allowFullScreen" value="true"></param><param name="allowScriptAccess" value="always"></param>
-
-<embed src="http://videoplayer.vevo.com/embed/Embedded?videoId=DEAH91300088&amp;playlist=false&amp;autoplay=0&amp;playerId=62FF0A5C-0D9E-4AC1-AF04-1D9E97EE3961 &amp;playerType=embedded&amp;env=0&amp;cultureName=en-US&amp;cultureIsRTL=False" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="575" height="324" bgcolor="#000000" wmode="transparent">
-</embed>
-</object>
-</p>
+*Video: der eingebettete Flash-Player ist seit dem Ende von Flash nicht mehr abspielbar.*

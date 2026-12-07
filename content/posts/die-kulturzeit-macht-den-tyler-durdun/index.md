@@ -32,9 +32,4 @@ Jungs am trollen ist. Auf jeden Fall läuft
 [PI](http://www.pi-news.net/2012/11/medienmanipulation-uber-burschenschaften/)
 auch schon wieder heiß. Weltklasse!
 
-<p>
-<object width="480" height="295">
-<embed src="http://livingscoop.com/v/2547/" width="480" height="295" allowscriptaccess="always" allowfullscreen="true" type="application/x-shockwave-flash" wmode="window">
-</embed>
-</object>
-</p>
+*Video: der eingebettete Flash-Player ist seit dem Ende von Flash nicht mehr abspielbar.*
