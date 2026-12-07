@@ -25,11 +25,32 @@ document.querySelectorAll("iframe[data-src]").forEach(function (frame) {
   // wide enough to be a video does — the old posts carry <iframe width="480"
   // height="360"> by hand, and the ratio comes from those same attributes, so a
   // 4:3 archive frame stays 4:3 instead of being forced into 16:9
-  var w = parseInt(frame.getAttribute("width"), 10);
-  var h = parseInt(frame.getAttribute("height"), 10);
+  var wAttr = frame.getAttribute("width") || "";
+  var hAttr = frame.getAttribute("height") || "";
+  var style = frame.getAttribute("style") || "";
+  // parseInt("100%") is 100 — a percentage is not a number of pixels
+  var w = /%\s*$/.test(wAttr) ? 0 : parseInt(wAttr, 10) || 0;
+  var h = /%\s*$/.test(hAttr) ? 0 : parseInt(hAttr, 10) || 0;
+
+  // No usable pixel height. A percentage height is a wish, not a ratio: arte
+  // frames say width="100%" height="100%", and inside an auto-height box that
+  // leaves the frame at the browser default 150px tall — a flat stripe. So take
+  // px numbers from the inline style where the attributes are silent (arte
+  // 600x340 there, bandcamp 350x786), and otherwise assume a video at 16:9.
+  if (!h) {
+    var m = /width:\s*(\d+)px[^;]*;\s*height:\s*(\d+)px/.exec(style);
+    if (m) {
+      w = parseInt(m[1], 10);
+      h = parseInt(m[2], 10);
+    }
+  }
+  if (!h) {
+    w = 640;
+    h = 360;
+  }
   var fluid =
     frame.hasAttribute("data-fluid") ||
-    /%$/.test(frame.getAttribute("width") || "") ||
+    /%$/.test(wAttr) ||
     (w >= 400 && h > 0);
   if (fluid && w >= 400 && h > 0) {
     // the width/height attributes would otherwise win over aspect-ratio and
