@@ -186,7 +186,9 @@ section#pagination {
 figure {
   border: 0;
   display: block;
-  margin: 0;
+  /* posts carry no paragraph margin (see section.e-content p), so the photos
+     are kept apart by their own box: 2rem above and below each one */
+  margin: 2rem 0;
   padding: 0;
 }
 
@@ -476,4 +478,49 @@ button:focus-visible {
 /* bare URLs in old posts were wider than a phone screen */
 article .e-content {
   overflow-wrap: break-word;
+}
+
+/* clicking a photo opens it full screen (see js/lightbox.js). Only the photos
+   the render hook wraps — an embed poster sits in a button, not a figure */
+.e-content figure img {
+  cursor: zoom-in;
+}
+
+dialog.lightbox {
+  /* same plate as the page: white ground, the photo keeps its black border */
+  background: #ffffff;
+  border: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  max-width: 100vw;
+  max-height: 100vh;
+}
+
+/* only when open — a bare `display` would defeat the closed <dialog> */
+dialog.lightbox[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+dialog.lightbox img {
+  width: auto;
+  height: auto;
+  max-width: 100vw;
+  /* 20px of white above and below: a standing photo would otherwise run flush
+     to the top and bottom edge, a lying one already keeps white to the sides */
+  max-height: calc(100vh - 40px);
+}
+
+/* a downscaled photo can leave a sub-pixel seam at fractional display scaling;
+   with black behind the bitmap that seam reads as frame instead of white
+   plate. jpeg only — a png with alpha would show the black through itself. */
+.e-content figure img.photo,
+dialog.lightbox img.photo {
+  background-color: #000000;
+}
+
+dialog.lightbox::backdrop {
+  background: #ffffff;
 }
