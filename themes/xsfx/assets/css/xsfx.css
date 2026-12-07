@@ -1,51 +1,37 @@
-/* using this "colors": https://www.color-hex.com/color/333333 */
-
+/* Space Mono (Colophon Foundry, SIL OFL) — 400, 400 italic, 700. Three cuts
+   instead of the six IBM Plex Mono shipped, 51 kB instead of 262 kB. There is no
+   light weight, so titles and the wordmark run at 400 italic and the wordmark
+   gets its lightness from a stroke instead (see #logo). */
 @font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('/fonts/IBMPlexMono-Medium.woff2') format('woff2');
-  font-weight: 500;
+  font-family: 'Space Mono';
+  src: url('/fonts/SpaceMono-Regular.woff2') format('woff2');
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('/fonts/IBMPlexMono-Bold.woff2') format('woff2');
-  font-weight: bold;
+  font-family: 'Space Mono';
+  src: url('/fonts/SpaceMono-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('/fonts/SpaceMono-Bold.woff2') format('woff2');
+  font-weight: 700;
   font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('/fonts/IBMPlexMono-MediumItalic.woff2') format('woff2');
-  font-weight: 500;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('/fonts/IBMPlexMono-ThinItalic.woff2') format('woff2');
-  font-weight: 100;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('/fonts/IBMPlexMono-LightItalic.woff2') format('woff2');
-  font-weight: 300;
-  font-style: italic;
   font-display: swap;
 }
 
 body {
   background-color: #ffffff;
   color: #000000;
-  font-family: "IBM Plex Mono", monospace;
-  /* sscaffold asks for 300; the Medium cut is the lightest face we ship */
-  font-weight: 500;
+  font-family: "Space Mono", monospace;
+  /* the only weights the family has */
+  font-weight: 400;
 }
 
 body img {
@@ -66,7 +52,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Space Mono", monospace;
   margin-bottom: 0px;
 }
 
@@ -83,23 +69,24 @@ a:hover {
 
 #logo,
 #logo a:link {
-  /* one family for the whole site: Plex Light italic in caps. The caps carry
-     the height that lowercase lacked, so the lightest face still holds at this
-     size. Fluid, because ten caps are ~6em wide: 11vw keeps the word inside a
-     375px phone, the 8.5rem cap keeps it inside the content column. */
-  font-family: "IBM Plex Mono", monospace;
+  /* one family for the whole site, lowercase and italic: Space Mono's italic is
+     a drawn one (single-storey a, real slant), and without a light cut the
+     lowercase carries the word better than caps do. Fluid, because the word is
+     ~10em wide: 11vw keeps it inside a 375px phone, 8.5rem inside the column. */
+  font-family: "Space Mono", monospace;
   font-size: clamp(3rem, 11vw, 8.5rem);
-  font-weight: 100;
+  /* no light cut in Space Mono; 400 italic is the closest it gets */
+  font-weight: 400;
   font-style: italic;
   /* tighter than the body — the wordmark should read as one block */
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
+  letter-spacing: -0.03em;
   /* 1.6 line box so nothing pokes out of the white plate */
   line-height: 1.6;
   text-shadow: 3px 3px #848484;
   /* durchgestrichene Wortmarke — bewusst so */
   text-decoration: line-through;
 }
+
 
 #logo {
   margin: 0;
@@ -112,6 +99,35 @@ a:hover {
 #logo a:visited {
   background-color: #ffffff;
   color: #000000;
+}
+/* Space Mono ships no light cut, and at this size a filled 400 reads as a block.
+   A hairline stroke in place of the fill gives back the weight the Thin cut had,
+   the plate stays visible through the letters, and the shadow still anchors the
+   word. Browsers without text-stroke keep the solid word above.
+
+   Three pixels of stroke at 8.5rem, with the grey shadow sitting slightly off,
+   reads like a copy off a badly registered photocopier — which is the point. */
+@supports (-webkit-text-stroke: 3px #000000) {
+  #logo a:link,
+  #logo a:visited {
+    color: transparent;
+    -webkit-text-stroke: 3px #000000;
+    /* the line is painted in currentColor, which is transparent here */
+    text-decoration-color: #000000;
+  }
+}
+
+/* a post title is a heading first and a link second: black, carrying the same
+   offset the wordmark does, and grey only while hovered */
+article .p-name a:link,
+article .p-name a:visited {
+  color: #000000;
+  text-shadow: 4px 4px #eaeaea;
+}
+
+article .p-name a:focus,
+article .p-name a:hover {
+  color: #5b5b5b;
 }
 
 main h1 {
@@ -253,7 +269,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-weight: 300;
+  font-weight: 400;
   font-style: italic;
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -305,7 +321,7 @@ pre > code {
 article.h-entry .p-name {
   margin-top: 1rem;
   font-size: 5rem;
-  font-weight: 300;
+  font-weight: 400;
   font-style: italic;
   letter-spacing: -0.05em;
   /* 3px, weil der Light-Strich ~1.5px breit ist — der Versatz muss breiter
@@ -361,11 +377,10 @@ article.h-entry .p-name {
   background-image: url("/images/newstile.png");
   background-repeat: repeat;
   cursor: pointer;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Space Mono", monospace;
   font-size: 1.5rem;
-  /* 300 wie die Titel: Thin verschwindet auf kleiner Fläche */
   font-style: italic;
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: -0.02em;
   line-height: 1.1;
   text-transform: uppercase;

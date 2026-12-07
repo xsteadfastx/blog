@@ -88,7 +88,7 @@
           # and nobody would notice until a reader complained
           test "$(jq 'length - ([.[].permalink] | unique | length)' ${site}/index.json)" -eq 0
           test -s ${site}/feed/index.html
-          test -s ${site}/fonts/IBMPlexMono-Medium.woff2
+          test -s ${site}/fonts/SpaceMono-Regular.woff2
           test -n "$(find ${site} -name index.html -print -quit)"
           # third-party frames must not be requested before a click
           ! grep -rqE '<iframe[^>]* src="https?://' --include=*.html ${site}
