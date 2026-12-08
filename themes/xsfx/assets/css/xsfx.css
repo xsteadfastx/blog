@@ -186,8 +186,16 @@ footer {
 }
 
 footer a {
+  /* on the halftone band a grey link disappears: black like the plate it sits
+     on, grey only while hovered */
   background-color: #ffffff;
+  color: #000000;
   text-decoration: line-through;
+}
+
+footer a:focus,
+footer a:hover {
+  color: #5b5b5b;
 }
 
 footer span {
