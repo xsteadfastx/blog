@@ -125,9 +125,11 @@ article .p-name a:visited {
   text-shadow: 4px 4px #eaeaea;
 }
 
-article .p-name a:focus,
+/* no colour change on hover: the pointer stays where the title was clicked, and
+   a grey title reads as "already visited" when it is only hovered. The offset
+   grows instead, the way a second pass through the copier would shift it. */
 article .p-name a:hover {
-  color: #5b5b5b;
+  text-shadow: 6px 6px #eaeaea;
 }
 
 main h1 {
