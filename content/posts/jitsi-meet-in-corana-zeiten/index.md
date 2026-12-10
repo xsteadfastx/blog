@@ -14,6 +14,10 @@ tags:
   - prometheus
   - raspberrypi
 draft: false
+replies:
+  - name: Philipp
+    url: https://twitter.com/derphilipp
+    text: "hat diesen Beitrag geliked."
 ---
 
 Social Distancing gehört eigentlich zu meinen Stärken. Soziale Kontakte kostet mich einen riesigen Aufwand. Auf einmal wurden wir alle Zuhausebleiber zu Helden der Corona-Zeit. Ich hätte es nicht gedacht, diese Distanz tat mir nicht gut. Ich scrollte durch viele "witzige" Screenshots von Gruppenvideochats.
