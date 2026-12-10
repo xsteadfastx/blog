@@ -64,6 +64,15 @@
             cp '${siteConfig}' hugo.toml
             # no .git in the store path
             export HUGO_ENABLEGITINFO=false
+            # Processed images land in the resourceDir (resources/_gen): 4181 files,
+            # 321 MB — measured. In a build that directory is throwaway, so every
+            # deploy re-encoded all of them (2 minutes here, 27 on the small host
+            # that publishes). The publishing host exposes a persistent directory
+            # to the sandbox; anywhere else this is absent and Hugo keeps its
+            # default. Measured: cold 2m09s, warm 0.85s.
+            if [ -d /var/cache/xsteadfastx-blog/resources ]; then
+              export HUGO_RESOURCEDIR=/var/cache/xsteadfastx-blog/resources
+            fi
             hugo --minify --gc --destination build
             # /feed/ is a mirror for subscribers from the WordPress/Pelican
             # days. Proper fix is a 301 in the webserver, not a copied file —
