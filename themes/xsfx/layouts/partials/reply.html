@@ -1,0 +1,9 @@
+{{- /* No comment box: a mailto and a Matrix address. Nothing loads from anywhere,
+       nothing needs moderating, and whether an answer is ever shown is decided in
+       replies.html. The permalink goes into the body, so a mangled subject still
+       says which post is meant. */ -}}
+<p class="reply">
+  <a href="mailto:marvin@xsteadfastx.org?subject={{ printf "Re: %s" .Title | urlquery }}&amp;body={{ .Permalink | urlquery }}">per E-Mail antworten</a>
+  · <a href="https://matrix.to/#/@marv:matrix.xsfx.dev">per Matrix</a>
+  · <abbr title="PGP-Fingerprint">PGP</abbr> <code>CB64 5ACF 2F55 DF6B 294E 4BC6 C300 E724 7CEA 73D9</code>
+</p>

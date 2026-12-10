@@ -1,0 +1,27 @@
+{{- /* Curated answers, pasted into the front matter by hand after they arrived by
+       mail or Matrix. Front matter and not the post's own text on purpose: a
+       reply is not what the author wrote, and it stays out of the e-content.
+       h-cite keeps the door open for webmentions later, which would render into
+       the same list.
+
+       replies:
+         - name: Jane
+           url: https://jane.example/antwort
+           date: 2026-12-09
+           text: "Kurz, freundlich, und ohne Bezahlmodell."
+   */ -}}
+{{ with .Params.replies }}
+<section class="replies">
+  <h2>Antworten</h2>
+  {{ range . }}
+  {{ $r := . }}
+  <blockquote class="u-comment h-cite">
+    <p class="p-content">{{ $r.text }}</p>
+    <cite>—
+      {{- with $r.url }}<a class="p-author h-card u-url" href="{{ . }}">{{ $r.name }}</a>{{ else }}{{ $r.name }}{{ end -}}
+      {{- with $r.date }}, <time class="dt-published" datetime="{{ . }}">{{ dateFormat "02.01.2006" . }}</time>{{ end -}}
+    </cite>
+  </blockquote>
+  {{ end }}
+</section>
+{{ end }}

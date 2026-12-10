@@ -204,6 +204,37 @@ footer span {
   background-color: #ffffff;
 }
 
+/* curated answers and the invitation to send one */
+.reply {
+  font-size: small;
+  margin-top: 4rem;
+}
+
+.replies {
+  /* sscaffold pads every section with 7.5rem */
+  padding: 0;
+  margin-top: 2rem;
+}
+
+/* the theme hides a post's byline because it repeats the header; in a reply the
+   author is the point of the line */
+.replies .p-author.h-card {
+  display: inline;
+}
+
+.replies blockquote {
+  border-left: 10px solid #000000;
+  margin: 1.2rem 0;
+  padding: 0.2rem 0 0.2rem 1rem;
+}
+
+/* cite, not footer: a footer carries the halftone band of the page here */
+.replies cite {
+  display: block;
+  font-size: small;
+  font-style: normal;
+}
+
 section#pagination {
   text-align: center;
   padding-top: 7.5rem;

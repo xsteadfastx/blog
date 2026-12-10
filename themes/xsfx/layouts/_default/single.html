@@ -2,6 +2,8 @@
   <main>
     <article class="h-entry single-page">
       {{ partial "article.html" (dict "p" . "level" 1) }}
+      {{ partial "reply.html" . }}
+      {{ partial "replies.html" . }}
     </article>
   </main>
 {{ end }}
