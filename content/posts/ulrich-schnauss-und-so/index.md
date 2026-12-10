@@ -9,6 +9,10 @@ tags:
 date: "2014-07-07T11:33:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "Dirk"
+    date: "2014-07-29"
+    text: "Ulli Schnauss! <3(er begleitet mich seit ner Dekade)"
 ---
 Das erste mal ist mit die Musik von Urlich Schnauss aufgefallen in dem
 Film

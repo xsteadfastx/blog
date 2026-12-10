@@ -7,6 +7,13 @@ tags:
 date: "2012-11-22T12:15:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "Andreas Gohr"
+    date: "2012-11-22"
+    text: "beautiful"
+  - name: "marvin"
+    date: "2012-11-22"
+    text: "danke :)"
 ---
 ![at work.](8205972831_b13f653418_b.jpg)
 

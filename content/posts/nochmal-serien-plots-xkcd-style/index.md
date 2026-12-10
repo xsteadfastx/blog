@@ -9,6 +9,13 @@ tags:
 date: "2016-02-12T14:22:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "noqqe"
+    date: "2016-02-15"
+    text: "Oh nice, ich wusste garnicht, dass es ein Trakt Interface für python gibt ! Mit dem pandas Plotting muss ich mich auch mal beschäftigen O_o"
+  - name: "marvin"
+    date: "2016-02-15"
+    text: "ich weiß auch nicht wirklich was ich da mache :) probiere nur rum. aber die das python trakt paket ist wirklich super."
 ---
 
 Immer noch ziemlich nutzlos aber diesmal mit XKCD-Eyecandy. [Bokeh](http://bokeh.pydata.org/) ist ja ganz schön, braucht aber eine ziemlich große JS-Komponente die immer geladen werden muss. Mit [matplotlib](http://matplotlib.org/) kann man statische Grafen zeichnen und mit `%matplotlib notebook` vorher einen Auschnitt wählen.

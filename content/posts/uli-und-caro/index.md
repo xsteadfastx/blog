@@ -9,6 +9,13 @@ tags:
 date: "2012-01-09T11:12:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "xsteadfastx"
+    date: "2012-01-09"
+    text: "irgendwie bin ich garnicht so zufrieden mit den letzten fotos von mir http://t.co/GEaNngvp #holga"
+  - name: "Sarah Zet"
+    date: "2012-01-10"
+    text: "hey marvin, danke!!! :) sind die ersten Bilder die ich seh :) wenn man nicht dabei war, dann sind diese Bilder (nicht die schlechtesten) alles was bleibt!"
 ---
 Früher als erwartet gaben sich zwei Freunde von uns das Ja-Wort. Da ich
 eigentlich immer gerne Fotos mache, es dann doch nicht mache oder von

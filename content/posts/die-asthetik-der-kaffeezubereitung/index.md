@@ -6,6 +6,16 @@ tags:
 date: "2012-10-25T17:30:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "vinzv"
+    date: "2012-10-25"
+    text: "Ich gehe sogar so weit, dass die Zubereitung jedes Nahrungsmittels Ästhetik hat - und haben muss! Ästhetik hängt für mich ganz eng zusammen mit Wertschätzung."
+  - name: "marvin"
+    date: "2012-10-26"
+    text: "wie wahr, wie wahr. ich glaube da liegt auch das problem was wir in diesem land haben. die leute machen sich mehr gedanken darüber welcher fernseher jetzt der richtige ist für sie...und nicht was sie konsumieren...das es einen wert hat. das lässt mich manchmal schon sehr verzweifeln..."
+  - name: "vinzv"
+    date: "2012-10-30"
+    text: "Richtig. Sie *konsumieren*. Das ist genau das Problem. :)"
 ---
 ![coffeelove](coffeelove.jpg)
 

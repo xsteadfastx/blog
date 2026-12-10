@@ -11,6 +11,16 @@ tags:
 date: "2012-01-05T12:11:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "Andreas Soluk"
+    date: "2012-01-05"
+    text: "Tut mir leid, möchtest Du meinen Scanner haben? Ich brauche ihn nicht wirklich."
+  - name: "Daniel Soluk"
+    date: "2012-01-05"
+    text: "Stichwort: Geplante Produktobsoleszenz"
+  - name: "Marvin Preuß"
+    date: "2012-01-06"
+    text: "danke andreas das ist echt lieb. das aussernanderschrauben und reinigen der scheibe von innen hat wohl erstmal geholfen...hoffe ich zumindestens"
 ---
 Worte können kaum beschreiben wie verzweifelt ich heute morgen um ein
 Uhr Nachts auf dem Büroboden saß und vor Wut meinen Scanner aussernander

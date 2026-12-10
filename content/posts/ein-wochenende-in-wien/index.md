@@ -10,6 +10,13 @@ tags:
 date: "2014-01-07T10:49:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "vinzv"
+    date: "2014-01-07"
+    text: "1. Ich sollte auch mehr schwarz-weiss fotografieren.2. Ich muss dringend nach Wien.Sehr schöner Bericht!"
+  - name: "marvin"
+    date: "2014-01-07"
+    text: "zu beidem ein absolutes JA! :)"
 ---
 ![Hausverzierungen](11685094483_21bc1595d7_b.jpg)
 

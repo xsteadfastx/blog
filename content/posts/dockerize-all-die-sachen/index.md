@@ -7,6 +7,13 @@ tags:
 date: "2015-07-01T13:28:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "Volker"
+    date: "2015-07-15"
+    text: "Howdy. Ich habe eine Synology NAS mit x86 CPU. Plex läuft darauf als Docker Container. Allerdings speichert der mal so gar keine Einstellungen, wenn ich den Container stoppe. Worauf muss ich achten??? Danke und viele Grüße."
+  - name: "marvin"
+    date: "2015-08-24"
+    text: "nach reboot? ich würde mal die permissions checken der volumes."
 ---
 
 

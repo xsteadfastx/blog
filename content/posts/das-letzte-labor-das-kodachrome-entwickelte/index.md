@@ -8,6 +8,16 @@ tags:
 date: "2012-01-19T17:37:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "Fynn Alster"
+    date: "2012-01-20"
+    text: "Scheiß drauf, es gibt auch andere Filmhersteller und zur Not geht der Dreck vor die Hunde und du kannst deine Analogen Bilder ordentlich verticken..."
+  - name: "Marvin Preuß"
+    date: "2012-01-20"
+    text: "aber der tri-x ist schon besonders super. zum beispiel...und da ilford gerade die preise erhöht hat... :) aber ich weiß was du meinst..."
+  - name: "Fynn Alster"
+    date: "2012-01-20"
+    text: "ja die ilford dinger stehen kostenmässig in keinem Verhältnis. ansonsten alte orwo filme da hast du jedes mal eine Überraschung"
 ---
 Liest man die Medien der letzten Tage pfeifft Kodak aus dem letzten
 Loch. Es stimmt mich traurig da ich ein großer Fan des schwarz-weiß

@@ -9,6 +9,10 @@ tags:
 date: "2014-03-14T11:43:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "Lukas"
+    date: "2014-05-15"
+    text: "Wow. Muss ich sehen.Muss noch schnell Dune lesen. SCHNELL"
 ---
 [![cc-by Sam Howzit](3456998345_503c0130ea_b.jpg)](https://www.flickr.com/photos/aloha75/3456998345/)
 

@@ -6,6 +6,10 @@ tags:
 date: "2012-05-04T01:58:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "Johannes"
+    date: "2012-05-04"
+    text: "Es war einmal so vorgesehen, dass jedes ans Internet angeschlossene Gerät eine eigene IP-Adresse erhält. Da der v4-Adressraum jedoch inzwischen relativ knapp ist, wird seit geraumer Zeit sogenanntes NAT modern, bei dem sich nach außen hin mehrere Geräte eine IP-Adresse teilen. Dies ist in .de bei kleineren Firmen und Privathaushalten durchaus üblich, findet an Universitäten und größeren Firmen aber _nicht_ statt.In .de fällt weiterhin im Zweifelsfall die Haftung letztlich auf den Betreiber des Anschlusses zurück."
 ---
 So nimm das Content-Mafia...
 

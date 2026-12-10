@@ -6,6 +6,13 @@ tags:
 date: "2016-05-09T14:43:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "noqqe"
+    date: "2016-05-09"
+    text: "Wow! Sau krass das ist zumbeispiel was, was mir überhaupt nicht klar war, dass es das gibt. Auch das mit der Rechtschreibung kann ich nachempfinden.Bekommt man beim lesen echt Lust da auch mal reinzulesen! Danke dafür!"
+  - name: "marvin"
+    date: "2016-05-11"
+    text: "da kommt auf jeden fall bald was :) teste gerade eine stifte und spitzer. ach ich liebe ja sowas."
 ---
 [![https://www.reddit.com/r/interestingasfuck/comments/31ivk6/sharpening_pencils/](https://media3.giphy.com/media/mtqTjXCMg8DaU/giphy.gif)](https://giphy.com/gifs/interesting-pencils-mtqTjXCMg8DaU)
 

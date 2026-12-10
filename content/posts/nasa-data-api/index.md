@@ -7,6 +7,13 @@ tags:
 date: "2015-04-22T11:07:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "Dirksen"
+    date: "2015-04-22"
+    text: "Cool! Hatte aber erst NSA gelesen. Wäre auch schön gewesen."
+  - name: "marvin"
+    date: "2015-04-23"
+    text: "haha... das wäre noch besser gewesen. damit hätte man richtig spaß haben können :)"
 ---
 
 Die NASA hat eine neue [Daten-API](https://data.nasa.gov/developer/) veröffentlicht. Es gibt schon ein paar Endpoints, aber weitere sollen folgen. Gerade fällt mir nicht wirklich was ein was ich damit machen könnte, cool ist es auf jeden Fall und anderen fallen bestimmt gleich tausende von Ideen ein. Hauptsache die Daten sind frei und abrufbar. Ein interessanter [Endpoint](https://data.nasa.gov/developer/external/planetary/#apod) ist der für das [Astronomy Picture of the Day](http://apod.nasa.gov/apod/astropix.html). Hier mal ein Billo-Beispiel:

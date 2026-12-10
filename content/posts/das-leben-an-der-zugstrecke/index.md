@@ -9,6 +9,13 @@ tags:
 date: "2012-01-11T14:50:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "T"
+    date: "2012-01-12"
+    text: "Du Romantiker :) Ich finde deine Einstellung an der Stelle total cool! Grüße"
+  - name: "marvin"
+    date: "2012-01-12"
+    text: "Freue mich immer von dir zu hören :)"
 ---
 ![CameraZOOM-20120111155208632](CameraZOOM-20120111155208632.jpg)  
 Als wir uns diese Wohnung am Dutzendteich in Nürnberg angesehen haben

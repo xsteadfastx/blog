@@ -9,6 +9,10 @@ tags:
 date: "2013-05-02T16:04:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "Claudine"
+    date: "2013-05-07"
+    text: "Die Bilder sind wundervoll! Ich kann dich nur zu gut verstehen. Pünktlich zum Baumblütenfest in Werder hörte der Winter auf und alles begann zu blühen. Die endlosen Obstplantagen in voller Blüte sind jedes Jahr wieder ein Genuss für die Augen. Aufgrund des quälend langen Winters fand ich es dieses Jahr besonders schön.Bei Interesse fürs nächste Jahr: http://werderaner-tannenhof..."
 ---
 ![Stadtpark](8699399920_a89be3586d_b.jpg)
 

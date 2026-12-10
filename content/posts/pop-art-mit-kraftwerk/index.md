@@ -10,6 +10,10 @@ tags:
 date: "2013-09-16T15:38:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "Pascal Schmid"
+    date: "2013-09-16"
+    text: "Guter Artikel, da muss ich doch glatt wieder meine Kraftwerk-sammlung raus holen :)Die Doku ist auch schon in der Warteschlange, damit ich sie mal abends anschauen kann."
 ---
 [![cc-by-sa Daniele Dalledonne](808255872_35d8566085_b.jpg)](https://www.flickr.com/photos/ddalledo/808255872/)
 

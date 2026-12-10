@@ -7,6 +7,10 @@ tags:
 date: "2015-02-10T13:47:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "Lukas"
+    date: "2015-02-11"
+    text: "wohaa <3"
 ---
 ![Sarah Brendel](16302785520_5a0fde844c_b.jpg)
 

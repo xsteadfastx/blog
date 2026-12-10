@@ -8,6 +8,10 @@ tags:
 date: "2012-02-06T09:44:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "lemontonic21"
+    date: "2012-02-06"
+    text: "@xsteadfastx das mit den aufsteigenden Vögeln <3"
 ---
 ![img780](6828589319_0f5e7798cc_b.jpg)
 

@@ -8,6 +8,10 @@ tags:
 date: "2015-05-07T14:06:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "Ulf Rompe"
+    date: "2016-11-18"
+    text: "Das fand ich gerade ziemlich interessant. Danke für die Veröffentlichung!"
 ---
 
 Und ab in die Docker Hölle. Irgendwie scheint mir Docker nicht zu liegen. Es fängt schon damit an das mir noch nicht so ganz bewusst ist wieso man nicht einfach den Container schön macht und ihn dann immer wieder mit `docker start mein-toller-container` startet. Ich glaube es geht darum alles so weit wie möglich unabhängig zu machen. So mehr ich es benutze um so mehr wird mir langsam klar wie ich es "richtig" benutzen kann. Es scheint aber noch ein sehr langer und schmerzhafter Weg zu werden.

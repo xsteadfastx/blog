@@ -11,6 +11,13 @@ tags:
 date: "2012-08-02T15:35:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "vinz"
+    date: "2012-08-02"
+    text: "Na toll. Jetzt ärgere ich mich noch mehr, dass ich keine Zeit hatte.(Aber die Fotos sind trotzdem toll.)"
+  - name: "marvin"
+    date: "2012-08-03"
+    text: "ja wäre echt schön gewesen :)"
 ---
 ![Verblonshen Vernissage](7697463298_c4294058bc_b.jpg)
 

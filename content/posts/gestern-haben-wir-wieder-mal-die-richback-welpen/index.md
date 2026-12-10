@@ -8,6 +8,13 @@ tags:
 date: "2012-06-16T11:36:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "Gerhard Urbanner"
+    date: "2012-08-19"
+    text: "guten abend,eine frage, sind die welpen (noch) zu vergeben?meine frau und ich überlegen gerade einen zu besorgen, ein richback wäre unser sehnlichster wunsch. sie hat auch schon erfahrung mit der rasse, uns wir sind in der glücklichen lage ihm ein besonders schönes zu hause bieten zu können.freue mich über ihre antwort,die bilder sind übrigens sehr gelungen!urbanner"
+  - name: "marvin"
+    date: "2012-08-22"
+    text: "also die welpen sind alle weg. tut mir leid!"
 ---
 ![Welpen](7375674962_cd8155d25a_b.jpg)
 

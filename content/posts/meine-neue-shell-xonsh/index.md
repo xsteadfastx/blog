@@ -8,6 +8,13 @@ tags:
 date: "2016-07-28T17:47:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "noqqe"
+    date: "2016-08-02"
+    text: "\"We support the majority of OS.. Windows Linux and OSX\" uuuund ich bin raus, kein BSD. Aber Spass beiseite.Tatsächlich Stelle ich bei mir genau das Gegenteil fest. Ich orientiere mich eher zurueck. Werde iwann auf die ksh wechseln, weil da einfach keine bloeden Shared Libs drinstecken die dauernd kaputt gehen oder sonst welche Bugs drin sind. Die Robustness macht mir da viel mehr an als irgendwelche Farben oder Zeug.Seltsam."
+  - name: "marvin"
+    date: "2016-08-09"
+    text: "das kann ich auch total verstehen. bin da auch wirklich zweigeteilt. gerade fahre ich bash als grundshell in der ich xonsh starte. best of both worlds... also erstmal :)ich mag das xonsh python ist und ich wenigstens ein wenig ahnung habe... also ein bissel :)"
 ---
 Manchmal macht man Sachen die man selber nicht so wirklich versteht. Zum Beispiel hatte ich mich lange quer gestellt [ZSH](https://de.wikipedia.org/wiki/Zsh) einzusetzen. Wieso eine alternative Shell? BASH ist doch sowas wie ein standard auf den Servern auf denen ich arbeite. Vor ein paar Jahren dann die erste Installation. Total abgeschreckt von der Konfiguration (bin bis Heute nicht dahinter gekommen wie das alles funktioniert), war mir [oh-my-zsh]() ein Steigbügelhalter in die Welt von ZSH. Es ist eine Paket aus verschiedenen Plugins und Konfigurationen die das erste ZSH-Erlebnis, instant, beeindruckend gestaltet. Irgendwann war es mir zu langsam und ich stieg um auf [prezto](https://github.com/sorin-ionescu/prezto). Hat sich alles ein wenig flotter angefühlt und ich habe noch weniger verstanden was da im Hintergrund abläuft. Ja, man sollte sich die Sachen genauer anschauen und dann wäre es auch kein Problem. Aber manchmal fehlt mir Zeit weil ich meine Nase in tausend anderen Projekten habe. Es soll einfach funktionieren und the world a better place machen tun... oder zumindest meinen Alltag.
 

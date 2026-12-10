@@ -9,6 +9,25 @@ tags:
 date: "2012-01-20T10:29:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "ALEC_EMPIRE"
+    date: "2012-01-20"
+    text: "RT @xsteadfastx: Alec Empire und das Copyright: @Alec_Empire hat mal einen Schwung über einer seiner Erfahrungen mit Cop... http://t.co/ ..."
+  - name: "Lilac__Wine"
+    date: "2012-01-20"
+    text: "@ALEC_EMPIRE e il #copyright True story! http://t.co/JxBPyRWR"
+  - name: "ecblack"
+    date: "2012-01-20"
+    text: "RT @xsteadfastx: Alec Empire und das Copyright: @Alec_Empire hat mal einen Schwung über einer seiner Erfahrungen mit Cop... http://t.co/ ..."
+  - name: "HomoCarnula"
+    date: "2012-01-20"
+    text: "RT @xsteadfastx: Alec Empire und das Copyright: @Alec_Empire hat mal einen Schwung über einer seiner Erfahrungen mit Cop... http://t.co/ ..."
+  - name: "ALEC_EMPIRE"
+    date: "2012-01-21"
+    text: "http://t.co/FzwviDtQ http://t.co/Fmw9w7FM"
+  - name: "laripia"
+    date: "2012-01-21"
+    text: "http://t.co/VpswJymh"
 ---
 Alec Empire hat mal einen Schwung über einer seiner Erfahrungen mit
 Copyright vertwittert...und wie froh ich bin das es wieder Atari Teenage

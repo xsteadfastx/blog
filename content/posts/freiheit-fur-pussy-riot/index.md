@@ -9,6 +9,10 @@ tags:
 date: "2012-08-10T12:23:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "Adi"
+    date: "2012-08-10"
+    text: "Es ist schon richtig, Deutschland ist nicht in der Position Russland groß zu kritisieren. Unsere Gesetzgebung ist nicht viel gerechter in dem Punkt."
 ---
 ![Az678Y0CIAAQOpW](Az678Y0CIAAQOpW.jpg)
 

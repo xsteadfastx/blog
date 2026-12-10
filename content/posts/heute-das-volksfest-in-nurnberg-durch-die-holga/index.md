@@ -10,6 +10,13 @@ tags:
 date: "2012-04-23T12:01:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "marvin"
+    date: "2012-04-23"
+    text: "haha...wieso? was hätte denn passieren können? ;-)"
+  - name: "marvin"
+    date: "2012-04-23"
+    text: "ist halt nicht so mein klientel deswegen war ich da auch nie wirklich lange. wohne da halt nur um die ecke und dachte es wäre schön da ein paar fotos zu machen :)"
 ---
 ![img825](6959592388_35618d9674_b.jpg)
 

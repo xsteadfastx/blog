@@ -8,6 +8,13 @@ tags:
 date: "2014-06-11T14:57:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "vinz"
+    date: "2014-06-13"
+    text: "Wolfsburg wäre jetzt nicht unbedingt mein erstes Reiseziel. Aber bei deinen Fotos bekomme ich echt Lust. Sehr, sehr schön!"
+  - name: "marvin"
+    date: "2014-06-24"
+    text: "ist schon manchmal sehr skurril in wolfsburg. industriewüste. danke :)"
 ---
 ![autostadt](14393478671_dc562d920b_b.jpg)
 

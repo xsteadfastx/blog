@@ -8,6 +8,10 @@ tags:
 date: "2012-01-10T11:05:00+01:00"
 author: marvin
 draft: false
+replies:
+  - name: "Zitrone Rock"
+    date: "2012-01-10"
+    text: "Zitrone Rock liked this on Facebook."
 ---
 Die [BILD
 berichtete](https://www.bild.de/news/inland/prozess/angeklagt-weil-er-kekse-aus-dem-muell-klaute-21985166.bild.html)

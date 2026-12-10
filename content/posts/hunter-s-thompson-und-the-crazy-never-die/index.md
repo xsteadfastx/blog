@@ -9,6 +9,16 @@ tags:
 date: "2012-09-10T15:12:00+02:00"
 author: marvin
 draft: false
+replies:
+  - name: "flo0012"
+    date: "2014-07-11"
+    text: "Hier ist der Download Link! Einfach mal den Quelltext durchsucht und gefunden. Bitte schön.http://media.ndr.de/progres..."
+  - name: "marvin"
+    date: "2014-07-13"
+    text: "wie geil bist du den bitte? <3"
+  - name: "s1effen"
+    date: "2014-08-02"
+    text: "Haha wie geil ist dass denn? Endlich habe ich das Feature als MP3. Im Grunde ist mir etwas ganz ähnliches wie dir passiert. Ich war auf dem Rückweg aus dem Urlaub. Wir sind von Bayern über Nacht nach Hamburg gefahren. Und eigentlich hatten wir vor uns abzuwechseln. Eine Stunde bevor meine \"Schicht\" enden sollte kam im DLF die Wiederholung anlässlich des Radiopreises. Also hab ich meinen Kumpel gesagt er soll weiter pennen und bin mit Gonzopower durch die Nacht gefahren. Und dann zu Hause habe ich gedacht: Wo bekommt man dieses Feature nun als Download. Nichts, nirgends. Und nach zwei Jahren google ich doch noch mal danach und finde heute deinen Blogeintrag mit dem Link.Danach habe ich festgestellt, dass es sogar direkt beim Radiopreis hörbar ist: http://www.deutscher-radiop..."
 ---
 ![1000px-Gonzo.svg_](1000px-Gonzo.svg_.png)
 
